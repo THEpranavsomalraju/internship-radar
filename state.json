@@ -1369,11 +1369,16 @@
    "key": "citi|markets analyst intern quantitative analysis",
    "source": "simplify",
    "ts": 1795829710
+  },
+  {
+   "key": "betanxt|intern cloud technology infrastructure",
+   "source": "speedyapply",
+   "ts": 1795895411
   }
  ],
  "last_heartbeat": "2026-11-28",
- "last_run": 1795895116,
- "push_count": 1,
+ "last_run": 1795895411,
+ "push_count": 2,
  "push_day": "2026-11-28",
  "runs": [
   1795809013,
@@ -1666,13 +1671,14 @@
   1795894214,
   1795894514,
   1795894811,
-  1795895116
+  1795895116,
+  1795895411
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1795890915,
-   "last_ok": 1795895116,
+   "last_ok": 1795895411,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1693,7 +1699,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1795895116,
+   "last_ok": 1795895411,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1712,7 +1718,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1795895116,
+   "last_ok": 1795895411,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -1736,7 +1742,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1795895116,
+   "last_ok": 1795895411,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -4169,7 +4175,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1795895116,
+   "last_ok": 1795895411,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
@@ -4642,6 +4648,7 @@
     "https://hq-lifeway.icims.com/jobs/27216/summer-internship-%7c-front-end-engineer/job": 1795558511,
     "https://hq-lifeway.icims.com/jobs/27217/summer-internship-%7c-software-engineer-full-stack-%7c-back-end/job": 1795558511,
     "https://hypertherm.wd503.myworkdayjobs.com/en-US/hypertherm-careers/job/Kent-WA/Graduate-Intern---Software-Security_R4136": 1794339308,
+    "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155557": 1795895411,
     "https://icf.wd5.myworkdayjobs.com/en-US/icfexternal_career_site/job/Reston-VA/XMLNAME-2027-Summer-Intern--Cloud-Engineer--AWS-Azure---Reston--VA-_R2603554": 1792514711,
     "https://icf.wd5.myworkdayjobs.com/en-US/icfexternal_career_site/job/Reston-VA/XMLNAME-2027-Summer-Intern--Software-Developer--Reston--VA-_R2603002": 1793123412,
     "https://icf.wd5.myworkdayjobs.com/en-US/icfexternal_career_site/job/Reston-VA/XMLNAME-2027-Summer-Intern--Software-Engineer--Reston--VA-_R2603522": 1792168215,
@@ -5488,6 +5495,7 @@
     "https://wing.com/careers/8872476002?gh_jid=8872476002": 1791997216,
     "https://wing.com/careers/8872477002?gh_jid=8872477002": 1791997216,
     "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1c6d33f4-8e70-4489-b6b7-2f1d9ca08e81&jobId=605209": 1795119610,
+    "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=624270": 1795895411,
     "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf1a92f4-16eb-4267-86ca-bc956024f426&jobId=565843": 1791846997,
     "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=585838": 1795558511,
     "https://www.akunacapital.com/careers/job/8018847/?gh_jid=8018847": 1791846997,
@@ -5552,7 +5560,7 @@
     "https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern": 1794598221,
     "https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI": 1794598221
    },
-   "sha": "bf80c9f8d69fa8a53ebb4b73745a9dcd1538da85"
+   "sha": "2cb641102f8b708217669e64d0908fb0c471107b"
   }
  },
  "started": 1791846997
