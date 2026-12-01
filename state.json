@@ -1,16 +1,6 @@
 {
  "alerts": [
   {
-   "key": "robert bosch venture capital|ai application intern",
-   "source": "simplify",
-   "ts": 1794931514
-  },
-  {
-   "key": "soros fund management|quantitative strategist intern",
-   "source": "simplify",
-   "ts": 1794931514
-  },
-  {
    "key": "forterra|intern software",
    "source": "speedyapply",
    "ts": 1794948310
@@ -1439,15 +1429,38 @@
    "key": "microsoft|ux engineer intern",
    "source": "simplify",
    "ts": 1796126713
+  },
+  {
+   "key": "bandwidth|data platform engineer intern",
+   "source": "simplify",
+   "ts": 1796141116
+  },
+  {
+   "key": "state street|enterprise risk management intern centralized modeling analytics and operations",
+   "source": "simplify",
+   "ts": 1796141116
+  },
+  {
+   "key": "state street|enterprise risk management interest rate risk intern",
+   "source": "simplify",
+   "ts": 1796141116
+  },
+  {
+   "key": "wayve|intern",
+   "source": "simplify",
+   "ts": 1796141116
+  },
+  {
+   "key": "west bend insurance|it intern it software engineer",
+   "source": "simplify",
+   "ts": 1796141116
   }
  ],
  "last_heartbeat": "2026-12-01",
- "last_run": 1796140821,
- "push_count": 4,
+ "last_run": 1796141116,
+ "push_count": 9,
  "push_day": "2026-12-01",
  "runs": [
-  1796054425,
-  1796054710,
   1796055012,
   1796055314,
   1796055612,
@@ -1735,13 +1748,14 @@
   1796139914,
   1796140213,
   1796140516,
-  1796140821
+  1796140821,
+  1796141116
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796130614,
-   "last_ok": 1796140821,
+   "last_ok": 1796141116,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1762,7 +1776,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796140821,
+   "last_ok": 1796141116,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1781,7 +1795,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796140821,
+   "last_ok": 1796141116,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -1805,7 +1819,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796140821,
+   "last_ok": 1796141116,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2006,6 +2020,7 @@
     "155087e9-02c4-4e9c-af43-3d7e5a3a6091": 1791846997,
     "155c8d93-ccf5-40ce-a59e-5011b213e79f": 1791846997,
     "15636fe2-413f-4e5d-b6c9-0d42dc5edc5f": 1791846997,
+    "15714a59-bfd1-402a-8df7-ff72cb66194c": 1796141116,
     "157c3d24-c5e0-4535-9ed2-0627c925c4cc": 1791846997,
     "15dc91f7-a293-402d-901f-811134f675ec": 1791846997,
     "160dce7d-d418-4675-8ae3-901527a5de03": 1791846997,
@@ -2656,6 +2671,7 @@
     "5c2025b4-9d0f-4646-a4ab-27dcc03f13cf": 1791846997,
     "5c47dfa0-2340-4231-a8bc-20e900f594c7": 1793140508,
     "5c53841c-7751-499e-a270-dec2580e62e6": 1791846997,
+    "5c719855-9f43-4ee5-a451-d9fa19557d65": 1796141116,
     "5c721084-2430-498d-ae4c-d36aeaee8fac": 1791846997,
     "5c7ed4c4-55c6-460d-bf59-c0861c2ae55a": 1794472508,
     "5cd02bbb-4f1e-49d8-a75c-44f5f6e2e968": 1791846997,
@@ -3112,6 +3128,7 @@
     "8a8f9aee-a750-4b17-a552-e19c07344085": 1791846997,
     "8a924ee7-0fe1-4b54-b6ad-a4130a1cf787": 1793981108,
     "8a9e6891-293e-40a9-b0cc-86a38defec9c": 1793327709,
+    "8aa16404-864c-42f8-981e-dee25f5c4307": 1796141116,
     "8adab7d9-0cd2-4e50-92c4-f9b5d27db3f8": 1795919709,
     "8aed5327-2fc7-4616-9983-929999e4d871": 1791846997,
     "8af537c8-1c4a-4baf-a924-99bf28fc30a0": 1791846997,
@@ -3720,6 +3737,7 @@
     "c7d3b494-6183-4201-ae92-c7ddbae1ae27": 1791846997,
     "c7dca39a-27ef-4e1d-a94e-b69ede82a562": 1791846997,
     "c7e08815-6094-4d47-8fb2-fc3d91a6f1d0": 1791846997,
+    "c7fba807-5093-4c31-8530-a4f7cc173e57": 1796141116,
     "c803678b-ebd2-4b0b-a619-88a5e54aa252": 1791846997,
     "c81df585-c144-4df1-8111-2a31dee7970f": 1791846997,
     "c83bdc1d-5eb0-41f6-a236-0a2822d82b7b": 1793867708,
@@ -3766,6 +3784,7 @@
     "cc3eb44f-cec2-458d-ba80-caed446ec1ac": 1795826109,
     "cc498de5-5a4f-4bc7-9742-a133afaa8570": 1793871314,
     "cc5558b2-1bda-49b9-a95f-0a93489f72e2": 1791846997,
+    "cc6b1096-954a-4ade-8be3-ff4be76454f0": 1796141116,
     "cc8ac2c6-0874-480d-89fe-1ba79e6af0d9": 1791846997,
     "cca92450-5ead-4d71-8d7f-084c27b9d1f9": 1791846997,
     "cca94bc1-ca14-4a30-b4a1-7484452d46f6": 1791846997,
@@ -4279,11 +4298,11 @@
     "ffd69a94-dc9e-4734-b09a-90e056934918": 1792191908,
     "fff73d24-2557-417b-a791-58567415f245": 1791846997
    },
-   "sha": "3c56be08a523166ad8054481578aece78b8f44b1"
+   "sha": "9be1fc7f557d0c6e0ac2dd79d2808cc931c257be"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796140821,
+   "last_ok": 1796141116,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
