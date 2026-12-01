@@ -1452,12 +1452,10 @@
   }
  ],
  "last_heartbeat": "2026-11-30",
- "last_run": 1796088910,
+ "last_run": 1796089212,
  "push_count": 19,
  "push_day": "2026-11-30",
  "runs": [
-  1796002510,
-  1796002811,
   1796003111,
   1796003412,
   1796003710,
@@ -1745,13 +1743,14 @@
   1796088017,
   1796088311,
   1796088613,
-  1796088910
+  1796088910,
+  1796089212
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796087111,
-   "last_ok": 1796088910,
+   "last_ok": 1796089212,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1772,7 +1771,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796088910,
+   "last_ok": 1796089212,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1791,7 +1790,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796088910,
+   "last_ok": 1796089212,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -1815,7 +1814,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796088910,
+   "last_ok": 1796089212,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -4289,7 +4288,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796088910,
+   "last_ok": 1796089212,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
@@ -4763,6 +4762,7 @@
     "https://hq-lifeway.icims.com/jobs/27217/summer-internship-%7c-software-engineer-full-stack-%7c-back-end/job": 1795558511,
     "https://hypertherm.wd503.myworkdayjobs.com/en-US/hypertherm-careers/job/Kent-WA/Graduate-Intern---Software-Security_R4136": 1794339308,
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155557": 1795895411,
+    "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155558": 1796089212,
     "https://icf.wd5.myworkdayjobs.com/en-US/icfexternal_career_site/job/Reston-VA/XMLNAME-2027-Summer-Intern--Cloud-Engineer--AWS-Azure---Reston--VA-_R2603554": 1792514711,
     "https://icf.wd5.myworkdayjobs.com/en-US/icfexternal_career_site/job/Reston-VA/XMLNAME-2027-Summer-Intern--Software-Developer--Reston--VA-_R2603002": 1793123412,
     "https://icf.wd5.myworkdayjobs.com/en-US/icfexternal_career_site/job/Reston-VA/XMLNAME-2027-Summer-Intern--Software-Engineer--Reston--VA-_R2603522": 1792168215,
@@ -5451,6 +5451,7 @@
     "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232": 1795119610,
     "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234": 1795119610,
     "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235": 1795558511,
+    "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236": 1796089212,
     "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237": 1795287615,
     "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238": 1795204510,
     "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241": 1795119610,
@@ -5674,7 +5675,7 @@
     "https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern": 1794598221,
     "https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI": 1794598221
    },
-   "sha": "ffb10ecb6c4247689f874edc504398b1ed504f54"
+   "sha": "8ae27e0682231cbd0e5964636400930543a28953"
   }
  },
  "started": 1791846997
