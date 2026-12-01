@@ -1354,11 +1354,126 @@
    "key": "sallie mae|analytics intern",
    "source": "simplify",
    "ts": 1796056517
+  },
+  {
+   "key": "nightwing intelligence solutions|cyber engineer intern",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "nightwing intelligence solutions|cyber engineering intern",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "cibc|software engineer intern",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "toyota research institute|robotics intern mobile manipulation",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "emergent holdings|patient experience intern",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "racetrac|payment analytics intern",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "intuitive surgical|ai ml engineer intern",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "paccar|advanced controls automated vehicle diagnostics intern 1",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "ralliant|software platform engineer intern",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "paccar|internship advanced controls automated vehicle diagnostics",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "thornton tomasetti|ai computer vision intern",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "caresource|software engineer intern",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "crowdstrike|ai research intern launch",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "gusto|software engineer intern",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "stand insurance|applied science software engineer intern",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "signet jewelers|business analyst intern",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "splc|development intern systems data integrity",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "signet jewelers|developer intern",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "signet jewelers|aws developer intern",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "washington nationals|major league operations intern",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "wex|software engineer intern",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "netic|software engineer intern",
+   "source": "simplify",
+   "ts": 1796083510
+  },
+  {
+   "key": "university for atmospheric research|eol undergraduate program for engineering research intern multiple teams",
+   "source": "simplify",
+   "ts": 1796083510
   }
  ],
  "last_heartbeat": "2026-11-30",
- "last_run": 1796083224,
- "push_count": 7,
+ "last_run": 1796083510,
+ "push_count": 18,
  "push_day": "2026-11-30",
  "runs": [
   1795997110,
@@ -1650,13 +1765,14 @@
   1796082311,
   1796082614,
   1796082916,
-  1796083224
+  1796083224,
+  1796083510
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796065223,
-   "last_ok": 1796083224,
+   "last_ok": 1796083510,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1677,7 +1793,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796083224,
+   "last_ok": 1796083510,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1696,7 +1812,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796083224,
+   "last_ok": 1796083510,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -1720,7 +1836,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796083224,
+   "last_ok": 1796083510,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -1774,6 +1890,7 @@
     "054da912-83d7-407d-92b6-28e69322dbf6": 1793432108,
     "056e0096-9f6b-4c3a-844f-cd627807e7f6": 1791846997,
     "05912fa9-0a66-430e-9feb-f3411c4ef531": 1791846997,
+    "05ba4f72-d516-407f-b16e-f3ebd51a6c1d": 1796083510,
     "05c9b1e2-1f2b-4278-a44f-e94d1a919981": 1791846997,
     "05db4a21-e875-4682-901f-209b175e2597": 1791943507,
     "05db53e8-06ac-4c35-9f36-918e9d7ee3c2": 1794270909,
@@ -1888,6 +2005,7 @@
     "127d20c7-244f-4630-9b44-e23957ff0d16": 1791846997,
     "127d880c-e16b-43e4-b4b6-c0788fbe90ae": 1791846997,
     "12b58efe-8607-4280-a3c0-fb40a2a2232a": 1791846997,
+    "12d162e2-a244-4568-82a1-54fa5c56d19a": 1796083510,
     "133df2d5-e05c-44e5-acf9-2fde2084787e": 1791846997,
     "13406577-a352-4c40-b0c7-740db3cec68c": 1794468908,
     "1348ca2b-2d20-4c11-8737-27f955af4bb8": 1791846997,
@@ -2021,6 +2139,7 @@
     "21c18eb8-3afc-47cf-8cb6-7ee1838386b5": 1793057707,
     "21c2dbb5-58dc-42ce-b2f5-f7a3eed6a47f": 1793264711,
     "21c86ca5-1325-4405-906c-b0752356bf86": 1791846997,
+    "21cf3bf4-2698-4ea1-8926-1ce2d133ffba": 1796083510,
     "21e88e05-60ca-43a9-a5d8-cb87a20fd268": 1791846997,
     "21f70fe2-fdef-49f7-a4f9-b5dd331e3acd": 1791846997,
     "225c690b-8396-44d6-946a-9df808bff1e7": 1795476911,
@@ -2121,6 +2240,7 @@
     "2e731a5d-c18c-446b-ab15-23f671730a6e": 1791846997,
     "2e87beaa-56db-45b5-b8c7-ff1ad1780322": 1794355509,
     "2e8bb17d-0726-4482-af62-5f868bede92c": 1791846997,
+    "2eb8f69c-6ffc-48aa-b698-e8a3431fd625": 1796083510,
     "2ec23968-d5b0-4157-a73c-01469fb31a79": 1791846997,
     "2ed5af7a-589d-4925-a790-0008c9fafa02": 1794326709,
     "2f0ce744-ccb1-4843-adeb-0f63d5bd2b49": 1791846997,
@@ -2182,6 +2302,7 @@
     "355a0760-208b-425c-9769-6bd234775cfa": 1791846997,
     "358e91d0-b574-450b-8f1a-c8785fc0cfc2": 1791846997,
     "35d12704-75f4-4a19-8d57-c70563db0263": 1791846997,
+    "35d3973d-9d07-4f2d-a34b-891df806e62d": 1796083510,
     "35f37b8f-3b5b-4241-9fde-20c63c78d431": 1794355509,
     "35f89fc9-30ca-497a-a6a0-ed005cf0e2af": 1791846997,
     "35fb935f-b0e2-45fc-b47d-30f441bc8d56": 1791846997,
@@ -2222,6 +2343,7 @@
     "3a44b244-cc3e-47ea-9428-137c843acca3": 1792422308,
     "3a491712-efae-41c7-9cf5-9e0c3367e9e1": 1793662508,
     "3a53411a-544e-46b8-bdcb-b481c9421c49": 1793228708,
+    "3a5fba26-c533-4cdd-980e-4c56406cc608": 1796083510,
     "3a86764d-e47b-4475-98c1-ec31081f9a2f": 1791846997,
     "3a88588d-781e-4310-871c-3d14276eb6dd": 1791846997,
     "3ac201b9-c986-40a8-ad3b-b9749cea91c8": 1791846997,
@@ -2230,6 +2352,7 @@
     "3affcaac-d7f9-45d1-8139-19defc762e13": 1793412316,
     "3b263339-ab18-4363-b881-4222882cc14b": 1791846997,
     "3b44efc2-7d58-43bc-a375-21f4344932d3": 1791846997,
+    "3b6c2dc4-9ba9-40ac-8819-8d5285bd9987": 1796083510,
     "3b6dc022-3c3c-4202-b427-b53c873fb2d0": 1791846997,
     "3b700557-5c32-4773-8cfe-f11a66b71a4f": 1791846997,
     "3b7f6701-dabe-416a-af5f-efb2491cfbd4": 1791846997,
@@ -2295,6 +2418,7 @@
     "41f0a82d-c8df-476e-bdf4-626934104325": 1791846997,
     "422500a8-0786-49f2-b8bc-d16971d96cd8": 1791846997,
     "423cda84-329b-4121-b2ca-e7f6f637cda7": 1795570510,
+    "423e873b-759f-43e5-a329-b9daf5763c5c": 1796083510,
     "4259e95a-563f-417d-8577-c3ab43c04d1e": 1796054710,
     "425c8e2d-cf78-47d2-91a0-5aeca4485643": 1791846997,
     "426d3a6b-3001-4dd4-acbd-89a9e2bec287": 1793066708,
@@ -2354,6 +2478,7 @@
     "483a6e7d-49d9-4b1b-823b-1c0e3be6b318": 1792191908,
     "48407e3f-74f1-4eda-a843-3935f4654085": 1791846997,
     "4849ba38-d76f-4d90-a342-0848d6d4521c": 1795831510,
+    "48682495-fddb-42c5-8805-e575263a0f2a": 1796083510,
     "48975da5-2bb2-4457-8702-de4898cd805e": 1791846997,
     "48c0bb4b-9270-49f7-8ef8-72f592c37b0a": 1791846997,
     "48deab81-0a6d-4ccd-9930-4461d39615e6": 1791846997,
@@ -2494,6 +2619,7 @@
     "56196707-1bc1-44de-9e0e-a32456792771": 1791846997,
     "5635b14b-45dd-4bb0-925f-0231622eb338": 1792546509,
     "563a912d-6959-424f-a0d4-5647249b9904": 1793779508,
+    "5687d68b-0bee-4957-ae59-972f189caa21": 1796083510,
     "56965bf6-c164-4f90-8d38-c6ccc6fdcd9a": 1791846997,
     "56a971f3-b99a-4529-adf4-d9c950b25ef5": 1791846997,
     "56aeb6bb-7cae-408d-8f71-eb7b1a99ea96": 1791846997,
@@ -2585,6 +2711,7 @@
     "5f438b5b-8f19-4780-b104-36fd3633f9e1": 1793847908,
     "5f786704-9f4e-4137-8947-80614fba3b53": 1791846997,
     "5fdbf0e9-e98a-4251-b983-801d494ae586": 1791846997,
+    "5fe9c8fa-269f-43f4-8fc0-ee31dc352ac6": 1796083510,
     "60174f6d-1cb4-49c4-93db-3cf3d5dc9382": 1791846997,
     "601997d3-10ff-480d-b969-07e2d092725a": 1792766109,
     "607497f0-972c-423b-b3f6-8b9572402c4a": 1795133107,
@@ -2630,6 +2757,7 @@
     "63f4d5fe-1a58-43dc-8299-1dcb69b5b2f6": 1791846997,
     "6454b1b2-6daf-4a13-9e9f-47209a333d39": 1791846997,
     "6467cf8c-5a58-428a-ba20-03993fdff4d8": 1793316908,
+    "646c7c11-75e1-496e-8928-a054ee3286c3": 1796083510,
     "649995a2-a18c-401a-9cc3-062fa58dc1b3": 1792461909,
     "64a35586-2a6e-4c71-9919-ca8c55f250ed": 1791846997,
     "64ae06b6-64fe-47e8-bae2-98b8c700c590": 1792625710,
@@ -2819,6 +2947,7 @@
     "76f81261-3cc0-45e5-938b-cc7d06c83756": 1793237707,
     "77126d0e-4cb6-4a91-a879-83b75744b445": 1792105509,
     "77203ce5-b7d4-43d5-a610-f97e1ddee542": 1795086314,
+    "7721734b-aa91-4931-a1ef-77458e557360": 1796083510,
     "772bc79c-99f8-434b-b3f8-c449513885d4": 1793401508,
     "772c0e61-65f5-403e-8737-69e4486960d5": 1791846997,
     "7738444f-ee47-4c3e-9082-2464bf8d12df": 1791846997,
@@ -2901,6 +3030,7 @@
     "8005e595-614b-4b9a-9c29-cb113c52566a": 1793027109,
     "800e06ea-4a8a-4db5-a93a-7aae82cfac49": 1791846997,
     "8028ea71-392c-4173-9d2a-1dc31c5a4571": 1791846997,
+    "8048e503-59e2-4c77-8cc6-ed34bd08e038": 1796083510,
     "80590ce8-e65c-44a9-907c-6a3ed264022d": 1795480511,
     "808f7430-55f6-4daa-9c66-727dc6615eee": 1791846997,
     "80919054-b40e-4ff9-9a11-e6e21dcf9d98": 1793153108,
@@ -2967,6 +3097,7 @@
     "8609e4f1-e274-4b9c-9dc2-bec25213f987": 1795829710,
     "861c7a8a-d9c3-4137-b070-331f0d26e5b3": 1791846997,
     "861dcad9-ed8f-4469-9f30-7137335a4cda": 1791846997,
+    "8664b073-447b-46b0-82d0-fb4537c28015": 1796083510,
     "8668b886-e169-4a45-ae60-da68a6f0eabd": 1792798508,
     "86741bed-09a2-4ca8-b7f9-be2c6f5019d1": 1793428508,
     "86cb1b02-b094-4e5e-94bf-bb2c80d2c69e": 1793111708,
@@ -2997,6 +3128,7 @@
     "894f325c-2d6a-45d3-8698-9d599ec20cab": 1795831510,
     "895e7a39-8d76-43eb-8176-ea90e58b2223": 1793847908,
     "895ea579-0ca7-4aa8-82a2-db62cfeba95c": 1791846997,
+    "89b632ca-025b-4c90-b519-c1352a3b37ca": 1796083510,
     "89c5e157-f2f0-4797-8fad-377cf5478e3d": 1791846997,
     "89e69230-379f-4aee-89b4-80a000e2d655": 1791846997,
     "8a2d9b32-6b34-4e11-ab1a-faf886eae48a": 1792019108,
@@ -3075,6 +3207,7 @@
     "91bccef3-4875-4256-9f56-dc162f7fb33b": 1792105509,
     "91d2adab-28fa-4563-b4ba-2a64e372dbed": 1791846997,
     "92028585-06ce-429a-8702-8cc1d5ce13f5": 1793270108,
+    "92130142-193d-42b2-a847-97ec7e867d1d": 1796083510,
     "92343958-c226-4f1d-95e4-e809c57cb437": 1791846997,
     "92c455d6-d3f6-4d95-b523-eeca0104e5a8": 1791846997,
     "92df1c73-b83b-4d1f-9366-ef07d2fa6bd7": 1792019108,
@@ -3116,6 +3249,7 @@
     "96c7f622-1cce-4faa-831c-906a6515ce68": 1794569709,
     "96d3f23c-1acb-4421-9b43-f1b18ad04fe1": 1794355509,
     "96dad35a-89dc-4ab4-81fc-e699ef8ba911": 1791846997,
+    "97313dbe-1dd3-42dd-9223-022a2318d726": 1796083510,
     "974d081a-6d17-4aab-a42a-e9b35cafde7d": 1791846997,
     "975bd2a5-144d-43f2-8cf0-a39f60656607": 1791846997,
     "97668103-86e8-41b6-b716-68da7bbab832": 1791846997,
@@ -3239,6 +3373,7 @@
     "a58125b0-2c66-4d05-ad80-42c3a6df7526": 1791846997,
     "a59dace8-5aed-4def-bb71-8aca612be915": 1795478711,
     "a5a56d2e-e396-48fb-a44e-ddd1461cf086": 1791846997,
+    "a5a9e9e0-f41f-40af-a4ab-fbe1e506cb90": 1796083510,
     "a5b1e709-3c40-4f69-9d26-a662fedb49e8": 1795451721,
     "a5f886cf-d5b6-41ac-9bfc-98833aff9bb6": 1791846997,
     "a6139842-69ee-4037-954f-1e2df0a8a6d4": 1791846997,
@@ -3371,6 +3506,7 @@
     "b1fe1b9f-f127-4ef0-89e0-dd7c9086acaf": 1794452708,
     "b21b1dd0-f3e1-498f-b48e-8ca16e2503a8": 1794018908,
     "b2378902-0565-466e-8c16-f3e53b4f62e3": 1792798508,
+    "b251ec7b-f829-40c1-81e0-97f54d07609a": 1796083510,
     "b27347a8-1623-4004-9e22-bb313e6550af": 1795161909,
     "b29f7462-630f-4a75-8dca-924bcd83bd11": 1791846997,
     "b2e84c57-98b1-4ca5-8c5e-4be0368bca64": 1792105509,
@@ -3481,6 +3617,7 @@
     "bb5c00e9-57e3-48fd-8113-a2d429c4d05c": 1795480511,
     "bb6a3336-da15-4b50-b989-9e84766d0e86": 1791846997,
     "bb8a4664-4f0f-425c-bdb0-8c200228a024": 1791846997,
+    "bb96c2ff-3c41-4a41-8347-fec53e23dea8": 1796083510,
     "bbcefb4a-0e25-4e07-9eaa-7154fda7db95": 1791846997,
     "bbe59360-d6e5-4189-9126-da097b9c93c6": 1791846997,
     "bc103376-8439-4692-9318-35e66b23cded": 1791846997,
@@ -3637,6 +3774,7 @@
     "ca81a621-2f36-49ca-a53c-8b2ade452ded": 1791846997,
     "ca835172-bf35-4ed0-b110-8dec8dc954ea": 1791846997,
     "ca83c527-3aa7-4bc1-b842-d5e57efca6dd": 1791846997,
+    "ca8d0f6e-1308-4c9c-98eb-cff722b94953": 1796083510,
     "cab02356-db9f-43a1-a400-e5fa53352e0b": 1791846997,
     "cacd3bd3-7f7c-4a70-853d-7c88363173ff": 1791846997,
     "cafb9ee2-6d84-4473-b7f3-b464596c8c17": 1793401508,
@@ -3731,6 +3869,7 @@
     "d4918514-6348-4f6f-8642-5a2c01ff7162": 1794267309,
     "d4dd7283-a6c1-4f08-a631-ba840bf2b7ef": 1791846997,
     "d4e5b166-f1fd-4172-85ae-9b4ba4ffd6df": 1795746910,
+    "d4ead39b-0538-4ca5-a4e9-c6892b0ac882": 1796083510,
     "d51fae92-efd8-41b6-b50e-1552f35e9dfc": 1793895011,
     "d52ae577-609f-49a7-bc5e-5c2a1e928841": 1794557107,
     "d54ad503-0917-4cd9-8e73-8ecd6fe2d56d": 1793189109,
@@ -3750,6 +3889,7 @@
     "d6a23635-30c7-46eb-b86c-354647994436": 1791846997,
     "d6b556fe-abad-41f9-80f2-0377ef5e9b34": 1791846997,
     "d6c24595-0dd3-449f-b0ae-d13e256fc740": 1791857109,
+    "d6ca856b-0995-4908-bbcf-0308626b7bff": 1796083510,
     "d6dfcbeb-4029-4aad-bf63-959fcd1680cd": 1791846997,
     "d6edb373-31c9-46ca-b0c8-87877dcb9d6d": 1791846997,
     "d6fad79e-96ae-48cc-b352-313e695d5e0f": 1791846997,
@@ -3817,6 +3957,7 @@
     "dd2973ae-073f-4dfb-a211-94b50b8b7a19": 1791846997,
     "dd44e95b-73ef-4392-8b75-228853ac350e": 1791846997,
     "dd696d72-8a61-4391-a4a0-3677ae2b6157": 1792019108,
+    "ddbac60e-0b24-43ec-9cec-8853df90230f": 1796083510,
     "ddc91917-fa3a-4a9f-96c8-8b662e27d6c7": 1792105509,
     "ddca61ef-e1db-4670-a09d-a0d95c626118": 1792105509,
     "dde435d3-0494-49e6-bba7-811e7131b9be": 1791846997,
@@ -3929,6 +4070,7 @@
     "e83280af-86b2-46ea-8179-6344933c3f14": 1793981108,
     "e89448c1-21ee-450a-85e8-84ad429d6f3e": 1793847908,
     "e8a2975b-62cb-450a-9629-f7210118211b": 1792537508,
+    "e8b66aa6-0da6-4d02-8a3d-7db0358873cb": 1796083510,
     "e8c8733f-5d15-4d1a-b6c1-1689dda28ffe": 1793865908,
     "e8eec34a-bd13-454c-b322-cab784a820fa": 1792019108,
     "e8f323c9-7a0d-4a50-9915-19d7661ecb06": 1793453709,
@@ -4059,6 +4201,7 @@
     "f51d810c-dbb6-4276-b0e4-4b178fbd4947": 1795827911,
     "f51fcb61-d19e-4ed3-81ec-258f5931b9db": 1793066708,
     "f53a894a-ab47-4376-99ff-d2e440e9c33d": 1792539309,
+    "f546c4dc-1432-4699-8dd2-2d783fa4fa58": 1796083510,
     "f55ba2e1-e436-475d-8d27-c4fbd34fd773": 1793750709,
     "f57a89f7-f1c7-44ac-826b-23f1d9a409cf": 1791846997,
     "f57bb086-aa5d-4b27-be0c-45e482f63cc5": 1791846997,
@@ -4162,11 +4305,11 @@
     "ffd69a94-dc9e-4734-b09a-90e056934918": 1792191908,
     "fff73d24-2557-417b-a791-58567415f245": 1791846997
    },
-   "sha": "4841e856b47a4e9821239cfd5d1e7bbd596809d3"
+   "sha": "fb2709da2422ce92d8de66ed39e8d0dad73c5566"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796083224,
+   "last_ok": 1796083510,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
