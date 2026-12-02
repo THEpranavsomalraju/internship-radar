@@ -1509,14 +1509,23 @@
    "key": "sharkninja|applied ai and analytics intern",
    "source": "simplify",
    "ts": 1796171717
+  },
+  {
+   "key": "intuitive surgical|software engineer intern",
+   "source": "simplify",
+   "ts": 1796180715
+  },
+  {
+   "key": "asml|operational efficiency engineer intern",
+   "source": "simplify",
+   "ts": 1796180715
   }
  ],
  "last_heartbeat": "2026-12-01",
- "last_run": 1796180419,
- "push_count": 35,
+ "last_run": 1796180715,
+ "push_count": 37,
  "push_day": "2026-12-01",
  "runs": [
-  1796094019,
   1796094316,
   1796094616,
   1796094912,
@@ -1805,13 +1814,14 @@
   1796179514,
   1796179813,
   1796180116,
-  1796180419
+  1796180419,
+  1796180715
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796174119,
-   "last_ok": 1796180419,
+   "last_ok": 1796180715,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1833,7 +1843,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796180419,
+   "last_ok": 1796180715,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1852,7 +1862,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796180419,
+   "last_ok": 1796180715,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -1876,7 +1886,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796180419,
+   "last_ok": 1796180715,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -1964,6 +1974,7 @@
     "092fac4b-3753-4d79-b797-cb3aac771420": 1791846997,
     "093ca891-a330-4763-aeb5-b6195cb0df79": 1795831510,
     "097e5358-9e45-41e0-86bc-5289976e1828": 1791846997,
+    "09883111-1a30-42d3-96e7-8e745b882866": 1796180715,
     "099a34f8-de36-4008-b851-c1546eb7f942": 1791846997,
     "09d77bd3-845b-4ffb-bc37-c77d9ed70dd6": 1792595108,
     "09e1c7ef-5308-4aa4-b767-2020b75e4811": 1795278910,
@@ -1972,6 +1983,7 @@
     "0a11839b-d19e-469b-97a3-9dda69389580": 1795217710,
     "0a1e3285-1442-4dec-a54b-8f1506490d30": 1793664309,
     "0a37326a-6eb6-4459-8249-044ccfac8600": 1791846997,
+    "0a3ff0b7-6f71-4431-9cd2-5f721e6d2043": 1796180715,
     "0a6e08f1-d289-4ad9-b8df-01ed8f0f0a53": 1792798508,
     "0a6e706d-2de7-472c-b17a-7703799bb606": 1796168111,
     "0aa38a85-7be2-4d60-8ec3-0002a9643512": 1791846997,
@@ -4388,11 +4400,11 @@
     "ffd69a94-dc9e-4734-b09a-90e056934918": 1792191908,
     "fff73d24-2557-417b-a791-58567415f245": 1791846997
    },
-   "sha": "31d7545631030dc79955183a64cba727d3ae80c8"
+   "sha": "5533f13207b81fc5550d7ed3acedfe7f79920fe6"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796180419,
+   "last_ok": 1796180715,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
