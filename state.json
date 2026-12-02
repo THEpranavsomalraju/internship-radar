@@ -1514,14 +1514,23 @@
    "key": "asml|operational efficiency engineer intern",
    "source": "simplify",
    "ts": 1796180715
+  },
+  {
+   "key": "raytheon|software development intern",
+   "source": "speedyapply",
+   "ts": 1796207717
+  },
+  {
+   "key": "trimble|software engineering intern",
+   "source": "speedyapply",
+   "ts": 1796207717
   }
  ],
  "last_heartbeat": "2026-12-01",
- "last_run": 1796207417,
- "push_count": 0,
+ "last_run": 1796207717,
+ "push_count": 2,
  "push_day": "2026-12-02",
  "runs": [
-  1796121311,
   1796121613,
   1796121911,
   1796122212,
@@ -1810,13 +1819,14 @@
   1796206512,
   1796206814,
   1796207110,
-  1796207417
+  1796207417,
+  1796207717
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796196015,
-   "last_ok": 1796207417,
+   "last_ok": 1796207717,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1838,7 +1848,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796207417,
+   "last_ok": 1796207717,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1857,7 +1867,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796207417,
+   "last_ok": 1796207717,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -1881,7 +1891,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796207417,
+   "last_ok": 1796207717,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -4395,11 +4405,11 @@
     "ffd69a94-dc9e-4734-b09a-90e056934918": 1792191908,
     "fff73d24-2557-417b-a791-58567415f245": 1791846997
    },
-   "sha": "bf540af781e8e6539cb900dc0787e9965699c825"
+   "sha": "5c28f1b43c2235d5fe79f51cf05f1dd4a8105371"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796207417,
+   "last_ok": 1796207717,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
@@ -4807,9 +4817,11 @@
     "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineering-Intern--Summer-2027-_01890983": 1795558511,
     "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IN-INDIANAPOLIS-206--3939-Priority-Way-S-Dr--PRIORITY-BLDG-6/Software-Engineering-Intern--Summer-2027-_01890571": 1795204510,
     "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Receiver--Exciter----Processing-Architecture-Software-Engineer-Intern--Summer-2027----Onsite_01885187": 1793211310,
+    "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492": 1796207717,
     "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Engineer-Intern--Summer-2027-_01880127": 1792688415,
     "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-WOBURN-WB2--225-Presidential-Way--GODDARD-BLDG/Secure-Software-Intern--Summer-2027-_01884942": 1793211310,
     "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-JUNCTION-339--306-Sentinel-Dr--339-BLDG/Software-Engineering-Intern--Summer-2027-_01880895": 1791846997,
+    "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-RI-PORTSMOUTH-PS1--1847-W-Main-Rd--NIMITZ-BLDG/Software-Engineering-Intern--Summer-2027-_01876065": 1796207717,
     "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-UT-WEST-VALLEY-CITY-338--1127--1128-w-2400-S--BLDG-338/Software-Engineering-Intern--Summer-2027-_01886446": 1793821211,
     "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--E2D-IN-1-_01888020": 1794339308,
     "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--ISET-IN-2-_01888017": 1794866108,
@@ -5512,6 +5524,7 @@
     "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1": 1792514711,
     "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1": 1791846997,
     "https://sallie-mae.wd5.myworkdayjobs.com/en-US/careers/job/Indianapolis-IN/Cloud-Ops-Intern_R26_000631": 1795558511,
+    "https://sallie-mae.wd5.myworkdayjobs.com/en-US/careers/job/Indianapolis-IN/Software-Engineering-Intern_R26_000625": 1796207717,
     "https://sallie-mae.wd5.myworkdayjobs.com/en-US/careers/job/Newark-DE/Software-Engineering-Intern_R26_000688": 1795119610,
     "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271352004": 1795728015,
     "https://seatgeek.com/jobs/8227553?gh_jid=8227553": 1791846997,
@@ -5641,6 +5654,7 @@
     "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OH-Dayton/AI-Developer-Intern_R58195": 1793821211,
     "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OR-Lake-Oswego/AI-Software-Developer-Engineer-in-Test-Intern_R58210": 1795558511,
     "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OR-Lake-Oswego/Software-Engineer-Intern_R58171": 1794339308,
+    "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214": 1796207717,
     "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---TN-Knoxville/Software-Engineering-Intern_R58120": 1794425412,
     "https://ttc.wd1.myworkdayjobs.com/en-US/toro_external_careers/job/Frederick-CO/Cloud-Software-Development-Intern---The-Toro-Company_JR17498": 1792514711,
     "https://ttmtech.wd5.myworkdayjobs.com/en-US/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948": 1791846997,
@@ -5786,7 +5800,7 @@
     "https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern": 1794598221,
     "https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI": 1794598221
    },
-   "sha": "8ae27e0682231cbd0e5964636400930543a28953"
+   "sha": "51da8ba4bd3fecd39c1123181ece3bc3a752753e"
   }
  },
  "started": 1791846997
