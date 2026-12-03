@@ -1594,14 +1594,18 @@
    "key": "rivian and volkswagen group technologies|software engineer intern connected systems",
    "source": "simplify",
    "ts": 1796268911
+  },
+  {
+   "key": "genentech|intern ai for drug discovery",
+   "source": "simplify",
+   "ts": 1796285112
   }
  ],
  "last_heartbeat": "2026-12-02",
- "last_run": 1796284823,
- "push_count": 0,
+ "last_run": 1796285112,
+ "push_count": 1,
  "push_day": "2026-12-03",
  "runs": [
-  1796198711,
   1796199012,
   1796199314,
   1796199613,
@@ -1889,13 +1893,14 @@
   1796283912,
   1796284212,
   1796284511,
-  1796284823
+  1796284823,
+  1796285112
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796283018,
-   "last_ok": 1796284823,
+   "last_ok": 1796285112,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1917,7 +1922,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796284823,
+   "last_ok": 1796285112,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1936,7 +1941,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796284823,
+   "last_ok": 1796285112,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -1960,7 +1965,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796284823,
+   "last_ok": 1796285112,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -4494,13 +4499,14 @@
     "ffd39d30-42ea-42da-af1b-347fc146a71a": 1794366213,
     "ffd5cac3-f494-4220-994f-4789d4df9e5c": 1793750709,
     "ffd69a94-dc9e-4734-b09a-90e056934918": 1792191908,
-    "fff73d24-2557-417b-a791-58567415f245": 1791846997
+    "fff73d24-2557-417b-a791-58567415f245": 1791846997,
+    "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "b2179e50ca065a22ba4e4a3695c2b2fc324bc3f0"
+   "sha": "110e2f90bc4fd048b3c595066a9715f05f9658ce"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796284823,
+   "last_ok": 1796285112,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
