@@ -1599,15 +1599,18 @@
    "key": "genentech|intern ai for drug discovery",
    "source": "simplify",
    "ts": 1796285112
+  },
+  {
+   "key": "rivian and volkswagen group technologies|software engineer intern applications infotainment mobile",
+   "source": "simplify",
+   "ts": 1796295912
   }
  ],
  "last_heartbeat": "2026-12-02",
- "last_run": 1796295619,
- "push_count": 1,
+ "last_run": 1796295912,
+ "push_count": 2,
  "push_day": "2026-12-03",
  "runs": [
-  1796209223,
-  1796209511,
   1796209813,
   1796210113,
   1796210415,
@@ -1895,13 +1898,14 @@
   1796294716,
   1796295013,
   1796295310,
-  1796295619
+  1796295619,
+  1796295912
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796283018,
-   "last_ok": 1796295619,
+   "last_ok": 1796295912,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1923,7 +1927,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796295619,
+   "last_ok": 1796295912,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1942,7 +1946,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796295619,
+   "last_ok": 1796295912,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -1966,7 +1970,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796295619,
+   "last_ok": 1796295912,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2936,6 +2940,7 @@
     "6605fc56-e2f1-411d-aee7-a7b19e4f51a1": 1791846997,
     "660c8cf6-3acf-4729-a74a-18a72115dfa5": 1791846997,
     "661026a5-6eaa-4940-b86f-d31b43f67146": 1796126713,
+    "6636783e-d3e6-4159-8e47-6741855ccaea": 1796295912,
     "665e2669-0a2a-4e07-9859-73f9f3e9b83d": 1791846997,
     "666cecc4-d856-4a1b-9594-9e715d560387": 1794319509,
     "6678365d-b71e-422c-99d3-6c158aae7a49": 1795480511,
@@ -3457,6 +3462,7 @@
     "99f21d5c-7198-4ea0-af0f-623286ed3a1f": 1794355509,
     "99fe7134-4906-4bd6-a0ab-47d4ab11103b": 1795521911,
     "9a212b5f-a9ed-4a6c-9091-d44030af17cc": 1791846997,
+    "9a381f02-f649-485e-982a-70a56391561f": 1796295912,
     "9a604003-28ad-46f3-991d-0d27170b494c": 1794306909,
     "9a6bfc62-3b30-4eb9-ae60-710c5f62d722": 1791846997,
     "9ab28903-ae46-4bfe-9491-da387c3a1628": 1794267309,
@@ -4503,11 +4509,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "9ab0160862a17da3fcf81d3dfb0d0aea0fb61d4c"
+   "sha": "cb047cf0d3e4368cc623081160b8d7cade686d64"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796295619,
+   "last_ok": 1796295912,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
