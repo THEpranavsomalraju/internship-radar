@@ -1,191 +1,6 @@
 {
  "alerts": [
   {
-   "key": "airbnb|software engineering intern bs ms",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "aerospace|software tools and assurance grad intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "cirrus logic|internship software engineer ai ml",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "copart|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "galaxy|site reliability engineer intern afton texas",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "great american insurance group|data engineer developer intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "headstarter|software engineering intern agents fe",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "here technologies|software engineer intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "idemia|full stack software engineering internship",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "idemia|software engineer internship",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "idemia|software engineering internship enrollment and credentialing services",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "kla|software applications engineering intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "lean techniques|software intern hybrid",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "leidos|software developer ai project intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "mindsmith|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "operio|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "pathlabs|software and ai engineering intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "raytheon|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "revealed|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "rivet|full stack engineering intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "sallie mae|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "sierra space|internship software engineering",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "state street|software engineering intern full time internship jan june",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "valeris|software engineer intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "amentum|software programmer intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "amentum|dod skillbridge internship cybersecurity software and systems engineer",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "crusoe|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "draper|software engineering devops intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "falcomm|ai ml software engineer undergraduate intern ai cad integration",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "falcomm|ai ml software engineer graduate intern ai cad integration",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "garmin|software engineer intern real time aviation data",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "lumentum|internship sw developer support program management office",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "nelnet|intern it software engineer",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "oracle|oci intern conversion undergrad software engineer full time nashville tn february",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "parsons|software intern",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "state street|software engineer intergration services full time internship jan june",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
-   "key": "state street|full stack development intern full time internship jan june",
-   "source": "speedyapply",
-   "ts": 1795119610
-  },
-  {
    "key": "sas|cybersecurity compliance and ai automation intern",
    "source": "sas",
    "ts": 1795130410
@@ -1807,11 +1622,10 @@
   }
  ],
  "last_heartbeat": "2026-12-03",
- "last_run": 1796328912,
+ "last_run": 1796329213,
  "push_count": 23,
  "push_day": "2026-12-03",
  "runs": [
-  1796242513,
   1796242815,
   1796243111,
   1796243419,
@@ -2100,13 +1914,14 @@
   1796328021,
   1796328312,
   1796328613,
-  1796328912
+  1796328912,
+  1796329213
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796326512,
-   "last_ok": 1796328912,
+   "last_ok": 1796329213,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2128,7 +1943,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796328912,
+   "last_ok": 1796329213,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2147,7 +1962,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796328912,
+   "last_ok": 1796329213,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2171,7 +1986,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796328912,
+   "last_ok": 1796329213,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -4724,7 +4539,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796328912,
+   "last_ok": 1796329213,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
