@@ -1,106 +1,6 @@
 {
  "alerts": [
   {
-   "key": "gci|targeting intelligence analyst intern paid",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "gci|software developer intern",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "southwest power pool|market monitoring intern",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "ulteig|gis intern",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "southwest power pool|operations developer intern",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "constellation energy|powerfolio data analyst intern",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "lucid motors|ai ml intern vehicle infotainment",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "shield ai|operational analysis intern operational analysis",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "ralliant|software engineering intern ai building",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "jewelers mutual group|data science intern",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "jewelers mutual group|behavioral analytics intern",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "jewelers mutual group|business intelligence intern",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "jewelers mutual group|product intern",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "avista|central analytics intern multiple teams",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "afl|web design development intern",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "daikin comfort|data analyst intern",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "encore|it data analyst intern",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "encore|it application development intern",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "gusto|economics research intern",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
-   "key": "gti energy|data science intern",
-   "source": "simplify",
-   "ts": 1795217710
-  },
-  {
    "key": "great southern wood preserving|engineering intern data analyst",
    "source": "simplify",
    "ts": 1795221311
@@ -1519,15 +1419,58 @@
    "key": "northrop grumman|software engineering intern chandler az",
    "source": "speedyapply",
    "ts": 1796416812
+  },
+  {
+   "key": "first financial bank|advanced analytics product delivery intern",
+   "source": "simplify",
+   "ts": 1796427314
+  },
+  {
+   "key": "teza technologies|quantitative research intern",
+   "source": "simplify",
+   "ts": 1796427314
+  },
+  {
+   "key": "mckinstry|ai software development intern",
+   "source": "simplify",
+   "ts": 1796427314
+  },
+  {
+   "key": "mckinstry|ai intern",
+   "source": "simplify",
+   "ts": 1796427314
+  },
+  {
+   "key": "integration innovation i3|software engineering intern",
+   "source": "simplify",
+   "ts": 1796427314
+  },
+  {
+   "key": "us foods|application developer intern",
+   "source": "simplify",
+   "ts": 1796427314
+  },
+  {
+   "key": "jones lang lasalle|data analytics intern",
+   "source": "simplify",
+   "ts": 1796427314
+  },
+  {
+   "key": "tesla|service engineer intern product support engineer service engineering",
+   "source": "simplify",
+   "ts": 1796427314
+  },
+  {
+   "key": "johns hopkins applied physics laboratory|distributed tactical awareness decision making group intern",
+   "source": "simplify",
+   "ts": 1796427314
   }
  ],
  "last_heartbeat": "2026-12-04",
- "last_run": 1796427014,
- "push_count": 15,
+ "last_run": 1796427314,
+ "push_count": 24,
  "push_day": "2026-12-04",
  "runs": [
-  1796340614,
-  1796340912,
   1796341212,
   1796341513,
   1796341812,
@@ -1817,13 +1760,14 @@
   1796426115,
   1796426420,
   1796426709,
-  1796427014
+  1796427014,
+  1796427314
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796413215,
-   "last_ok": 1796427014,
+   "last_ok": 1796427314,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1846,7 +1790,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796427014,
+   "last_ok": 1796427314,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1865,7 +1809,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796427014,
+   "last_ok": 1796427314,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -1889,7 +1833,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796427014,
+   "last_ok": 1796427314,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2073,6 +2017,7 @@
     "127d20c7-244f-4630-9b44-e23957ff0d16": 1791846997,
     "127d880c-e16b-43e4-b4b6-c0788fbe90ae": 1791846997,
     "12b58efe-8607-4280-a3c0-fb40a2a2232a": 1791846997,
+    "12c9cbe7-cfc0-4977-abc5-d1db7163857b": 1796427314,
     "12d162e2-a244-4568-82a1-54fa5c56d19a": 1796083510,
     "133df2d5-e05c-44e5-acf9-2fde2084787e": 1791846997,
     "13406577-a352-4c40-b0c7-740db3cec68c": 1794468908,
@@ -2154,6 +2099,7 @@
     "1b77fb8f-002c-4ce6-90c6-27cf0111a0e6": 1793871314,
     "1bc20c6e-0eb9-4303-9f38-13bb3df03fa8": 1793750709,
     "1bd5c700-e454-4a26-bbbd-9880cefb4be7": 1794306909,
+    "1bfa7089-c40d-47eb-9d3b-26036b03d2c0": 1796427314,
     "1c05aeb6-1548-460d-ac98-cca04204d3a7": 1791846997,
     "1c50abfc-6825-4aa2-8dff-f244f74c75bf": 1791846997,
     "1c64f541-300e-43be-8269-a585d62556e0": 1793315109,
@@ -2459,6 +2405,7 @@
     "3d769859-1b78-490a-81be-a7cf9bc054bf": 1791846997,
     "3d95bcdf-2f09-4165-bc24-f02c7f7ad6e7": 1791846997,
     "3da73fff-cf02-46b3-b53a-85633a4986ec": 1791846997,
+    "3dae7c70-da42-46cf-b5cd-6111792c080c": 1796427314,
     "3dcaee02-3f62-48f4-a9a3-20eb7b2a97bb": 1793921709,
     "3dd2c951-2883-4af9-bb11-1099a176d735": 1794355509,
     "3dfa0fc8-0607-42b8-b7e9-8d05ad28e891": 1794441909,
@@ -2646,6 +2593,7 @@
     "501aa792-9adc-45ac-b213-6e5af6627213": 1791846997,
     "5083f980-f378-47f2-9737-61eb9fbeeac0": 1792056910,
     "50c14a6a-77e0-4a0b-b4e2-55437b8bc32b": 1793142308,
+    "50d57005-a641-4086-83a9-eb863993571d": 1796427314,
     "50f54290-690a-4910-9190-93617faf27be": 1791846997,
     "50ffe965-96b7-4a4c-b170-a66ceb47abda": 1796313911,
     "51056e1e-d945-4e0d-a103-a44b919853a3": 1793111708,
@@ -2927,6 +2875,7 @@
     "6ad57247-699c-41de-9362-2395f80865d4": 1793750709,
     "6aedf2d9-49ab-471f-8cb3-45c3813875b0": 1791846997,
     "6b04973d-41fd-4c44-990d-0a01f8ce700e": 1794528308,
+    "6b40d21a-c1fb-40c7-867b-c093208634df": 1796427314,
     "6b449a8b-e1a2-4ab1-984d-36413f2940f2": 1795217710,
     "6b57ac18-b109-4566-a7ef-80abeefd8757": 1793428508,
     "6b7cee21-6bc2-48ee-ae5b-6a9d9abab9e3": 1791846997,
@@ -3009,6 +2958,7 @@
     "726360c4-caf8-48cc-bc62-9dc9ba9eaca4": 1791846997,
     "7274511d-039e-4c72-8752-a5ed8b0d3a57": 1793871314,
     "72a4e3a7-dbd3-4740-8a39-4b1bfbd63ec6": 1791846997,
+    "72af3309-5d59-49ab-85b3-78fd0a27b5bf": 1796427314,
     "72d33ab0-b1cb-4f35-8044-370ecc2c7009": 1791846997,
     "72d3b16a-abca-4801-ba46-ede79443dc62": 1791846997,
     "72f55229-7e1a-4b64-b053-593f7de6067a": 1791846997,
@@ -3904,6 +3854,7 @@
     "c9a8571f-f0d0-4e85-8b0c-67a3a310a864": 1791846997,
     "c9bb0b72-5857-4e2b-8a56-716d3c602ea7": 1793788509,
     "c9c54060-ffee-49f0-9f09-f48daf72749b": 1791846997,
+    "c9d27c80-dd80-4ceb-9270-c5a733dfbfeb": 1796427314,
     "c9e31c4f-86b8-46c5-9152-5c9ae49ea875": 1793054108,
     "c9f1a3d2-c7ac-44dd-85c0-72319685dbe3": 1794441909,
     "ca012a00-87e1-40b7-ac6f-1464ce5ad2f1": 1791846997,
@@ -4070,6 +4021,7 @@
     "d961770e-2db5-4501-bd6a-d25420fa4238": 1793662508,
     "d96e9b38-f776-431d-9b9c-d75fa74ab6a8": 1791846997,
     "d973936c-50d5-41f6-acc8-e1dbd6c84acd": 1793662508,
+    "d97fdebd-ff83-49bc-be7c-ef097c4ef136": 1796427314,
     "d9aac9f7-0c18-43c3-a877-644cfdbdb57a": 1791932708,
     "d9bfb3b7-c504-48ac-8f1e-adf618a567f2": 1796168111,
     "d9dfbdc8-c094-4676-99ce-4f1cb9346b62": 1791846997,
@@ -4176,6 +4128,7 @@
     "e4639935-0247-4578-b4a3-814cab5c5c8e": 1791846997,
     "e465c8aa-a8c9-4adc-b8ea-163ff4e05c3e": 1793432108,
     "e4891cf7-47bc-4b62-ac00-ef0759846dfa": 1791846997,
+    "e48f9440-9bcc-4b3a-8972-a54fc764bbc1": 1796427314,
     "e4a107a2-a0eb-4ef1-9ce9-2f1dfc6ea0f6": 1791846997,
     "e4d5b49b-34d0-46d7-9e4a-94eef0443516": 1796254511,
     "e4e949a2-d0a8-497c-a7db-0da3ab81acb4": 1793316908,
@@ -4464,11 +4417,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "02f07d28dcd452b515f056c195369a0931682919"
+   "sha": "fd37daefa26800a68f7989d4c0e476a3e7b6299d"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796427014,
+   "last_ok": 1796427314,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
