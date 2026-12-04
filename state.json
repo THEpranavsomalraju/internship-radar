@@ -1,56 +1,6 @@
 {
  "alerts": [
   {
-   "key": "ralliant|software engineer intern",
-   "source": "simplify",
-   "ts": 1795133107
-  },
-  {
-   "key": "publicis groupe|identity analytics intern",
-   "source": "simplify",
-   "ts": 1795133107
-  },
-  {
-   "key": "barry s|undergraduate scholar intern data analyst",
-   "source": "simplify",
-   "ts": 1795133107
-  },
-  {
-   "key": "blue cross blue shield of michigan|object oriented programming intern",
-   "source": "simplify",
-   "ts": 1795133107
-  },
-  {
-   "key": "vertiv|ai intern",
-   "source": "simplify",
-   "ts": 1795133107
-  },
-  {
-   "key": "snowflake|software engineer intern ai ml",
-   "source": "simplify",
-   "ts": 1795133107
-  },
-  {
-   "key": "snowflake|software engineer intern core infrastructure security",
-   "source": "simplify",
-   "ts": 1795133107
-  },
-  {
-   "key": "snowflake|software engineer intern database engineering",
-   "source": "simplify",
-   "ts": 1795133107
-  },
-  {
-   "key": "pivotal software|autonomy intern autonomy path planning",
-   "source": "simplify",
-   "ts": 1795133107
-  },
-  {
-   "key": "amperity|software development engineer intern",
-   "source": "simplify",
-   "ts": 1795133107
-  },
-  {
    "key": "formlabs|api automation intern",
    "source": "simplify",
    "ts": 1795142109
@@ -1614,14 +1564,28 @@
    "key": "icapital network|pre investments technology intern",
    "source": "simplify",
    "ts": 1796317512
+  },
+  {
+   "key": "t mobile|data science intern",
+   "source": "simplify",
+   "ts": 1796342711
+  },
+  {
+   "key": "zebra technologies|machine learning engineer intern wlan engineer mobile computing",
+   "source": "simplify",
+   "ts": 1796342711
+  },
+  {
+   "key": "reyes coca cola|data science intern",
+   "source": "simplify",
+   "ts": 1796342711
   }
  ],
  "last_heartbeat": "2026-12-03",
- "last_run": 1796342421,
- "push_count": 23,
+ "last_run": 1796342711,
+ "push_count": 26,
  "push_day": "2026-12-03",
  "runs": [
-  1796256021,
   1796256311,
   1796256614,
   1796256911,
@@ -1910,13 +1874,14 @@
   1796341513,
   1796341812,
   1796342111,
-  1796342421
+  1796342421,
+  1796342711
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796326512,
-   "last_ok": 1796342421,
+   "last_ok": 1796342711,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1938,7 +1903,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796342421,
+   "last_ok": 1796342711,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1957,7 +1922,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796342421,
+   "last_ok": 1796342711,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -1981,7 +1946,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796342421,
+   "last_ok": 1796342711,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2816,6 +2781,7 @@
     "5871b828-de03-40a2-ac52-83ee05ca8fcf": 1792798508,
     "589e122b-8999-49a6-8442-c90ddb3b04bf": 1791846997,
     "58a7bc55-d2fe-4a18-8d1c-ad95595dd5fb": 1793054108,
+    "58aee413-587f-4b1c-88ae-43b018862c34": 1796342711,
     "58cf8fe8-1a98-42de-92d9-2a915d02739d": 1791846997,
     "58e64075-6609-418d-a437-22d5c25dd225": 1791846997,
     "58e8369f-2689-4d99-a38e-37e807ad938d": 1792764309,
@@ -3049,6 +3015,7 @@
     "6e2de8e6-b0dd-45d3-915d-9fc952cc4a7f": 1791846997,
     "6e6e8a0d-abd2-4f63-a9c0-d64af46f366d": 1793228708,
     "6ea63dd4-4190-48d9-ae8a-c266e90f3449": 1793921709,
+    "6ee86cce-994f-4bd6-84a4-30d100dce5fc": 1796342711,
     "6ef197b4-1ae6-4a42-a81e-80e6283959fd": 1791846997,
     "6f0ac1d2-020c-4403-bbe7-85b5e31d912d": 1791846997,
     "6f0dbd5a-a41a-4a05-a5f4-7fa193dbc2ab": 1791846997,
@@ -4158,6 +4125,7 @@
     "dae50b6f-3c3c-4e59-bfb9-a823062c400b": 1795565111,
     "daf99b0e-4371-462e-b53a-e14ed9293896": 1796171717,
     "db1e4fb4-a7e7-4c57-ae1c-7ffdab053208": 1791846997,
+    "db31bbf9-580a-478b-90cd-271c77d5ec39": 1796342711,
     "db3236dd-b511-42c0-8fb7-2cc562c92c0f": 1792191908,
     "db405cf7-9ded-4c4b-9cf2-4121ce1a9ee0": 1795217710,
     "db6f3fe2-dcd1-4426-8502-58670887b096": 1794009908,
@@ -4303,6 +4271,7 @@
     "e9a5e0b0-0a4d-4c94-9bfc-dc97ba351bf8": 1791846997,
     "e9b6d851-286c-4149-93f0-cd51fb5d9b2f": 1795221311,
     "e9b7e6e4-f5c7-447c-bd8d-3c9a764d5f44": 1792764309,
+    "e9e2ec9c-5503-428a-8e79-a1f6cbd3fedd": 1796342711,
     "e9eb6d51-8c37-4196-9134-c0b9b44e674b": 1795827911,
     "e9f762bf-84f1-4e68-b35e-5a0d9d22671a": 1791846997,
     "ea04c8fe-d9e3-4893-a3da-1aee53f5553d": 1791846997,
@@ -4530,11 +4499,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "f7f026015f54e7d07e6343b28a8ca45666614245"
+   "sha": "004848b222737bdb4e5fb58aa7003160d2950bf1"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796342421,
+   "last_ok": 1796342711,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
