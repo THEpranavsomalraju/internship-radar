@@ -1554,14 +1554,28 @@
    "key": "tesla|software engineer intern robotaxi",
    "source": "simplify",
    "ts": 1796351709
+  },
+  {
+   "key": "chick fil a|digital transformation and technology software engineer intern",
+   "source": "simplify",
+   "ts": 1796400312
+  },
+  {
+   "key": "carebridge|engineering intern",
+   "source": "simplify",
+   "ts": 1796400312
+  },
+  {
+   "key": "costar group|data science intern",
+   "source": "simplify",
+   "ts": 1796400312
   }
  ],
  "last_heartbeat": "2026-12-04",
- "last_run": 1796400065,
- "push_count": 1,
+ "last_run": 1796400312,
+ "push_count": 4,
  "push_day": "2026-12-04",
  "runs": [
-  1796313911,
   1796314213,
   1796314514,
   1796314814,
@@ -1850,13 +1864,14 @@
   1796399412,
   1796399711,
   1796400028,
-  1796400065
+  1796400065,
+  1796400312
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796391320,
-   "last_ok": 1796400065,
+   "last_ok": 1796400312,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1878,7 +1893,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796400065,
+   "last_ok": 1796400312,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1897,7 +1912,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796400065,
+   "last_ok": 1796400312,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -1921,7 +1936,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796400065,
+   "last_ok": 1796400312,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -1983,6 +1998,7 @@
     "05c9b1e2-1f2b-4278-a44f-e94d1a919981": 1791846997,
     "05db4a21-e875-4682-901f-209b175e2597": 1791943507,
     "05db53e8-06ac-4c35-9f36-918e9d7ee3c2": 1794270909,
+    "061220e7-e07e-45f6-bc4e-050062808254": 1796400312,
     "062bdbce-e91d-4a7c-aeac-138825e5c279": 1791846997,
     "06372494-a064-40a7-8c24-9ac8b0c381ed": 1796344511,
     "0673c550-4c1f-4d6c-b03d-e2185d8183b0": 1791846997,
@@ -3391,6 +3407,7 @@
     "9511f77b-8a3f-49b1-b411-bee7198a96c1": 1793432108,
     "9540c6d5-a3f9-44ef-bbc8-f2e6f966e07c": 1792492509,
     "95437628-8de3-4f6f-ba65-44f3b0ed0be8": 1792776909,
+    "954f9373-fd46-49bf-abea-1414344ef13f": 1796400312,
     "955f9057-3b81-448d-8411-92be965c2e8a": 1795401310,
     "956d7e6e-0435-403d-877c-4026d34ea7cc": 1793286310,
     "95a232c5-f611-4960-ab8f-79fcd25db5f2": 1791932708,
@@ -4424,6 +4441,7 @@
     "f9783cfd-0933-41da-8102-1c15ae7d9c3c": 1791846997,
     "f99113e1-f288-4983-b8bd-49e4b32664be": 1795653310,
     "f9aac5d5-d4f2-4936-93fc-e6a1cf4306f6": 1791846997,
+    "f9cb0c16-8499-49f3-9846-6dc6e996a4fc": 1796400312,
     "f9cecf37-3d67-4284-acf1-bce7d8f9994e": 1791846997,
     "f9d3638e-909b-4e1a-aac8-bf96a6846a05": 1793871314,
     "f9d36ef7-8b25-4124-a93e-859b264cd811": 1795232110,
@@ -4492,11 +4510,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "7d70f9d1ac92fd99fb002bf438c7466ca9cb5c39"
+   "sha": "7473bac2b18f9814cc529b3c9c611ebf77c55f2e"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796400065,
+   "last_ok": 1796400312,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
