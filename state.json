@@ -1494,14 +1494,18 @@
    "key": "applied materials|product line management intern",
    "source": "simplify",
    "ts": 1796438110
+  },
+  {
+   "key": "preference model|research fellow alignment safety",
+   "source": "simplify",
+   "ts": 1796456110
   }
  ],
  "last_heartbeat": "2026-12-04",
- "last_run": 1796455813,
- "push_count": 0,
+ "last_run": 1796456110,
+ "push_count": 1,
  "push_day": "2026-12-05",
  "runs": [
-  1796369416,
   1796369710,
   1796370014,
   1796370312,
@@ -1791,13 +1795,14 @@
   1796454917,
   1796455213,
   1796455510,
-  1796455813
+  1796455813,
+  1796456110
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796435114,
-   "last_ok": 1796455813,
+   "last_ok": 1796456110,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1820,7 +1825,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796455813,
+   "last_ok": 1796456110,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1839,7 +1844,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796455813,
+   "last_ok": 1796456110,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -1863,7 +1868,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796455813,
+   "last_ok": 1796456110,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3759,6 +3764,7 @@
     "bc4407ea-452d-4ef5-b173-3260a4f7db7b": 1791846997,
     "bc6412bd-7dbe-456e-8c67-d2002acadeaa": 1791846997,
     "bc661e4d-29a0-4de4-bbeb-52f943d960c8": 1791846997,
+    "bc6d749e-26aa-45ee-8c96-5b92e6a1846b": 1796456110,
     "bc91fbea-a1d8-4e14-8446-6d0df9d7a3f3": 1791846997,
     "bcda5eeb-196c-4f8a-a46a-519f22b3a082": 1791846997,
     "bcdcec45-2483-4ebd-8b02-b763219eecec": 1791990308,
@@ -4467,11 +4473,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "abb5d1e2115bbd5bcaf4173465264f875e9d2fd9"
+   "sha": "37054ea4b00ae37c61ecada754249e9a4f7770aa"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796455813,
+   "last_ok": 1796456110,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
