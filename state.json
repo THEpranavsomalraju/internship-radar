@@ -1479,14 +1479,33 @@
    "key": "terrapower|digital twin developer intern",
    "source": "simplify",
    "ts": 1796432710
+  },
+  {
+   "key": "snap|research intern",
+   "source": "simplify",
+   "ts": 1796438110
+  },
+  {
+   "key": "starfish space|software engineer intern",
+   "source": "simplify",
+   "ts": 1796438110
+  },
+  {
+   "key": "terrapower|operations technical data intern",
+   "source": "simplify",
+   "ts": 1796438110
+  },
+  {
+   "key": "applied materials|product line management intern",
+   "source": "simplify",
+   "ts": 1796438110
   }
  ],
  "last_heartbeat": "2026-12-04",
- "last_run": 1796437820,
- "push_count": 38,
+ "last_run": 1796438110,
+ "push_count": 42,
  "push_day": "2026-12-04",
  "runs": [
-  1796351709,
   1796352012,
   1796352312,
   1796352613,
@@ -1776,13 +1795,14 @@
   1796436911,
   1796437212,
   1796437510,
-  1796437820
+  1796437820,
+  1796438110
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796435114,
-   "last_ok": 1796437820,
+   "last_ok": 1796438110,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1805,7 +1825,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796437820,
+   "last_ok": 1796438110,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1824,7 +1844,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796437820,
+   "last_ok": 1796438110,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -1848,7 +1868,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796437820,
+   "last_ok": 1796438110,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2046,6 +2066,7 @@
     "13bbc7c4-2a80-4fd9-a89b-51601d50188c": 1791846997,
     "13be829d-36b1-4a33-8997-a848437dc1a8": 1791846997,
     "13d843af-d524-4b12-9c0c-aeee6eb95956": 1791846997,
+    "13deec22-62db-4b11-acc6-91cc61cf63fc": 1796438110,
     "14051ce6-a050-4a8e-851b-555583f7ba2c": 1793066708,
     "14085e38-d7e6-4dde-89a8-5714d59445d5": 1794499509,
     "140fab22-0b1d-498c-a250-8373856250d9": 1791846997,
@@ -2147,6 +2168,7 @@
     "1ed4dcbd-dc04-4740-93c7-3f5a4478d760": 1795480511,
     "1ee79857-d633-45a7-8e77-d969ec16837d": 1791846997,
     "1ef1101e-e7ee-4594-ac30-7f014265d763": 1794499509,
+    "1ef13ad3-5d4b-4911-8d51-49546d1b1efa": 1796438110,
     "1f084ca4-0b4b-41c7-a004-ffa649ae554a": 1791846997,
     "1f33dede-1d64-4aeb-8345-18c5ceabdf28": 1791846997,
     "1f65e1dc-4f67-432b-822e-9d4bf09cfc3d": 1791846997,
@@ -3871,6 +3893,7 @@
     "c83bdc1d-5eb0-41f6-a236-0a2822d82b7b": 1793867708,
     "c86c9881-be39-476e-bd6e-cea47d90c1c4": 1794267309,
     "c8718487-1c23-48cb-9c04-3d4d44bc977b": 1794846909,
+    "c877731f-88a4-44d1-85b7-eab9d5e72212": 1796438110,
     "c87cc8c3-da35-4f50-9ee0-cc9cac12c4b0": 1792449309,
     "c8aca959-9a59-41e5-b70f-6b65d4b67856": 1791846997,
     "c8b511a6-31c5-4ba5-843a-97f6c293304c": 1791846997,
@@ -4303,6 +4326,7 @@
     "f158d40c-7336-4126-86b0-37feccb18594": 1795133107,
     "f18879c8-741c-4bb0-a152-89ea9d98844e": 1791846997,
     "f1913663-f443-410e-930f-eb7dff9c3450": 1791846997,
+    "f19abac7-34db-421e-bbfb-6b4bf288fca8": 1796438110,
     "f1a4558f-cc89-48e1-8df1-49420374b44d": 1791846997,
     "f1c48f63-d8ea-4e90-8539-67591d5ad08f": 1793664309,
     "f1ef6d6c-618e-4935-8928-f02675833955": 1791846997,
@@ -4448,11 +4472,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "4bb3a675245f9604f45b88466887fa3ff26c2e9f"
+   "sha": "be405535f3321859214b9cc07d58f79386e477f7"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796437820,
+   "last_ok": 1796438110,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
