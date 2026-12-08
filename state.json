@@ -1,111 +1,6 @@
 {
  "alerts": [
   {
-   "key": "arete|science software development intern",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "contoro robotics|robotics software engineer intern autonomy automation",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "northrop grumman|software engineering intern colorado springs co",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "sallie mae|cloud ops intern",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "cadence|software engineering intern circuit simulation",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "capital technology group|internship software development",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "first resonance|software engineering intern platform",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "genentech|intern software engineer robotics lab automation",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "kla|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "leidos|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "lifeway|internship front end engineer",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "lifeway|internship software engineer full stack back end",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "motorola solutions|mission critical networks software engineer internship",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "northrop grumman|software test engineering intern roy ut",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "oscar|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "rockwell automation|intern software engineer",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "samsung|software development engineer intern",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "takeda|internship program digital complaint system developer",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "t mobile|database platform engineering site reliability engineering sre internship",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "trimble|ai software developer engineer in test intern",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
-   "key": "zoll|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1795558511
-  },
-  {
    "key": "wsp|geographic information systems science intern",
    "source": "simplify",
    "ts": 1795565111
@@ -1622,11 +1517,10 @@
   }
  ],
  "last_heartbeat": "2026-12-08",
- "last_run": 1796767816,
+ "last_run": 1796768121,
  "push_count": 5,
  "push_day": "2026-12-08",
  "runs": [
-  1796681711,
   1796682012,
   1796682311,
   1796682616,
@@ -1914,13 +1808,14 @@
   1796766910,
   1796767220,
   1796767512,
-  1796767816
+  1796767816,
+  1796768121
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796761512,
-   "last_ok": 1796767816,
+   "last_ok": 1796768121,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1944,7 +1839,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796767816,
+   "last_ok": 1796768121,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1963,7 +1858,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796767816,
+   "last_ok": 1796768121,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -1987,7 +1882,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796767816,
+   "last_ok": 1796768121,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -4646,7 +4541,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796767816,
+   "last_ok": 1796768121,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
