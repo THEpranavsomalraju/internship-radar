@@ -1594,14 +1594,33 @@
    "key": "proofpoint|ai engineer intern",
    "source": "simplify",
    "ts": 1796691912
+  },
+  {
+   "key": "microsoft|software engineer intern opportunities for university students coreai redmond wa",
+   "source": "speedyapply",
+   "ts": 1796694317
+  },
+  {
+   "key": "aerospace|cloud solutions engineer site reliability grad intern",
+   "source": "speedyapply",
+   "ts": 1796694317
+  },
+  {
+   "key": "ally bank|internship technology software engineering",
+   "source": "speedyapply",
+   "ts": 1796694317
+  },
+  {
+   "key": "state street|software engineering intern full time internship jan june",
+   "source": "speedyapply",
+   "ts": 1796694317
   }
  ],
  "last_heartbeat": "2026-12-07",
- "last_run": 1796694015,
- "push_count": 32,
+ "last_run": 1796694317,
+ "push_count": 36,
  "push_day": "2026-12-07",
  "runs": [
-  1796607910,
   1796608214,
   1796608509,
   1796608818,
@@ -1885,13 +1904,14 @@
   1796693111,
   1796693414,
   1796693709,
-  1796694015
+  1796694015,
+  1796694317
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796674816,
-   "last_ok": 1796694015,
+   "last_ok": 1796694317,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1914,7 +1934,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796694015,
+   "last_ok": 1796694317,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1933,7 +1953,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796694015,
+   "last_ok": 1796694317,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -1957,7 +1977,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796694015,
+   "last_ok": 1796694317,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -4609,7 +4629,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796694015,
+   "last_ok": 1796694317,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
@@ -4617,6 +4637,7 @@
     "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666": 1791846997,
     "https://aero.wd5.myworkdayjobs.com/en-US/external/job/Chantilly-VA/XMLNAME-2027-Software-Engineering-Grad-Intern_R016759": 1792688415,
     "https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-Cloud-Solutions-Engineer---Site-Reliability-Grad-Intern_R016715": 1793123412,
+    "https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-Cloud-Solutions-Engineer---Site-Reliability-Grad-Intern_R017397": 1796694317,
     "https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-Cloud-Solutions-Engineer---Site-Reliability-Undergrad-Intern_R016714": 1792514711,
     "https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-Cloud-Solutions-Engineer---Site-Reliability-Undergrad-Intern_R016936": 1792688415,
     "https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-Software-Engineering-Grad-Intern_R017101": 1793821211,
@@ -4640,6 +4661,7 @@
     "https://alliancedata.wd5.myworkdayjobs.com/en-US/breadfinancial_us/job/Columbus-OH/Intern---Software-Engineering_R1013421": 1794948310,
     "https://alliedsolutions.wd501.myworkdayjobs.com/en-US/allied_external/job/Carmel-IN/Software-Delivery-Management-Intern_R-011086": 1791846997,
     "https://allstate.wd5.myworkdayjobs.com/en-US/sourcing_event/job/USA---NC-Remote/Arity---Software-Engineer-Intern_R36266": 1792856709,
+    "https://ally.wd1.myworkdayjobs.com/en-US/ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501": 1796694317,
     "https://alston.wd1.myworkdayjobs.com/en-US/externalcareer/job/Atlanta/Developer-Intern_JR100986": 1792168215,
     "https://amat.wd1.myworkdayjobs.com/en-US/external/job/Santa-ClaraCA/XMLNAME-2027-Summer-Intern--Software-Engineer--Bachelors-Degree--Santa-Clara-_R2630672": 1792688415,
     "https://ameren.wd1.myworkdayjobs.com/en-US/collegiate/job/St-Louis-MO/Intern--Robotics--AI--OT--Software-development-_033945": 1795728015,
@@ -4678,6 +4700,7 @@
     "https://apply.careers.microsoft.com/careers/job/1970393557044771": 1793039708,
     "https://apply.careers.microsoft.com/careers/job/1970393557054069": 1793908209,
     "https://apply.careers.microsoft.com/careers/job/1970393557075527": 1795813218,
+    "https://apply.careers.microsoft.com/careers/job/1970393557114913": 1796694317,
     "https://apply.workable.com/bask-health-1/j/98DB106D88/": 1794598221,
     "https://apply.workable.com/bask-health-1/j/9C2964C7CD/": 1794598221,
     "https://apply.workable.com/bask-health-1/j/E81C7F7D3B/": 1794598221,
@@ -4862,6 +4885,7 @@
     "https://careers.nintendo.com/?gh_jid=4473550009": 1793466611,
     "https://careers.nintendo.com/?gh_jid=4473568009": 1793466611,
     "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/350821": 1795119610,
+    "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/352642": 1796694317,
     "https://careers.qualcomm.com/careers/job/446720740529": 1795813218,
     "https://careers.qualcomm.com/careers/job/446720741668": 1795813218,
     "https://careers.roblox.com/jobs/8072713?gh_jid=8072713": 1791846997,
@@ -5734,6 +5758,9 @@
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Systems-Software-Intern--Aerial-PHY--Summer-2027_JR2026530": 1792688415,
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-TX-Austin/AI-Systems-Software-Engineering-Intern---Summer-2027_JR2027170": 1793466611,
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607": 1793466611,
+    "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003985": 1796694317,
+    "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003986-1": 1796694317,
+    "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987": 1796694317,
     "https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982": 1796501711,
     "https://oscarhealth.com/careers/jobs?gh_jid=8407472": 1795558511,
     "https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/oshkosh/job/Dodge-Center-Minnesota-United-States/Engineer-Intern---Software--Summer-2026-_R49786": 1791846997,
@@ -5841,6 +5868,7 @@
     "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1": 1795119610,
     "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272": 1795119610,
     "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504": 1795728015,
+    "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Princeton-New-Jersey/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235": 1796694317,
     "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232": 1795119610,
     "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234": 1795119610,
     "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732": 1796309716,
@@ -6087,7 +6115,7 @@
     "https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern": 1794598221,
     "https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI": 1794598221
    },
-   "sha": "c4d0b39117b84d18e28e9adce40d6cddb3131294"
+   "sha": "4c805adcd0d13e7b783aa2b1d6fe505e4bfcc678"
   }
  },
  "started": 1791846997
