@@ -1579,14 +1579,28 @@
    "key": "smartsheet|software engineering intern table team",
    "source": "simplify",
    "ts": 1796688310
+  },
+  {
+   "key": "northrop grumman|ai and data analyst intern",
+   "source": "simplify",
+   "ts": 1796691912
+  },
+  {
+   "key": "underwriters laboratories|data science intern",
+   "source": "simplify",
+   "ts": 1796691912
+  },
+  {
+   "key": "proofpoint|ai engineer intern",
+   "source": "simplify",
+   "ts": 1796691912
   }
  ],
  "last_heartbeat": "2026-12-07",
- "last_run": 1796691619,
- "push_count": 29,
+ "last_run": 1796691912,
+ "push_count": 32,
  "push_day": "2026-12-07",
  "runs": [
-  1796605511,
   1796605812,
   1796606111,
   1796606411,
@@ -1870,13 +1884,14 @@
   1796690711,
   1796691012,
   1796691309,
-  1796691619
+  1796691619,
+  1796691912
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796674816,
-   "last_ok": 1796691619,
+   "last_ok": 1796691912,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1899,7 +1914,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796691619,
+   "last_ok": 1796691912,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1918,7 +1933,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796691619,
+   "last_ok": 1796691912,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -1942,7 +1957,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796691619,
+   "last_ok": 1796691912,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2525,6 +2540,7 @@
     "3cb45823-f475-44c7-aaca-4a1335faf6ff": 1791846997,
     "3cf86e15-c45a-4a95-b5cf-55e5af0e518a": 1793923509,
     "3d2205a0-6089-401d-acc1-cb0542916a3d": 1791846997,
+    "3d456d2f-2661-4823-aeb9-5b07e34b4c3a": 1796691912,
     "3d67817e-0fda-4e2d-a390-58eb5f728d03": 1795507511,
     "3d769859-1b78-490a-81be-a7cf9bc054bf": 1791846997,
     "3d95bcdf-2f09-4165-bc24-f02c7f7ad6e7": 1791846997,
@@ -2557,6 +2573,7 @@
     "4060f153-ab15-44d4-9f86-1bf555dbf0f7": 1791846997,
     "40777e16-e8c0-49d2-9b63-a8911984fcc1": 1794355509,
     "40788700-c5a9-4875-9193-d098f17dbbd8": 1793054108,
+    "4086daaa-9c7d-431c-99b0-11b9e21952b8": 1796691912,
     "409234c7-ba68-4f69-9989-b96ed2ba2479": 1795831510,
     "40a73eb1-1878-4203-a116-82e2ad5c39c2": 1791846997,
     "40b71b2b-e44f-4d99-a8b6-011a27a63466": 1794355509,
@@ -3012,6 +3029,7 @@
     "6b04973d-41fd-4c44-990d-0a01f8ce700e": 1794528308,
     "6b40d21a-c1fb-40c7-867b-c093208634df": 1796427314,
     "6b449a8b-e1a2-4ab1-984d-36413f2940f2": 1795217710,
+    "6b4bf2f4-520c-443a-a366-8a6e611e737a": 1796691912,
     "6b57ac18-b109-4566-a7ef-80abeefd8757": 1793428508,
     "6b7cee21-6bc2-48ee-ae5b-6a9d9abab9e3": 1791846997,
     "6b9356cd-5444-42ad-853c-c9263389f2bf": 1792105509,
@@ -3683,6 +3701,7 @@
     "ac037a9c-f763-4262-beaf-c091d10bf894": 1791846997,
     "ac16b37b-d5ee-4a02-8d77-305bc1ab5168": 1791846997,
     "ac3e3883-21b0-4ad1-8011-bf5060c01aab": 1791846997,
+    "ac439b9e-f181-49b4-8c99-d03558039e49": 1796691912,
     "acaafa81-6155-4e77-8d56-dc8aac3847d6": 1791846997,
     "acafb8f1-75b4-44f1-8450-4628ddf3b8a1": 1791846997,
     "acdde243-0f17-46cc-91ac-b5f567a5d43a": 1796171717,
@@ -4586,11 +4605,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "4a9a089deb1a745913a614146032f6fdc85950de"
+   "sha": "81f66ec94dae46e65189d40d6ce7ea5272029bce"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796691619,
+   "last_ok": 1796691912,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
