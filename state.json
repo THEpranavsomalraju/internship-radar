@@ -1634,11 +1634,16 @@
    "key": "absci|ai research intern antibody design",
    "source": "simplify",
    "ts": 1796774710
+  },
+  {
+   "key": "geico|tdp software and ai intern",
+   "source": "simplify",
+   "ts": 1796776510
   }
  ],
  "last_heartbeat": "2026-12-08",
- "last_run": 1796776219,
- "push_count": 27,
+ "last_run": 1796776510,
+ "push_count": 28,
  "push_day": "2026-12-08",
  "runs": [
   1796690110,
@@ -1929,13 +1934,14 @@
   1796775311,
   1796775613,
   1796775911,
-  1796776219
+  1796776219,
+  1796776510
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796761512,
-   "last_ok": 1796776219,
+   "last_ok": 1796776510,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1959,7 +1965,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796776219,
+   "last_ok": 1796776510,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1978,7 +1984,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796776219,
+   "last_ok": 1796776510,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2002,7 +2008,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796776219,
+   "last_ok": 1796776510,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -4182,6 +4188,7 @@
     "d0db8f05-2c60-4b81-919a-f0aa54b9cb8c": 1792710308,
     "d0e6095d-b7d9-4b98-9b30-5bc4f60fed04": 1791846997,
     "d137be2c-8b95-45e3-8643-b051bb55469f": 1791846997,
+    "d14b5b14-0f14-471d-a7f2-84f89afe4ccd": 1796776510,
     "d16387c0-00df-452f-95bb-dd8aab25a372": 1791846997,
     "d1768aee-f240-4353-b609-278b04785c95": 1791846997,
     "d17e5d11-0c99-4b04-8f93-f236cbf56190": 1796774710,
@@ -4686,11 +4693,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "5ab1d2ceafde28ba3f9a0c8319b7794123d66e9f"
+   "sha": "f3447bb666bd8d1c9815c658c07de9149613906b"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796776219,
+   "last_ok": 1796776510,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
