@@ -1,11 +1,6 @@
 {
  "alerts": [
   {
-   "key": "waters|it digital intern",
-   "source": "simplify",
-   "ts": 1795624510
-  },
-  {
    "key": "mantech|c developer intern",
    "source": "simplify",
    "ts": 1795651515
@@ -1639,14 +1634,28 @@
    "key": "elevance health|undergraduate clinical analytics intern",
    "source": "simplify",
    "ts": 1796832310
+  },
+  {
+   "key": "persona ai|data collection engineer intern",
+   "source": "simplify",
+   "ts": 1796834112
+  },
+  {
+   "key": "persona ai|reinforcement learning engineer intern",
+   "source": "simplify",
+   "ts": 1796834112
+  },
+  {
+   "key": "persona ai|perception engineer intern",
+   "source": "simplify",
+   "ts": 1796834112
   }
  ],
  "last_heartbeat": "2026-12-09",
- "last_run": 1796833819,
- "push_count": 8,
+ "last_run": 1796834112,
+ "push_count": 11,
  "push_day": "2026-12-09",
  "runs": [
-  1796747711,
   1796748012,
   1796748312,
   1796748615,
@@ -1934,13 +1943,14 @@
   1796832912,
   1796833214,
   1796833511,
-  1796833819
+  1796833819,
+  1796834112
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796826618,
-   "last_ok": 1796833819,
+   "last_ok": 1796834112,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1964,7 +1974,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796833819,
+   "last_ok": 1796834112,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1983,7 +1993,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796833819,
+   "last_ok": 1796834112,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2007,7 +2017,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796833819,
+   "last_ok": 1796834112,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -4055,6 +4065,7 @@
     "c44ccf4f-7352-4f14-9f9d-43ce7522c340": 1791846997,
     "c454abc2-a511-45d0-87e5-5aad1b28f7d5": 1794278108,
     "c45d6747-0e0d-45b4-9ed9-536860528fa0": 1791846997,
+    "c4a06386-3bb3-43fb-9952-3b64ef117cc6": 1796834112,
     "c4b65c8c-e5ad-4eca-8dfb-2f8e0e65b841": 1793237707,
     "c4c07e6a-44f8-4847-ba4c-378473c3515f": 1794900909,
     "c4cc35c2-b5a9-489d-bd2f-538c715c8761": 1795217710,
@@ -4267,6 +4278,7 @@
     "d7811a02-7fd5-4ed0-a32a-d9a4ec9a068f": 1792449309,
     "d7896522-5218-4362-8092-60cacc29a642": 1791846997,
     "d791060f-6a57-4c7b-a9fb-c69548cdac7e": 1791902109,
+    "d7921e2b-0c8a-4d12-8423-ca53451054b6": 1796834112,
     "d7a85e33-f117-40b4-a249-aec08587e7cf": 1792460107,
     "d7aa686a-75f3-47ef-b6da-5f9cd9b85c2a": 1791846997,
     "d7cb67a6-930f-4fc0-a3b7-3f7d47bcdb31": 1791846997,
@@ -4604,6 +4616,7 @@
     "f69b1fe1-5609-456a-a106-4867c3437ee0": 1792452908,
     "f6a2b87f-8d79-42e5-b672-1818e34256c5": 1792452908,
     "f6b73d49-ad99-40ba-844a-4f885a901a91": 1791857109,
+    "f6d3db40-4cc1-4bf9-b809-a3cc4fa9660b": 1796834112,
     "f6fb04a7-b7e2-4890-8a03-fe80a235e6e5": 1791846997,
     "f7015ad1-d3cf-45a2-ae0f-87c97d1f7db9": 1796686511,
     "f7300419-4cb7-4b86-bb44-cac2e3d6a836": 1794528308,
@@ -4700,11 +4713,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "6a8a783082fb82dfef644d03997bb1526317dda8"
+   "sha": "d64620e3bf7374659118e1cb41a8e928fd48b6c1"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796833819,
+   "last_ok": 1796834112,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
