@@ -1609,14 +1609,18 @@
    "key": "geico|tdp software and ai intern",
    "source": "simplify",
    "ts": 1796776510
+  },
+  {
+   "key": "epri|energy supply student internship data analytics and data science intern",
+   "source": "simplify",
+   "ts": 1796801710
   }
  ],
  "last_heartbeat": "2026-12-08",
- "last_run": 1796801415,
- "push_count": 0,
+ "last_run": 1796801710,
+ "push_count": 1,
  "push_day": "2026-12-09",
  "runs": [
-  1796715017,
   1796715311,
   1796715612,
   1796715912,
@@ -1906,13 +1910,14 @@
   1796800512,
   1796800811,
   1796801111,
-  1796801415
+  1796801415,
+  1796801710
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796783112,
-   "last_ok": 1796801415,
+   "last_ok": 1796801710,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -1936,7 +1941,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796801415,
+   "last_ok": 1796801710,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -1955,7 +1960,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796801415,
+   "last_ok": 1796801710,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -1979,7 +1984,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796801415,
+   "last_ok": 1796801710,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2336,6 +2341,7 @@
     "23c15372-9632-404c-a541-af54e55a15f8": 1795142109,
     "23d6cc2e-855b-4458-a689-002cda7f4705": 1791846997,
     "23dd65c5-13d1-4c38-bf1f-afc1366796ee": 1791846997,
+    "23ea0c88-6c4a-40e3-b961-b506a58cf873": 1796801710,
     "23f42855-d656-4288-b470-cbc2fb8f3bbd": 1791846997,
     "243281e3-c7a9-42b8-a213-52ebfb710113": 1795919709,
     "24381402-1346-48ef-9e6d-909cd81ca7d5": 1793750709,
@@ -4664,11 +4670,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "9055c3e48fd0ce37b22711e8fd41ebbb2f3fe3dd"
+   "sha": "f648a6470db13614596b744c82f9ef4649c20891"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796801415,
+   "last_ok": 1796801710,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
