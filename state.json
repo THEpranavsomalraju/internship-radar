@@ -1,116 +1,6 @@
 {
  "alerts": [
   {
-   "key": "nvidia|developer technology intern ai",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "nvidia|software engineering intern simulation technology",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "coderabbit|software engineer intern",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "ixl learning|software engineer intern",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "apex technology|flight software engineering internship",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "apex technology|software engineering operating systems internship",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "asml|internship software engineer",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "asml|internship timing and energy software",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "best egg|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "carrier|software controls engineering intern",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "digital control|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "sambanova systems|cloud platform engineer intern san jose",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "signet jewelers|software engineering intern digital commerce",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "waters|it intern software development platform engineer",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "xona space systems|software engineering engineering productivity intern",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "ameren|intern robotics ai ot software development",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "apex technology|software engineer test automation internship",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "gdit|gdit internship program ai ml software development and engineering internship",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "hewlett packard enterprise|cloud security engagement intern",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "motorola solutions|software engineering intern internship program",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "qinetiq|software engineer intern",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
-   "key": "york space systems|ground software engineering intern",
-   "source": "speedyapply",
-   "ts": 1795728015
-  },
-  {
    "key": "atoms|software engineer intern",
    "source": "simplify",
    "ts": 1795746910
@@ -1837,12 +1727,10 @@
   }
  ],
  "last_heartbeat": "2026-12-10",
- "last_run": 1796937613,
+ "last_run": 1796937911,
  "push_count": 7,
  "push_day": "2026-12-10",
  "runs": [
-  1796851213,
-  1796851510,
   1796851816,
   1796852111,
   1796852412,
@@ -2130,13 +2018,14 @@
   1796936713,
   1796937012,
   1796937316,
-  1796937613
+  1796937613,
+  1796937911
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796935215,
-   "last_ok": 1796937613,
+   "last_ok": 1796937911,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2160,7 +2049,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796937613,
+   "last_ok": 1796937911,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2179,7 +2068,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796937613,
+   "last_ok": 1796937911,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2203,7 +2092,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796937613,
+   "last_ok": 1796937911,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -4940,7 +4829,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796937613,
+   "last_ok": 1796937911,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
