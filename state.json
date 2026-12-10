@@ -1,11 +1,6 @@
 {
  "alerts": [
   {
-   "key": "opensesame|software engineer intern",
-   "source": "simplify",
-   "ts": 1795660511
-  },
-  {
    "key": "blizzard entertainment|tech art intern",
    "source": "simplify",
    "ts": 1795665909
@@ -1724,11 +1719,16 @@
    "key": "viasat|full stack software engineer intern",
    "source": "simplify",
    "ts": 1796862918
+  },
+  {
+   "key": "astrazeneca|research assistant intern ai drug discovery in preclinical hematology",
+   "source": "simplify",
+   "ts": 1796870112
   }
  ],
  "last_heartbeat": "2026-12-09",
- "last_run": 1796869814,
- "push_count": 31,
+ "last_run": 1796870112,
+ "push_count": 32,
  "push_day": "2026-12-09",
  "runs": [
   1796783719,
@@ -2020,13 +2020,14 @@
   1796868915,
   1796869213,
   1796869510,
-  1796869814
+  1796869814,
+  1796870112
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
-   "last_full": 1796848218,
-   "last_ok": 1796869814,
+   "last_full": 1796870114,
+   "last_ok": 1796870112,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2050,7 +2051,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796869814,
+   "last_ok": 1796870112,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2069,7 +2070,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796869814,
+   "last_ok": 1796870112,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2093,7 +2094,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796869814,
+   "last_ok": 1796870112,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2322,6 +2323,7 @@
     "15636fe2-413f-4e5d-b6c9-0d42dc5edc5f": 1791846997,
     "15714a59-bfd1-402a-8df7-ff72cb66194c": 1796141116,
     "157c3d24-c5e0-4535-9ed2-0627c925c4cc": 1791846997,
+    "15bb018d-b34c-43c5-aedd-34e5959886e6": 1796870112,
     "15dc91f7-a293-402d-901f-811134f675ec": 1791846997,
     "1608b956-c070-4a4f-ba60-5c4f0ad87021": 1796254511,
     "160dce7d-d418-4675-8ae3-901527a5de03": 1791846997,
@@ -4817,11 +4819,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "df897b791e1d32580112005a5fa97594c6036a9e"
+   "sha": "68a12308cadab36e4ec24bdabe00e4fc76be8e01"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796869814,
+   "last_ok": 1796870112,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
