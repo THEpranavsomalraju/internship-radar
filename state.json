@@ -1809,15 +1809,28 @@
    "key": "nokia|quantum information research intern",
    "source": "simplify",
    "ts": 1796904311
+  },
+  {
+   "key": "kla|edge ai smart sensors intern",
+   "source": "simplify",
+   "ts": 1796918711
+  },
+  {
+   "key": "johnson controls|software engineer intern",
+   "source": "simplify",
+   "ts": 1796918711
+  },
+  {
+   "key": "clearedge|software engineer intern artificial intelligence machine learning",
+   "source": "simplify",
+   "ts": 1796918711
   }
  ],
  "last_heartbeat": "2026-12-10",
- "last_run": 1796918420,
- "push_count": 2,
+ "last_run": 1796918711,
+ "push_count": 5,
  "push_day": "2026-12-10",
  "runs": [
-  1796832026,
-  1796832310,
   1796832612,
   1796832912,
   1796833214,
@@ -2106,13 +2119,14 @@
   1796917518,
   1796917822,
   1796918111,
-  1796918420
+  1796918420,
+  1796918711
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796913614,
-   "last_ok": 1796918420,
+   "last_ok": 1796918711,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2136,7 +2150,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796918420,
+   "last_ok": 1796918711,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2155,7 +2169,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796918420,
+   "last_ok": 1796918711,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2179,7 +2193,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796918420,
+   "last_ok": 1796918711,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2610,6 +2624,7 @@
     "2ad07235-f2f9-4156-b729-afd7942895fc": 1793153108,
     "2af4ca94-a7c2-4090-808d-1cdb480ca83b": 1795827911,
     "2b041c35-8b41-4e11-ab87-232b37636213": 1794587709,
+    "2b21a956-c258-4d06-9442-300f3dc6d5fc": 1796918711,
     "2b447abf-4a95-4c48-a2bb-10f5a7870bdc": 1791846997,
     "2b4f0591-67a0-4766-a1d6-6e8758c4128f": 1792019108,
     "2b618d42-4ed5-4c28-afba-944f17ce61fd": 1792625710,
@@ -3960,12 +3975,14 @@
     "aae4a505-73ce-45bf-9d8a-59cad4c243e2": 1796268911,
     "aaeb44bf-c9ec-46e3-989c-e8594be3ac17": 1791846997,
     "aaed6a57-f590-49ac-8e77-d080f6f2de89": 1793111708,
+    "aafa0877-37da-4e61-aae8-7c27a11f8f83": 1796918711,
     "ab6cb65d-01c3-421d-bc8b-48584e8d4cba": 1791846997,
     "ab6d1cf4-f0b7-43c9-be13-a1185c95297f": 1792766109,
     "ab71e756-dbd0-4a94-b908-7c717a3fcfaf": 1792449309,
     "ab79b84d-56f2-406c-9ebf-574b50094ada": 1795221311,
     "ab7db137-6bfb-44c8-b942-65fa917594d7": 1796774710,
     "abb57f20-6dfd-4460-a71d-acff04ae3e84": 1793664309,
+    "abb64ca5-8096-419c-b9de-0729219e105c": 1796918711,
     "abdd970b-9c82-4b36-8726-8b1974f2ab7e": 1793432108,
     "abedfbfb-5d56-4e56-a4bc-2ce1b5424f8d": 1792116308,
     "abf84bbc-9f9b-4db5-8637-7b7772fb25e4": 1791846997,
@@ -4754,6 +4771,7 @@
     "f1a4558f-cc89-48e1-8df1-49420374b44d": 1791846997,
     "f1c48f63-d8ea-4e90-8539-67591d5ad08f": 1793664309,
     "f1ef6d6c-618e-4935-8928-f02675833955": 1791846997,
+    "f22c7fd2-abd5-49d5-b01e-ab45c4b89dc4": 1796918711,
     "f271bfa3-e723-416b-aad4-0a6cf6f4f19e": 1791846997,
     "f27d4db4-22be-4779-8dba-e9009de6ab08": 1793867708,
     "f28aedd1-22b4-4a36-90d1-229abb4d2321": 1795829710,
@@ -4906,11 +4924,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "86ee206705af4f4473647586f969efd49dad7521"
+   "sha": "8fc18838bd7699f2eafba79c098196c3dd23ca57"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796918420,
+   "last_ok": 1796918711,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
