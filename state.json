@@ -1804,11 +1804,16 @@
    "key": "viasat|cybersecurity software engineer intern",
    "source": "speedyapply",
    "ts": 1796870711
+  },
+  {
+   "key": "nokia|quantum information research intern",
+   "source": "simplify",
+   "ts": 1796904311
   }
  ],
  "last_heartbeat": "2026-12-09",
- "last_run": 1796904025,
- "push_count": 0,
+ "last_run": 1796904311,
+ "push_count": 1,
  "push_day": "2026-12-10",
  "runs": [
   1796817912,
@@ -2100,13 +2105,14 @@
   1796903112,
   1796903414,
   1796903709,
-  1796904025
+  1796904025,
+  1796904311
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796892014,
-   "last_ok": 1796904025,
+   "last_ok": 1796904311,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2130,7 +2136,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796904025,
+   "last_ok": 1796904311,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2149,7 +2155,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796904025,
+   "last_ok": 1796904311,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2173,7 +2179,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796904025,
+   "last_ok": 1796904311,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -4751,6 +4757,7 @@
     "f271bfa3-e723-416b-aad4-0a6cf6f4f19e": 1791846997,
     "f27d4db4-22be-4779-8dba-e9009de6ab08": 1793867708,
     "f28aedd1-22b4-4a36-90d1-229abb4d2321": 1795829710,
+    "f2bde32f-842d-4782-9dd7-eca0e954172b": 1796904311,
     "f314730e-f20b-4616-a2f5-0a38cc3aed0b": 1792191908,
     "f34b1f76-8c04-44e3-af69-ab94a7694d4b": 1791846997,
     "f351f3ac-9b5b-4f88-b7bf-8c3cce1a1df0": 1792163109,
@@ -4899,11 +4906,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "5292418b2a3ae8c901a31d1becb3506b083d309f"
+   "sha": "ea8746fbe35ae05dbd1b2e4efc8a7adaec9087aa"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796904025,
+   "last_ok": 1796904311,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
