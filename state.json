@@ -1824,14 +1824,23 @@
    "key": "clearedge|software engineer intern artificial intelligence machine learning",
    "source": "simplify",
    "ts": 1796918711
+  },
+  {
+   "key": "port authority ny nj|intern regional planning",
+   "source": "simplify",
+   "ts": 1796920511
+  },
+  {
+   "key": "universal health services|software engineer intern",
+   "source": "simplify",
+   "ts": 1796920511
   }
  ],
  "last_heartbeat": "2026-12-10",
- "last_run": 1796920218,
- "push_count": 5,
+ "last_run": 1796920511,
+ "push_count": 7,
  "push_day": "2026-12-10",
  "runs": [
-  1796833819,
   1796834112,
   1796834418,
   1796834713,
@@ -2121,13 +2130,14 @@
   1796919315,
   1796919613,
   1796919911,
-  1796920218
+  1796920218,
+  1796920511
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796913614,
-   "last_ok": 1796920218,
+   "last_ok": 1796920511,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2151,7 +2161,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796920218,
+   "last_ok": 1796920511,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2170,7 +2180,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796920218,
+   "last_ok": 1796920511,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2194,7 +2204,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796920218,
+   "last_ok": 1796920511,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2404,6 +2414,7 @@
     "14051ce6-a050-4a8e-851b-555583f7ba2c": 1793066708,
     "14085e38-d7e6-4dde-89a8-5714d59445d5": 1794499509,
     "140fab22-0b1d-498c-a250-8373856250d9": 1791846997,
+    "14310319-b6b8-43fb-a35c-ed6927541957": 1796920511,
     "14448cc0-3d1c-4951-95e8-357816e7a042": 1791846997,
     "14536234-60d9-4e3f-a4e0-395db39bd0ea": 1791846997,
     "1461f1f6-683f-4743-a11d-5779aebc0f59": 1792191908,
@@ -4263,6 +4274,7 @@
     "c36ab777-30bb-4843-9f8e-eb51269d6083": 1791846997,
     "c3c60bf7-f580-4aaa-ab45-84224b74cdbb": 1793228708,
     "c3cdc8d7-6453-4372-998a-5b325638910a": 1792105509,
+    "c4157ca6-6683-4211-a89c-4017ce63e8bf": 1796920511,
     "c44ccf4f-7352-4f14-9f9d-43ce7522c340": 1791846997,
     "c454abc2-a511-45d0-87e5-5aad1b28f7d5": 1794278108,
     "c45d6747-0e0d-45b4-9ed9-536860528fa0": 1791846997,
@@ -4925,11 +4937,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "8fc18838bd7699f2eafba79c098196c3dd23ca57"
+   "sha": "cb4ec6c02d9f669f746d58904e4b90d5a912dc34"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796920218,
+   "last_ok": 1796920511,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
