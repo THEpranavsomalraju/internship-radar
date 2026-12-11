@@ -1834,11 +1834,21 @@
    "key": "general dynamics information technology|cloud developer intern",
    "source": "simplify",
    "ts": 1796949313
+  },
+  {
+   "key": "lucid motors|adas product benchmarking analytics intern",
+   "source": "simplify",
+   "ts": 1796956510
+  },
+  {
+   "key": "planet labs|software engineer intern enterprise ai",
+   "source": "simplify",
+   "ts": 1796956510
   }
  ],
  "last_heartbeat": "2026-12-10",
- "last_run": 1796956218,
- "push_count": 25,
+ "last_run": 1796956510,
+ "push_count": 27,
  "push_day": "2026-12-10",
  "runs": [
   1796870112,
@@ -2130,13 +2140,14 @@
   1796955314,
   1796955614,
   1796955911,
-  1796956218
+  1796956218,
+  1796956510
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1796935215,
-   "last_ok": 1796956218,
+   "last_ok": 1796956510,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2160,7 +2171,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1796956218,
+   "last_ok": 1796956510,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2179,7 +2190,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1796956218,
+   "last_ok": 1796956510,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2203,7 +2214,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1796956218,
+   "last_ok": 1796956510,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3377,6 +3388,7 @@
     "6fa46b99-9c48-44b2-8d38-e17ef2651837": 1791846997,
     "6fa663cd-1579-4517-8525-ab4243d205b9": 1791846997,
     "6fa6e980-b34d-494b-8bcb-f5e1a79e30ea": 1796774710,
+    "6fc6923a-dcf3-42fe-b3d5-da5f791dfacc": 1796956510,
     "6fc7d52e-825d-4917-aaaa-3941e28d5c5a": 1791846997,
     "6ffd85cb-55d0-40b0-bf5a-5ee5bb34056b": 1792593308,
     "70276fbb-025b-4544-b0c0-db8dc7259234": 1791846997,
@@ -4853,6 +4865,7 @@
     "f5f6995d-0014-4e7e-b50b-036fa14d0631": 1796344511,
     "f5f6acb8-6462-4878-a7a4-60a67c219943": 1791846997,
     "f60317b7-57f8-4a35-8a4a-001aa5b31e8d": 1792766109,
+    "f60e4df6-5518-4539-9d01-b5bd965bf2f6": 1796956510,
     "f633b964-2b4e-4cc9-909b-0de4e42c4cc6": 1794441909,
     "f634ba6c-43d0-4af8-9a2c-a7301b0b3296": 1794270909,
     "f63f86a8-6588-455c-9bd5-0fb7c154c1e7": 1796861112,
@@ -4932,6 +4945,7 @@
     "fd796764-caba-4461-b900-ff1167ab9655": 1796949313,
     "fd81afc7-2e8c-4ba3-bee3-64de0a2f57ba": 1796861112,
     "fdd7e7ec-c300-4a26-931c-56c3adc48425": 1791846997,
+    "fddb03c4-5ab3-4b23-9752-167fada38094": 1796956510,
     "fdf4dfa7-1147-46dc-a5e5-0873db565d6f": 1791846997,
     "fdfdd0e9-5dd3-4fd0-bbdf-5d31d4438d18": 1796774710,
     "fe0f0f3d-3ecc-46df-85f6-1122898c33f5": 1791846997,
@@ -4961,11 +4975,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "1459a5f61b45cc21148399fa932f32a99b4d1f53"
+   "sha": "c2a193134beb74776d723cb9a89ecb9e9c6aacd6"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1796956218,
+   "last_ok": 1796956510,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
