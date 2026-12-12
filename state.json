@@ -2024,11 +2024,36 @@
    "key": "philadelphia gas works|data science intern engineering services",
    "source": "simplify",
    "ts": 1797032114
+  },
+  {
+   "key": "motorola solutions|software engineer cybersecurity services intern",
+   "source": "simplify",
+   "ts": 1797033911
+  },
+  {
+   "key": "barr|gis intern gis",
+   "source": "simplify",
+   "ts": 1797033911
+  },
+  {
+   "key": "general dynamics information technology|artificial intelligence software developer intern",
+   "source": "simplify",
+   "ts": 1797033911
+  },
+  {
+   "key": "zebra technologies|software engineer intern",
+   "source": "simplify",
+   "ts": 1797033911
+  },
+  {
+   "key": "port authority ny nj|intern data analysis performance reporting",
+   "source": "simplify",
+   "ts": 1797033911
   }
  ],
  "last_heartbeat": "2026-12-11",
- "last_run": 1797033624,
- "push_count": 27,
+ "last_run": 1797033911,
+ "push_count": 32,
  "push_day": "2026-12-11",
  "runs": [
   1796947511,
@@ -2318,13 +2343,14 @@
   1797032712,
   1797033013,
   1797033309,
-  1797033624
+  1797033624,
+  1797033911
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797022213,
-   "last_ok": 1797033624,
+   "last_ok": 1797033911,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2348,7 +2374,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797033624,
+   "last_ok": 1797033911,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2367,7 +2393,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1797033624,
+   "last_ok": 1797033911,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2391,7 +2417,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797033624,
+   "last_ok": 1797033911,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3388,6 +3414,7 @@
     "5fe9c8fa-269f-43f4-8fc0-ee31dc352ac6": 1796083510,
     "60174f6d-1cb4-49c4-93db-3cf3d5dc9382": 1791846997,
     "601997d3-10ff-480d-b969-07e2d092725a": 1792766109,
+    "606ffa6b-cd23-4a70-a88e-dfee1837832f": 1797033911,
     "607497f0-972c-423b-b3f6-8b9572402c4a": 1795133107,
     "60881082-3930-422a-9543-38028c8e9208": 1791846997,
     "6088d4cc-1e5f-4495-8f41-33af9ea62bde": 1795142109,
@@ -3858,6 +3885,7 @@
     "89b883c0-d9ea-4bbc-88ff-bbf37d853bcd": 1796772911,
     "89c5e157-f2f0-4797-8fad-377cf5478e3d": 1791846997,
     "89e69230-379f-4aee-89b4-80a000e2d655": 1791846997,
+    "8a068496-ad18-49bf-b2be-cfa5b9ea3912": 1797033911,
     "8a2d9b32-6b34-4e11-ab1a-faf886eae48a": 1792019108,
     "8a398659-4aa5-4cf4-a9d1-222302c48e50": 1791846997,
     "8a3a2fbf-c843-4e59-936b-52ef8c326944": 1791846997,
@@ -3919,6 +3947,7 @@
     "8f47d73c-faa0-4332-89e2-eebc74191786": 1794540909,
     "8f6341ff-47e2-4a91-8d5d-fca1f79014c0": 1791846997,
     "8f6df37f-2adf-4d38-9a4d-3b01fd227f46": 1791846997,
+    "8fa29852-0880-499e-bf0e-1891690bd635": 1797033911,
     "8fb17759-1a28-45b3-b121-6e6307c1666c": 1794270909,
     "8fb9267e-435a-4e02-86a7-7ef1fbfe494f": 1794267309,
     "8fc66732-6368-4077-ac51-1a98504da240": 1794270909,
@@ -4126,6 +4155,7 @@
     "a42bb64b-5118-4414-b5bb-ebe063b71b10": 1791990308,
     "a42c08df-6da1-4ea8-90a9-c393162acdc4": 1796168111,
     "a4396e82-b740-45d4-b2ae-a3818521c84a": 1791846997,
+    "a470dd9d-2503-4210-b9bc-14130164d144": 1797033911,
     "a4762cb5-97a1-457e-a071-427b1e9dd672": 1793750709,
     "a4c430da-28db-496d-b495-ef52de387970": 1792420508,
     "a4f7639e-dcce-4b8a-9d8a-2459909bd068": 1791846997,
@@ -4779,6 +4809,7 @@
     "dc225990-b400-400e-a1e3-c5d7dadb10f2": 1793432108,
     "dc2aebf1-8c3c-4139-937e-f31dfd69950e": 1791846997,
     "dc3a9143-cfc6-4926-a93c-e8f88ee84555": 1792019108,
+    "dc906330-d6bf-4d13-923a-2977c46b92f9": 1797033911,
     "dcab0a63-0790-4990-ad6c-517c42b6436b": 1791846997,
     "dcbb1c0f-1df1-42a7-ba0e-89b77ba03af9": 1794355509,
     "dd1d239c-34c0-4547-acfd-78670f862c08": 1796403910,
@@ -5174,11 +5205,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "1a2dcb711e90116051df019f60c815fd3475a7ae"
+   "sha": "349c11e1c0282ec610b3e27b930e8b7a816f5973"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797033624,
+   "last_ok": 1797033911,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
