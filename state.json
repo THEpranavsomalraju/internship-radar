@@ -2054,14 +2054,138 @@
    "key": "the clearing house|chips tech intern",
    "source": "simplify",
    "ts": 1797037509
+  },
+  {
+   "key": "salesforce|intern devops engineer security government",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "planet|intern software engineer enterprise ai",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "samsung ai research center|intern software engineer knox security",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "smartsheet|software engineering internship resource management team",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "amentum|software programmer intern",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "booz allen|university games software developer intern atlanta ga",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "draper|software engineering intern",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "formfactor|intern automation software engineer",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "gdit|cloud developer intern",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "gdit|cloud services internship",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "gdit|gdit internship program software development internship",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "general dynamics mission systems|software test engineering intern",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "ge vernova|ge vernova gridos software test engineer intern",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "hewlett packard enterprise|cloud developer intern",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "johnson controls|software engineering intern",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "m c dean|software engineer intern tysons va",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "trimble|software testing engineer intern",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "trimble|devops engineering intern",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "until|robotics software intern",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "cisco|software engineer data ai i intern united states",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "cisco|software engineer full stack backend i intern united states",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "cross insurance|software development intern",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "lanteris space|intern 300 flight software engineering",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "lanteris space|intern flight software engineering",
+   "source": "speedyapply",
+   "ts": 1797054011
+  },
+  {
+   "key": "lanteris space|intern flight software integrated computer unit icu",
+   "source": "speedyapply",
+   "ts": 1797054011
   }
  ],
  "last_heartbeat": "2026-12-11",
- "last_run": 1797053710,
- "push_count": 0,
+ "last_run": 1797054011,
+ "push_count": 11,
  "push_day": "2026-12-12",
  "runs": [
-  1796967310,
   1796967612,
   1796967911,
   1796968215,
@@ -2348,13 +2472,14 @@
   1797052811,
   1797053110,
   1797053422,
-  1797053710
+  1797053710,
+  1797054011
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797043814,
-   "last_ok": 1797053710,
+   "last_ok": 1797054011,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2378,7 +2503,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797053710,
+   "last_ok": 1797054011,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2397,7 +2522,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1797053710,
+   "last_ok": 1797054011,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2421,7 +2546,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797053710,
+   "last_ok": 1797054011,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5216,7 +5341,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797053710,
+   "last_ok": 1797054011,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
@@ -5334,6 +5459,7 @@
     "https://ats.rippling.com/rippling/jobs/f9de04c3-e2c5-41f9-8e46-a0684707f89d": 1795813218,
     "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Lawrence-KS/Software-Engineering-Intern_9360": 1794866108,
     "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Leesburg-VA/Titan-SV-Software-Engineer-Intern_8901": 1791846997,
+    "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586": 1797054011,
     "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Summer-2027-Software-Engineering-Intern_8550": 1791846997,
     "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Minneapolis-MN/Software-Engineering-Intern_8940": 1792688415,
     "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_9094": 1792514711,
@@ -5345,6 +5471,7 @@
     "https://badgermeter.wd5.myworkdayjobs.com/en-US/us_careersite/job/US----CA---Escondido-Facility/Software-Engineering-Intern_4645": 1791846997,
     "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Albuquerque-NM/University---2027-Summer-Games-Software-Developer-Intern---Albuquerque--NM_R0252335": 1793123412,
     "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Annapolis-Junction-MD/University---2027-Summer-Games-Software-Developer-Intern---Annapolis-Junction--MD_R0248403": 1791846997,
+    "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Atlanta-GA/University---2027-Summer-Games-Software-Developer-Intern---Atlanta--GA_R0248138": 1797054011,
     "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Dayton-OH/University---2027-Summer-Games-Software-Developer-Intern---Dayton--OH_R0252345": 1793123412,
     "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Detroit-MI/University---2027-Summer-Games-Software-Developer-Intern---Royal-Oaks--MI_R0252340": 1793123412,
     "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Fayetteville-NC/University---Summer-2027--Software-Engineer-Intern_R0249225": 1791846997,
@@ -5441,6 +5568,7 @@
     "https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job": 1796309716,
     "https://careers-gdms.icims.com/jobs/88302/software-intern-engineer-for-crypto-and-cross-domain-solutions/job": 1796967612,
     "https://careers-gdms.icims.com/jobs/88962/software-engineering-intern/job": 1796967612,
+    "https://careers-gdms.icims.com/jobs/89952/software-test-engineering-intern/job": 1797054011,
     "https://careers-here.icims.com/jobs/83731/software-engineer-intern/job": 1795119610,
     "https://careers-hrblock.icims.com/jobs/76987/embark-software-engineering-intern---s/job": 1792514711,
     "https://careers-hrblock.icims.com/jobs/76987/software-engineering-intern---s/job": 1791846997,
@@ -5450,6 +5578,7 @@
     "https://careers-keysight.icims.com/jobs/55110/job": 1794425412,
     "https://careers-keysight.icims.com/jobs/56415/job": 1794425412,
     "https://careers-keysight.icims.com/jobs/58488/job": 1796309716,
+    "https://careers-mcdean.icims.com/jobs/35389/job": 1797054011,
     "https://careers-peraton.icims.com/jobs/169665/summer-2027-software-engineer-intern/job": 1791846997,
     "https://careers-peraton.icims.com/jobs/172061/summer-2027-software-development-intern--topeka%2c-ks/job": 1791846997,
     "https://careers-peraton.icims.com/jobs/172378/mission-systems-software-%26-edge-computing-intern-%e2%80%93-norman%2c-ok/job": 1792168215,
@@ -5518,6 +5647,8 @@
     "https://cigna.wd5.myworkdayjobs.com/en-US/cignacareers/job/St-Louis-MO/The-Cigna-Group-s-Technology-Development-Program----Software-Engineering-Track-Summer-Internship_26009527": 1791846997,
     "https://cir.wd108.myworkdayjobs.com/en-US/cir_external_career_site/job/Fairfield-IA/Software-Engineering-Intern_R-2025-219": 1791918609,
     "https://cir.wd108.myworkdayjobs.com/en-US/cir_external_career_site/job/Phoenix-AZ/Salesforce-Developer-Intern_R-2025-220": 1791918609,
+    "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704": 1797054011,
+    "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Full-Stack-Backend-I--Intern----United-States_2033710": 1797054011,
     "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Data---AI-II--Intern----United-States_2026798": 1791997216,
     "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2024647-1": 1794339308,
     "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-II--Intern----United-States_2026800": 1791918609,
@@ -5557,6 +5688,7 @@
     "https://cox.wd1.myworkdayjobs.com/en-US/cox_external_career_site_1/job/Irvine-CA/Software-Engineering-Intern---Summer-2027--Irvine--CA-_R202682173": 1791846997,
     "https://cranecompany.wd5.myworkdayjobs.com/en-US/careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036": 1796501711,
     "https://cranecompany.wd5.myworkdayjobs.com/en-US/careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045": 1796870711,
+    "https://crossagency.wd1.myworkdayjobs.com/en-US/crossfinancialcareers/job/MA---Boston---99-High-Street/Software-Development-Intern_JR1477": 1797054011,
     "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041": 1791846997,
     "https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/AZ---Scottsdale/Innovation---Technology-Internship-Software-Engineering--Platform---Applications--Summer-2027-Grad_R1081216": 1793039708,
     "https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/AZ---Scottsdale/Innovation-Technology-Internship-Software-Engineering--Platform---Applications-Summer-2027-Undergrad_R1081193": 1793039708,
@@ -5576,6 +5708,7 @@
     "https://draftkings.wd1.myworkdayjobs.com/en-US/campus_career_portal/job/Boston-MA/Software-Engineer-Intern--Summer-2027-_JR14929": 1791846997,
     "https://draftkings.wd1.myworkdayjobs.com/en-US/employee_referral_portal/job/Boston-MA/Software-Engineer-Intern-Referral--Summer-2027-_JR14932": 1791846997,
     "https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Software-Engineering---DevOps-Intern_JR003155": 1795119610,
+    "https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1": 1797054011,
     "https://dtna.wd5.myworkdayjobs.com/en-US/dtna_external/job/Portland-OR-US/Software-Release-Management-Intern_DT-20432": 1793298012,
     "https://emcins.wd5.myworkdayjobs.com/en-US/emc_careers/job/Iowa/Intern---Software-Engineering_R6557-1": 1791846997,
     "https://employees-hrblock.icims.com/jobs/76987/embark-software-engineering-intern---s/job": 1792688415,
@@ -5595,6 +5728,7 @@
     "https://flir.wd1.myworkdayjobs.com/en-US/flircareers/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36193": 1791846997,
     "https://flir.wd1.myworkdayjobs.com/en-US/flircareers/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36194-2": 1791846997,
     "https://fmr.wd1.myworkdayjobs.com/en-US/fidelitycareers/job/One-Destiny-Way-Westlake-TX/Summer-2027-Undergraduate-Internship---Software_2134524": 1791846997,
+    "https://formfactor.wd1.myworkdayjobs.com/en-US/ffi-careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588": 1797054011,
     "https://formfactor.wd1.myworkdayjobs.com/en-US/ffi-careers/job/Livermore-CA/Software-Engineer-Intern_JR101288": 1794339308,
     "https://freddiemac.wd5.myworkdayjobs.com/en-US/external/job/McLean-VA/Multifamily-Software-Development-Intern---Summer-2027_JR17564": 1791846997,
     "https://freddiemac.wd5.myworkdayjobs.com/en-US/external/job/McLean-VA/Single-Family-Software-Developer-Intern--Summer-2027_JR17544": 1791846997,
@@ -5604,6 +5738,7 @@
     "https://gaig.wd1.myworkdayjobs.com/en-US/gaig_external/job/Cincinnati-OH-USA/Data-Engineer-Developer-Intern---Summer-2027_R9919": 1795119610,
     "https://gaig.wd1.myworkdayjobs.com/en-US/gaig_external/job/Cincinnati-OH-USA/DevOps-Developer-Intern---Summer-2027_R9826": 1793466611,
     "https://gaig.wd1.myworkdayjobs.com/en-US/gaig_external/job/Cincinnati-OH-USA/Platform-Operations-Developer-Intern---Summer-2027_R9800": 1793211310,
+    "https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855-1": 1797054011,
     "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ228939": 1791918609,
     "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ228940": 1791846997,
     "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ228941": 1791846997,
@@ -5614,10 +5749,14 @@
     "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Generative-AI-Software-Development-Internship_RQ228933-1": 1792688415,
     "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship_RQ228931-2": 1792688415,
     "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-NJ-Egg-Harbor-Township/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ230643": 1792514711,
+    "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ233859": 1797054011,
+    "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855": 1797054011,
+    "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3": 1797054011,
     "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship--_RQ225215-1": 1796416812,
     "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228404-1": 1791918609,
     "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228405-2": 1791918609,
     "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228406-1": 1791918609,
+    "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797": 1797054011,
     "https://gehc.wd5.myworkdayjobs.com/en-US/gehc_externalsite/job/Salt-Lake-City/Software-Engineering-Summer-Intern-2027_R4046481-1": 1791846997,
     "https://gehc.wd5.myworkdayjobs.com/en-US/gehc_externalsite/job/Waukesha/Edison-Engineering-Development-Program-Intern---Software_R4043933-2": 1791846997,
     "https://geico.wd1.myworkdayjobs.com/en-US/external/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024": 1796967612,
@@ -5633,6 +5772,7 @@
     "https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Software-Engineer---QA-Analyst-Intern_R26_0000029235": 1791846997,
     "https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Software-Engineer---QA-Analyst-Intern_R26_0000029236": 1791846997,
     "https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Web-Developer-Intern_R26_0000029238": 1791846997,
+    "https://gevernova.wd5.myworkdayjobs.com/en-US/only_confidential_executive_recruiting/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-1": 1797054011,
     "https://gfs.wd5.myworkdayjobs.com/en-US/usjobs-gen-gfs/job/Atlanta-Georgia/Cloud-DevOps-Internship_R-57259": 1791846997,
     "https://gfs.wd5.myworkdayjobs.com/en-US/usjobs-gen-gfs/job/Wyoming-Michigan/Software-Engineer-Intern--Low-Code-_R-57375": 1791846997,
     "https://gfs.wd5.myworkdayjobs.com/en-US/usjobs-gen-gfs/job/Wyoming-Michigan/Software-Engineer-Intern--Transportation-Routing--_R-58374": 1791846997,
@@ -5729,6 +5869,7 @@
     "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Spring-Texas-United-States-of-America/Cloud-Engineer-Intern_1213629": 1791918609,
     "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Spring-Texas-United-States-of-America/Cloud-Security-Engagement-Intern_1216079": 1795728015,
     "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Spring-Texas-United-States-of-America/Software-Engineer-Intern_1213625": 1791846997,
+    "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074": 1797054011,
     "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineering-Intern_1214146": 1793466611,
     "https://hq-lifeway.icims.com/jobs/27216/summer-internship-%7c-front-end-engineer/job": 1795558511,
     "https://hq-lifeway.icims.com/jobs/27217/summer-internship-%7c-software-engineer-full-stack-%7c-back-end/job": 1795558511,
@@ -5761,6 +5902,9 @@
     "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Engineering---Intern--Bachelor-s_JR0286834": 1791846997,
     "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Engineering---Intern--Graduate_JR0286836": 1791918609,
     "https://internal-marzetti.icims.com/jobs/8125/cloud-integration-engineering-intern---summer-2027/job": 1791846997,
+    "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--300-Flight-Software-Engineering_R24632": 1797054011,
+    "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Engineering_R24633": 1797054011,
+    "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631": 1797054011,
     "https://invitation-charter.icims.com/jobs/81715/2027-summer-intern%3a-software-engineer/job": 1794598221,
     "https://invitation-charter.icims.com/jobs/81795/2027-summer-intern%3a-software-engineer/job": 1793821211,
     "https://invitation-charter.icims.com/jobs/81912/2027-summer-intern%3a-software-engineer/job": 1794425412,
@@ -5770,6 +5914,7 @@
     "https://jabil.wd5.myworkdayjobs.com/en-US/jabil_careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637": 1796416812,
     "https://jasperholdings.wd504.myworkdayjobs.com/en-US/jet_careers/job/Jasper-IN/IT-Full-Stack-Developer-Internship--Summer-2027_R-100857": 1794948310,
     "https://jbtm.wd108.myworkdayjobs.com/en-US/jbt_marel_career_site/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1": 1796967612,
+    "https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196": 1797054011,
     "https://jj.wd5.myworkdayjobs.com/en-US/jj/job/Santa-Clara-California-United-States-of-America/Software-Engineering-Intern---Robotics-R-D_R-099919": 1791846997,
     "https://jmfamily.wd1.myworkdayjobs.com/en-US/jmfamily_external/job/Florida---Deerfield-Beach/Software-Analyst-Intern_JR105187": 1793992210,
     "https://jmfamily.wd1.myworkdayjobs.com/en-US/jmfamily_external/job/Florida---Deerfield-Beach/Software-Engineer-Intern_JR105158": 1793298012,
@@ -5864,6 +6009,7 @@
     "https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009": 1794948310,
     "https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4726117006": 1793821211,
     "https://job-boards.greenhouse.io/pdtpartners/jobs/8077685": 1791846997,
+    "https://job-boards.greenhouse.io/planetlabs/jobs/8448489": 1797054011,
     "https://job-boards.greenhouse.io/podium81/jobs/8396524": 1796309716,
     "https://job-boards.greenhouse.io/profluent/jobs/5441955008": 1791846997,
     "https://job-boards.greenhouse.io/protagonist/jobs/6236620004": 1793211310,
@@ -5878,6 +6024,7 @@
     "https://job-boards.greenhouse.io/rocketlab/jobs/7989722003": 1791846997,
     "https://job-boards.greenhouse.io/sage49/jobs/6131185004": 1791846997,
     "https://job-boards.greenhouse.io/sage49/jobs/6131191004": 1791846997,
+    "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002": 1797054011,
     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8046795003": 1793211310,
     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8046887003": 1793466611,
     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003": 1796870711,
@@ -5895,6 +6042,7 @@
     "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760": 1796870711,
     "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329": 1796967612,
     "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895": 1796967612,
+    "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930": 1797054011,
     "https://job-boards.greenhouse.io/stateaffairs/jobs/4437430009": 1791997216,
     "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6176786004": 1791846997,
     "https://job-boards.greenhouse.io/syskahennessy/jobs/8177938": 1791846997,
@@ -6128,6 +6276,7 @@
     "https://jobs.lever.co/shopback-2/640ac3fb-dae5-4738-95b9-9cb80cc7ad15": 1791846997,
     "https://jobs.lever.co/shopback-2/e5f5e276-e7f7-43e0-a224-5259d242fe98": 1791846997,
     "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb": 1796416812,
+    "https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c": 1797054011,
     "https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2": 1795728015,
     "https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7": 1795728015,
     "https://jobs.lever.co/viget/b18cc87d-fca2-485a-a0f2-ad6197db63f2": 1791846997,
@@ -6209,6 +6358,7 @@
     "https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Colorado-Springs-CO/Software-Developer--AI-Project--Intern_R-00197294": 1795119610,
     "https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Fort-Belvoir-VA/Software-Developer-Intern_R-00197399-1": 1795204510,
     "https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1": 1796309716,
+    "https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Huntsville-AL/Software-Engineering-Intern_R-00198842": 1797054011,
     "https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Lawton-OK/Software-Engineering-Intern_R-00198836": 1796967612,
     "https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Tucson-AZ/Jr-Software-Engineer-Intern_R-00192184": 1791846997,
     "https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Tucson-AZ/Junior-Software-Engineer---Data-Scientist-Intern_R-00196510": 1794598221,
@@ -6281,6 +6431,8 @@
     "https://lockheedmartin.eightfold.ai/careers/job/996478226120": 1796870711,
     "https://lockheedmartin.eightfold.ai/careers/job/996478226301": 1796870711,
     "https://lockheedmartin.eightfold.ai/careers/job/996478226317": 1796870711,
+    "https://lockheedmartin.eightfold.ai/careers/job/996478257928": 1797054011,
+    "https://lockheedmartin.eightfold.ai/careers/job/996478289395": 1797054011,
     "https://lplfinancial.wd1.myworkdayjobs.com/en-US/university/job/Fort-MillCharlotte/Summer-Intern-2027--Software-Engineer_R-052921": 1791918609,
     "https://lthc.wd1.myworkdayjobs.com/en-US/excellusbcbscareers/job/Rochester/College-Intern---Summer-2027---Mobile-Software-Engineering-Team_JR104025-3": 1791846997,
     "https://lthc.wd1.myworkdayjobs.com/en-US/excellusbcbscareers/job/Rochester/College-Intern---Summer-2027---Software-Testing-and-Automation_JR104024-2": 1791846997,
@@ -6403,6 +6555,7 @@
     "https://pacificlife.wd1.myworkdayjobs.com/en-US/pacificlifecareers/job/Newport-Beach-CA-700/Summer-2027-Software-Engineering-Internship_R17826": 1791846997,
     "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MI-Detroit/Software-Programmer-Intern_R0169773": 1795119610,
     "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TN-Tullahoma/Software-Programmer-Intern_R0169775": 1795119610,
+    "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TN-Tullahoma/Software-Programmer-Intern_R0177692": 1797054011,
     "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161": 1796309716,
     "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/DoD-SkillBridge-Internship---Cybersecurity-Software-and-Systems-Engineer_R0175558-1": 1795119610,
     "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Intern---Software-Engineer--Bachelors--EG_JR-022385": 1791918609,
@@ -6452,6 +6605,7 @@
     "https://ryan.wd1.myworkdayjobs.com/en-US/ryancareers/job/Plano/Summer-2027-Intern--Software-Engineering_R0020843-1": 1792514711,
     "https://ryan.wd1.myworkdayjobs.com/en-US/students-graduates/job/Plano/Summer-2027-Intern--Software-Development_R0020822": 1792514711,
     "https://ryan.wd1.myworkdayjobs.com/en-US/students-graduates/job/Plano/Summer-2027-Intern--Software-Engineering_R0020843": 1792514711,
+    "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2": 1797054011,
     "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1": 1792514711,
     "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1": 1791846997,
     "https://sallie-mae.wd5.myworkdayjobs.com/en-US/careers/job/Arlington-VA/Software-Engineering-Intern_R26_000688": 1796967612,
@@ -6596,10 +6750,12 @@
     "https://trilogycareers-trilogyhs.icims.com/jobs/214624/job": 1794425412,
     "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---CO-Westminster/AI-Developer-Intern_R58194": 1793821211,
     "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---CO-Westminster/Software-Engineering-Intern_R57676": 1791846997,
+    "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077": 1797054011,
     "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---NH-Portsmouth/Software-Engineering-Intern_R57965": 1796309716,
     "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OH-Dayton/AI-Developer-Intern_R58195": 1793821211,
     "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OH-Dayton/Software-Engineering-Intern_R58745": 1796870711,
     "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OR-Lake-Oswego/AI-Software-Developer-Engineer-in-Test-Intern_R58210": 1795558511,
+    "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OR-Lake-Oswego/DevOps-Engineering-Intern_R57844": 1797054011,
     "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OR-Lake-Oswego/Software-Engineer-Intern_R58171": 1794339308,
     "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214": 1796207717,
     "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---TN-Knoxville/Software-Engineering-Intern_R58120": 1794425412,
@@ -6726,6 +6882,7 @@
     "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315": 1791846997,
     "https://www.coinbase.com/careers/positions/8175873?gh_jid=8175873": 1792688415,
     "https://www.comeet.com/jobs/penlink/E5.002": 1796967612,
+    "https://www.comeet.com/jobs/penlink/E5.002/position/97.675": 1797054011,
     "https://www.dltrading.io/careers?gh_jid=7814660003": 1791918609,
     "https://www.fglife.com/about/careers/intern/apply.html?gh_jid=7994868003": 1791918609,
     "https://www.fglife.com/about/careers/intern/apply.html?gh_jid=7996103003": 1791918609,
@@ -6768,7 +6925,7 @@
     "https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern": 1794598221,
     "https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI": 1794598221
    },
-   "sha": "390b9927024e81d1b677731be2aa1b62e0c91db3"
+   "sha": "e88f68a98174cfb1eb4c871d4b4f86171d17fcf2"
   }
  },
  "started": 1791846997
