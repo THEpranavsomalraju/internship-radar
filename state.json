@@ -2254,11 +2254,26 @@
    "key": "lenovo|integrated marketing intern",
    "source": "lenovo",
    "ts": 1797265511
+  },
+  {
+   "key": "biomarin|ai data scientist intern",
+   "source": "simplify",
+   "ts": 1797267910
+  },
+  {
+   "key": "global partners|data science intern",
+   "source": "simplify",
+   "ts": 1797267910
+  },
+  {
+   "key": "johns hopkins applied physics laboratory|quantum computing research intern",
+   "source": "simplify",
+   "ts": 1797267910
   }
  ],
  "last_heartbeat": "2026-12-14",
- "last_run": 1797267621,
- "push_count": 9,
+ "last_run": 1797267910,
+ "push_count": 12,
  "push_day": "2026-12-14",
  "runs": [
   1797181510,
@@ -2550,13 +2565,14 @@
   1797267013,
   1797267135,
   1797267312,
-  1797267621
+  1797267621,
+  1797267910
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797261618,
-   "last_ok": 1797267621,
+   "last_ok": 1797267910,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2581,7 +2597,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797267621,
+   "last_ok": 1797267910,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2600,7 +2616,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1797267621,
+   "last_ok": 1797267910,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2624,7 +2640,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797267621,
+   "last_ok": 1797267910,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2739,6 +2755,7 @@
     "0a1e3285-1442-4dec-a54b-8f1506490d30": 1793664309,
     "0a37326a-6eb6-4459-8249-044ccfac8600": 1791846997,
     "0a3ff0b7-6f71-4431-9cd2-5f721e6d2043": 1796180715,
+    "0a5bde00-d285-4715-81c4-e742164158aa": 1797267910,
     "0a6e08f1-d289-4ad9-b8df-01ed8f0f0a53": 1792798508,
     "0a6e706d-2de7-472c-b17a-7703799bb606": 1796168111,
     "0aa38a85-7be2-4d60-8ec3-0002a9643512": 1791846997,
@@ -3174,6 +3191,7 @@
     "3619b4c7-53d4-4dcc-aa54-3f79280248ed": 1793066708,
     "3633ac91-cc9e-4744-991d-3263b145bab8": 1792105509,
     "3652392f-5646-4168-b539-ac3e5a186acd": 1791846997,
+    "366274e0-e64f-4640-aa6c-e415b2b75d05": 1797267910,
     "367919b2-9f9f-4104-a7e7-811ae0b98c01": 1791846997,
     "3686f5c7-2317-4936-bc43-f0fa9697c64d": 1793748908,
     "36ca9c42-5715-4e50-acfe-f95b266ced75": 1791846997,
@@ -4217,6 +4235,7 @@
     "94015ee8-32d2-4ad0-8394-3cb30e464aaa": 1791846997,
     "941c47eb-1a67-40de-9134-eafd69da2e82": 1796862918,
     "9424072c-485e-43c4-91e8-4f124356a286": 1791846997,
+    "94646868-eec3-4ebb-96ab-f7d0410181da": 1797267910,
     "947ecf5c-75d7-40ab-9352-13a2b8e00ce5": 1793316908,
     "9498d145-8f1f-456a-9bf8-bba9eb7f316d": 1793140508,
     "94a72a59-20ae-4fcc-a654-f08453eb1a00": 1795478711,
@@ -5424,11 +5443,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "69b8efc8d1a981e9e128654efa53f21fefd058cd"
+   "sha": "99f53f3d6557a8c0b99ef4d31caccfd73bbb52f5"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797267621,
+   "last_ok": 1797267910,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
