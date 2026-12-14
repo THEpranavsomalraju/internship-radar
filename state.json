@@ -2239,11 +2239,16 @@
    "key": "american family insurance|intern software engineering hybrid",
    "source": "speedyapply",
    "ts": 1797135018
+  },
+  {
+   "key": "t mobile|fintech platforms software engineer internship",
+   "source": "speedyapply",
+   "ts": 1797219611
   }
  ],
  "last_heartbeat": "2026-12-13",
- "last_run": 1797219311,
- "push_count": 1,
+ "last_run": 1797219611,
+ "push_count": 2,
  "push_day": "2026-12-13",
  "runs": [
   1797133212,
@@ -2535,13 +2540,14 @@
   1797218412,
   1797218716,
   1797219015,
-  1797219311
+  1797219311,
+  1797219611
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797218413,
-   "last_ok": 1797219311,
+   "last_ok": 1797219611,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2565,7 +2571,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797219311,
+   "last_ok": 1797219611,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2584,7 +2590,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1797219311,
+   "last_ok": 1797219611,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2608,7 +2614,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797219311,
+   "last_ok": 1797219611,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5404,7 +5410,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797219311,
+   "last_ok": 1797219611,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
@@ -6807,6 +6813,7 @@
     "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ382091": 1795728015,
     "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ382100": 1795728015,
     "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ383767": 1795477512,
+    "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594": 1797219611,
     "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Frisco-Texas/Summer-2027-Site-Reliability-Engineering-Internship_REQ381393": 1794425412,
     "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ382319": 1796870711,
     "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ383602": 1796870711,
@@ -7009,7 +7016,7 @@
     "https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern": 1794598221,
     "https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI": 1794598221
    },
-   "sha": "36badd2f82d9613d1734311a427ea439e245e9b3"
+   "sha": "9d3c008cfbd0252cf67a9a28610b7850568e8681"
   }
  },
  "started": 1791846997
