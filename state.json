@@ -2334,14 +2334,18 @@
    "key": "oracle|intern conversion application software engineer",
    "source": "speedyapply",
    "ts": 1797328509
+  },
+  {
+   "key": "red bull|data science intern",
+   "source": "simplify",
+   "ts": 1797332713
   }
  ],
  "last_heartbeat": "2026-12-14",
- "last_run": 1797332424,
- "push_count": 14,
+ "last_run": 1797332713,
+ "push_count": 15,
  "push_day": "2026-12-15",
  "runs": [
-  1797246311,
   1797246613,
   1797246912,
   1797247218,
@@ -2629,13 +2633,14 @@
   1797331510,
   1797331810,
   1797332110,
-  1797332424
+  1797332424,
+  1797332713
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797327317,
-   "last_ok": 1797332424,
+   "last_ok": 1797332713,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2660,7 +2665,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797332424,
+   "last_ok": 1797332713,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2679,7 +2684,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1797332424,
+   "last_ok": 1797332713,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2703,7 +2708,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797332424,
+   "last_ok": 1797332713,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3838,6 +3843,7 @@
     "69430fc1-dbac-4fba-8c07-697012305db3": 1791846997,
     "695a2bb6-3e9e-4b05-a39b-6d6cfe7f3b91": 1794011709,
     "697dae09-767d-472a-a894-401a312cd1c9": 1792622108,
+    "69b3138b-10dd-42af-92ec-ce6a76f52cae": 1797332713,
     "69b42d08-e4e9-42d5-9ead-00f3e47e8e81": 1793142308,
     "69b6db54-d859-42cf-a7c4-4b4c481a2b2a": 1796688310,
     "69f01b48-7d56-4df4-946d-c163ffc2eacc": 1792794910,
@@ -5556,11 +5562,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "4c06cbd15604efb8dd3b5d2872a099306efec75e"
+   "sha": "2b88b84dd0dfab495e8a2e97ab012f3fc31b8a99"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797332424,
+   "last_ok": 1797332713,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
