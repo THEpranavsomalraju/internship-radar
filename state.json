@@ -2367,11 +2367,10 @@
   }
  ],
  "last_heartbeat": "2026-12-15",
- "last_run": 1797367213,
+ "last_run": 1797367510,
  "push_count": 31,
  "push_day": "2026-12-15",
  "runs": [
-  1797280817,
   1797281117,
   1797281415,
   1797281710,
@@ -2659,13 +2658,14 @@
   1797366309,
   1797366613,
   1797366911,
-  1797367213
+  1797367213,
+  1797367510
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797349213,
-   "last_ok": 1797367213,
+   "last_ok": 1797367510,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2691,7 +2691,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797367213,
+   "last_ok": 1797367510,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2709,9 +2709,8 @@
    }
   },
   "sas": {
-   "fail_count": 1,
-   "last_error": "HTTP 406 from careers-sas.icims.com",
-   "last_ok": 1797366911,
+   "fail_count": 0,
+   "last_ok": 1797367510,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2735,7 +2734,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797367213,
+   "last_ok": 1797367510,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5608,7 +5607,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797367213,
+   "last_ok": 1797367510,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
