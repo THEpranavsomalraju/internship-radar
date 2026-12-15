@@ -2279,14 +2279,68 @@
    "key": "snap|machine learning engineer intern",
    "source": "simplify",
    "ts": 1797314712
+  },
+  {
+   "key": "docusign|software engineer intern",
+   "source": "speedyapply",
+   "ts": 1797328509
+  },
+  {
+   "key": "foot locker|technology ios mobile engineering intern",
+   "source": "speedyapply",
+   "ts": 1797328509
+  },
+  {
+   "key": "heron power|intern software engineering connected systems",
+   "source": "speedyapply",
+   "ts": 1797328509
+  },
+  {
+   "key": "airbus|long term internship engineering applications developer",
+   "source": "speedyapply",
+   "ts": 1797328509
+  },
+  {
+   "key": "baxter|intern software systems engineer",
+   "source": "speedyapply",
+   "ts": 1797328509
+  },
+  {
+   "key": "baxter|intern r d software",
+   "source": "speedyapply",
+   "ts": 1797328509
+  },
+  {
+   "key": "intel|software engineer undergraduate intern",
+   "source": "speedyapply",
+   "ts": 1797328509
+  },
+  {
+   "key": "kla|software engineering intern tooling analytics automation",
+   "source": "speedyapply",
+   "ts": 1797328509
+  },
+  {
+   "key": "northrop grumman|software engineer intern baltimore md",
+   "source": "speedyapply",
+   "ts": 1797328509
+  },
+  {
+   "key": "oracle|intern conversion platform software engineer",
+   "source": "speedyapply",
+   "ts": 1797328509
+  },
+  {
+   "key": "oracle|intern conversion application software engineer",
+   "source": "speedyapply",
+   "ts": 1797328509
   }
  ],
  "last_heartbeat": "2026-12-14",
- "last_run": 1797328211,
- "push_count": 3,
+ "last_run": 1797328509,
+ "push_count": 14,
  "push_day": "2026-12-15",
  "runs": [
-  1797241812,
   1797242110,
   1797242418,
   1797242718,
@@ -2575,13 +2629,14 @@
   1797327315,
   1797327617,
   1797327910,
-  1797328211
+  1797328211,
+  1797328509
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797327317,
-   "last_ok": 1797328211,
+   "last_ok": 1797328509,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2606,7 +2661,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797328211,
+   "last_ok": 1797328509,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2625,7 +2680,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1797328211,
+   "last_ok": 1797328509,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2649,7 +2704,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797328211,
+   "last_ok": 1797328509,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5506,7 +5561,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797328211,
+   "last_ok": 1797328509,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
@@ -5523,6 +5578,7 @@
     "https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Engineering-Grad-Intern_R016753": 1791918609,
     "https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Grad-Intern_R017260": 1795119610,
     "https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Intern_R016429": 1792168215,
+    "https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337": 1797328509,
     "https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Fort-Worth-Texas/XMLNAME-2027-Summer-Software--Data---AI-Engineering-Interns_R-2026-49480": 1791846997,
     "https://allegion.wd5.myworkdayjobs.com/en-US/careers/job/Carmel-IN/Summer-Intern---Software-Operations-Engineer_JR37722-1": 1791846997,
     "https://allegion.wd5.myworkdayjobs.com/en-US/careers/job/Golden-CO/Summer-Intern---Software-Engineering---Quality-Assurance_JR37472-1": 1793298012,
@@ -5648,8 +5704,11 @@
     "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Huntsville-AL/University---2027-Summer-Games-Software-Developer-Intern---Huntsville--AL_R0248394": 1791846997,
     "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Lexington-MA/University---2027-Summer-Games-Software-Developer-Intern---Lexington--MA_R0252274": 1793123412,
     "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033": 1796967612,
+    "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern_R0248029": 1797328509,
     "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/University--Applied-AI-Software-Development-Intern_R0251314": 1791846997,
     "https://basspro.wd1.myworkdayjobs.com/en-US/careers/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/IT-Developer-Intern-Summer-2027_R267441-1": 1791846997,
+    "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Software-Systems-Engineer_JR-214592-1": 1797328509,
+    "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1": 1797328509,
     "https://bcbsks.wd1.myworkdayjobs.com/en-US/external/job/Topeka/Application-Developer---Intern_R2026355": 1791846997,
     "https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027": 1797135018,
     "https://benchmark-space-systems-inc.breezy.hr/p/da54fac87273-software-engineering-intern": 1793123412,
@@ -5764,6 +5823,7 @@
     "https://careers-viasat.icims.com/jobs/10907/job": 1796870711,
     "https://careers-viasat.icims.com/jobs/11402/job": 1796870711,
     "https://careers-viasat.icims.com/jobs/12557/job": 1796967612,
+    "https://careers-viasat.icims.com/jobs/14009/job": 1797328509,
     "https://careers-westernsouthern.icims.com/jobs/25006/software-quality-assurance-data-integration-testing-intern-%28full-year-2027%29/job": 1791846997,
     "https://careers-westernsouthern.icims.com/jobs/25211/artificial-intelligence-developer-intern-%28full-year-2027%29/job": 1791846997,
     "https://careers-westernsouthern.icims.com/jobs/25222/software-developer-intern-%28agency-systems%29-%28full-year-2027%29/job": 1791846997,
@@ -5782,6 +5842,8 @@
     "https://careers.nintendo.com/?gh_jid=4473568009": 1793466611,
     "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/350821": 1795119610,
     "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/352642": 1796694317,
+    "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/353768": 1797328509,
+    "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/353769": 1797328509,
     "https://careers.qualcomm.com/careers/job/446720740529": 1795813218,
     "https://careers.qualcomm.com/careers/job/446720741668": 1795813218,
     "https://careers.roblox.com/jobs/8072713?gh_jid=8072713": 1791846997,
@@ -5900,6 +5962,7 @@
     "https://formfactor.wd1.myworkdayjobs.com/en-US/ffi-careers/job/Livermore-CA/Software-Engineer-Intern_JR101288": 1794339308,
     "https://freddiemac.wd5.myworkdayjobs.com/en-US/external/job/McLean-VA/Multifamily-Software-Development-Intern---Summer-2027_JR17564": 1791846997,
     "https://freddiemac.wd5.myworkdayjobs.com/en-US/external/job/McLean-VA/Single-Family-Software-Developer-Intern--Summer-2027_JR17544": 1791846997,
+    "https://freddiemac.wd5.myworkdayjobs.com/en-US/external/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892": 1797328509,
     "https://gaig.wd1.myworkdayjobs.com/en-US/gaig_external/job/Cincinnati-OH-USA/Claims-Lab-Developer-Intern---Summer-2027_R9803": 1793211310,
     "https://gaig.wd1.myworkdayjobs.com/en-US/gaig_external/job/Cincinnati-OH-USA/Cloud-Data-Platform-Intern---Summer-2027_R9795": 1793211310,
     "https://gaig.wd1.myworkdayjobs.com/en-US/gaig_external/job/Cincinnati-OH-USA/Content-Publishing-Developer-Intern---Summer-2027_R9813": 1793466611,
@@ -6069,6 +6132,7 @@
     "https://ing.wd3.myworkdayjobs.com/en-US/icsgblcor/job/ACT-Amsterdam---Acanthus/INTERNSHIP-SOFTWARE-ENGINEER_REQ-10119555": 1792514711,
     "https://inmar.wd1.myworkdayjobs.com/en-US/inmarcareers/job/Headquarters-Winston-Salem-NC/Software-Engineering-Internships--Summer-2027_JY2627638": 1791846997,
     "https://insulet.wd5.myworkdayjobs.com/en-US/insuletcareers/job/San-Diego-California/Intern--DevOps-Engineer--June-August-2027--Onsite-_REQ-2026-18202": 1791846997,
+    "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009": 1797328509,
     "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Engineering---Intern--Bachelor-s_JR0286834": 1791846997,
     "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Engineering---Intern--Graduate_JR0286836": 1791918609,
     "https://internal-marzetti.icims.com/jobs/8125/cloud-integration-engineering-intern---summer-2027/job": 1791846997,
@@ -6315,6 +6379,7 @@
     "https://jobs.ashbyhq.com/harvey/06d64648-b84b-48ae-94a2-d9c06dfdcb5d": 1791846997,
     "https://jobs.ashbyhq.com/harvey/3a34578d-d42e-45bb-ac5c-0c3357e8cbb7": 1791846997,
     "https://jobs.ashbyhq.com/heliux/ff2b6f4b-00d0-4afe-b4f5-2dbf443409ef": 1791846997,
+    "https://jobs.ashbyhq.com/heron-power/db650c10-6375-4fdf-a246-6e32f47c819f": 1797328509,
     "https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f": 1796967612,
     "https://jobs.ashbyhq.com/juicebox/1af7ec98-9c2e-4101-868e-58e6f35cd23a": 1791846997,
     "https://jobs.ashbyhq.com/kastle/6f32db51-de45-472f-a9c8-d9419d3634ee": 1791846997,
@@ -6371,6 +6436,7 @@
     "https://jobs.ashbyhq.com/semgrep/8e64dc7f-e925-4361-86d5-b01ee518c987": 1791846997,
     "https://jobs.ashbyhq.com/serval/d7fb089c-db8a-4877-a5f3-73a09e67f54b": 1791846997,
     "https://jobs.ashbyhq.com/sierra/34b31b67-268c-4270-b48f-72e59064c96e": 1791846997,
+    "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639": 1797328509,
     "https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c": 1792168215,
     "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd": 1792856709,
     "https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52": 1792688415,
@@ -6491,6 +6557,7 @@
     "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701-1": 1791918609,
     "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Software-Engineer-Intern---AI_2641817": 1792168215,
     "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-2": 1797135018,
+    "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517-1": 1797328509,
     "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Software-Engineering-Intern_2641821": 1792168215,
     "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Austin-TX/Software-Application-Engineer-Intern_2643260-1": 1795204510,
     "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1": 1793821211,
@@ -6508,6 +6575,7 @@
     "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701": 1791918609,
     "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Software-Engineer-Intern---AI_2641817-2": 1791997216,
     "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014": 1797135018,
+    "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517": 1797328509,
     "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Software-Engineering-Intern_2641821-2": 1791997216,
     "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Austin-TX/Software-Application-Engineer-Intern_2643260": 1795204510,
     "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125": 1793821211,
@@ -6688,6 +6756,7 @@
     "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952": 1797135018,
     "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Florida-Tampa/XMLNAME-2027-Cyber-Software-Engineer-Intern---Tampa-FL_R10249530": 1792856709,
     "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Electrical-Engineer-Intern---Field-Engineering---Baltimore-MD_R10258965": 1793821211,
+    "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008": 1797328509,
     "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Linthicum-Maryland_R10248910": 1792514711,
     "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Ohio-Beavercreek/XMLNAME-2027-Software-Engineering-Intern---Beavercreek-OH_R10257656": 1793123412,
     "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Texas-San-Antonio/XMLNAME-2027-Cyber-Software-Engineer-Intern---San-Antonio-TX_R10256037": 1792168215,
@@ -6815,6 +6884,7 @@
     "https://smithnephew.wd5.myworkdayjobs.com/en-US/external/job/Andover-MA/Intern-Agentic-AI-Software-Engineering_R92953": 1792688415,
     "https://smithnephew.wd5.myworkdayjobs.com/en-US/external/job/Andover-MA/Intern-Computer-Vision-Software-Engineering_R92964": 1792688415,
     "https://smithnephew.wd5.myworkdayjobs.com/en-US/external/job/US---Pittsburgh-PA/Intern-Robotics-Software-Engineering_R92482": 1793908209,
+    "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI": 1797328509,
     "https://snc.wd1.myworkdayjobs.com/en-US/snc_external_career_site/job/Dayton-OH/Software-Engineering-Intern--Summer-2027-_R0030754": 1791846997,
     "https://snc.wd1.myworkdayjobs.com/en-US/snc_external_career_site/job/Folsom-CA/Software-Engineering-Intern--Summer-2027-_R0030761-1": 1791846997,
     "https://snc.wd1.myworkdayjobs.com/en-US/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I--For-2026-Interns-Only-_R0031346": 1794866108,
@@ -6953,6 +7023,7 @@
     "https://us-careers-rivian.icims.com/jobs/34303/job": 1794425412,
     "https://us-careers-rivian.icims.com/jobs/34315/job": 1794425412,
     "https://us-careers-rivian.icims.com/jobs/37339/job": 1795477512,
+    "https://us-corp-footlocker.icims.com/jobs/75798/job": 1797328509,
     "https://us-erac.icims.com/jobs/566721/intern---software-engineer%2c-summer-2027/job": 1791846997,
     "https://us-erac.icims.com/jobs/569085/intern---software-analyst-%28efm-it%29%2c-summer-2027/job": 1791846997,
     "https://uscampus-pepsico.icims.com/jobs/466510/2027-summer-intern%3a-technology-software-development-%26-engineering/job": 1791846997,
@@ -6964,6 +7035,7 @@
     "https://uscareers-docusign.icims.com/jobs/30496/job": 1794425412,
     "https://uscareers-docusign.icims.com/jobs/30496/software-engineer-intern/job": 1792688415,
     "https://uscareers-docusign.icims.com/jobs/30497/software-engineer-intern/job": 1791846997,
+    "https://uscareers-docusign.icims.com/jobs/30499/job": 1797328509,
     "https://uscareers-docusign.icims.com/jobs/30499/software-engineer-intern/job": 1791846997,
     "https://uscareers-docusign.icims.com/jobs/30508/software-engineer-intern/job": 1791846997,
     "https://uscareers-docusign.icims.com/jobs/30509/software-engineer-intern/job": 1791846997,
@@ -7112,7 +7184,7 @@
     "https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern": 1794598221,
     "https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI": 1794598221
    },
-   "sha": "9d3c008cfbd0252cf67a9a28610b7850568e8681"
+   "sha": "20e83c2537bdd135a14130d0b0ec08460bb8fe42"
   }
  },
  "started": 1791846997
