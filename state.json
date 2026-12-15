@@ -1,81 +1,6 @@
 {
  "alerts": [
   {
-   "key": "w w grainger|applied machine learning intern applied machine learning",
-   "source": "simplify",
-   "ts": 1796168111
-  },
-  {
-   "key": "moloco|machine learning engineer intern",
-   "source": "simplify",
-   "ts": 1796168111
-  },
-  {
-   "key": "w w grainger|data science intern",
-   "source": "simplify",
-   "ts": 1796168111
-  },
-  {
-   "key": "moloco|software engineer intern",
-   "source": "simplify",
-   "ts": 1796168111
-  },
-  {
-   "key": "intuitive surgical|product analytics data science intern",
-   "source": "simplify",
-   "ts": 1796168111
-  },
-  {
-   "key": "waste management|data science intern",
-   "source": "simplify",
-   "ts": 1796168111
-  },
-  {
-   "key": "state of wisconsin investment board|data scientist intern",
-   "source": "simplify",
-   "ts": 1796168111
-  },
-  {
-   "key": "shamrock foods company|data analytics engineer intern",
-   "source": "simplify",
-   "ts": 1796168111
-  },
-  {
-   "key": "shamrock foods company|produce analytics intern",
-   "source": "simplify",
-   "ts": 1796168111
-  },
-  {
-   "key": "formlabs|business systems engineer intern",
-   "source": "simplify",
-   "ts": 1796168111
-  },
-  {
-   "key": "centene|data analyst intern",
-   "source": "simplify",
-   "ts": 1796168111
-  },
-  {
-   "key": "centene|pharmacy services data analytics intern",
-   "source": "simplify",
-   "ts": 1796168111
-  },
-  {
-   "key": "centene|software engineer intern undergraduate",
-   "source": "simplify",
-   "ts": 1796168111
-  },
-  {
-   "key": "centene|community impact data reporting intern",
-   "source": "simplify",
-   "ts": 1796168111
-  },
-  {
-   "key": "pricewaterhousecoopers pwc|state and local tax intern salt data engineering",
-   "source": "simplify",
-   "ts": 1796168111
-  },
-  {
    "key": "racetrac|retail technologies intern",
    "source": "simplify",
    "ts": 1796171717
@@ -2362,12 +2287,10 @@
   }
  ],
  "last_heartbeat": "2026-12-15",
- "last_run": 1797377710,
+ "last_run": 1797378018,
  "push_count": 31,
  "push_day": "2026-12-15",
  "runs": [
-  1797291311,
-  1797291614,
   1797291911,
   1797292211,
   1797292509,
@@ -2654,13 +2577,14 @@
   1797376810,
   1797377112,
   1797377412,
-  1797377710
+  1797377710,
+  1797378018
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797370814,
-   "last_ok": 1797377710,
+   "last_ok": 1797378018,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2686,7 +2610,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797377710,
+   "last_ok": 1797378018,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2705,7 +2629,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1797377710,
+   "last_ok": 1797378018,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2729,7 +2653,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797377710,
+   "last_ok": 1797378018,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5602,7 +5526,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797377710,
+   "last_ok": 1797378018,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
