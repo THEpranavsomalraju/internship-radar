@@ -2349,14 +2349,33 @@
    "key": "barracuda networks|data engineer intern",
    "source": "simplify",
    "ts": 1797453310
+  },
+  {
+   "key": "collaborative robotics|swe intern autonomy",
+   "source": "speedyapply",
+   "ts": 1797454820
+  },
+  {
+   "key": "collaborative robotics|swe intern agentic robotics graduate",
+   "source": "speedyapply",
+   "ts": 1797454820
+  },
+  {
+   "key": "collaborative robotics|swe intern agentic robotics rising senior undergraduate",
+   "source": "speedyapply",
+   "ts": 1797454820
+  },
+  {
+   "key": "collaborative robotics|swe intern autonomy rising senior",
+   "source": "speedyapply",
+   "ts": 1797454820
   }
  ],
  "last_heartbeat": "2026-12-16",
- "last_run": 1797454509,
- "push_count": 23,
+ "last_run": 1797454820,
+ "push_count": 27,
  "push_day": "2026-12-16",
  "runs": [
-  1797368416,
   1797368712,
   1797369018,
   1797369310,
@@ -2645,13 +2664,14 @@
   1797453610,
   1797453911,
   1797454214,
-  1797454509
+  1797454509,
+  1797454820
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797435918,
-   "last_ok": 1797454509,
+   "last_ok": 1797454820,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2677,7 +2697,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797454509,
+   "last_ok": 1797454820,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2696,7 +2716,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1797454509,
+   "last_ok": 1797454820,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2720,7 +2740,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797454509,
+   "last_ok": 1797454820,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5615,7 +5635,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797454509,
+   "last_ok": 1797454820,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
@@ -6418,6 +6438,10 @@
     "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099": 1795558511,
     "https://jobs.ashbyhq.com/bild-ai/b333f0f7-0ca6-4509-8697-9303396b5364": 1791846997,
     "https://jobs.ashbyhq.com/claylabs/5b7eced2-36bd-4265-a2a8-da0f786e47aa": 1791846997,
+    "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686": 1797454820,
+    "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0": 1797454820,
+    "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56": 1797454820,
+    "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5": 1797454820,
     "https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a": 1797400209,
     "https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a": 1796870711,
     "https://jobs.ashbyhq.com/coderabbit/c30ab34a-98f3-4c41-b4ba-179bdbab32c9": 1795728015,
@@ -7251,7 +7275,7 @@
     "https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern": 1794598221,
     "https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI": 1794598221
    },
-   "sha": "04b78d231c0109dd1257721fdff1957a1baffc8e"
+   "sha": "55fa7aca455089f12763d14aedd85509bfa73115"
   }
  },
  "started": 1791846997
