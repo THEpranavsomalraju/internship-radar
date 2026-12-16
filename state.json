@@ -1,46 +1,6 @@
 {
  "alerts": [
   {
-   "key": "m t bank|technology intern",
-   "source": "simplify",
-   "ts": 1796254511
-  },
-  {
-   "key": "northrop grumman|software engineer intern",
-   "source": "simplify",
-   "ts": 1796254511
-  },
-  {
-   "key": "7 eleven|customer insights intern",
-   "source": "simplify",
-   "ts": 1796254511
-  },
-  {
-   "key": "synopsys|r d intern hav",
-   "source": "simplify",
-   "ts": 1796254511
-  },
-  {
-   "key": "texas capital bank|technology intern",
-   "source": "simplify",
-   "ts": 1796254511
-  },
-  {
-   "key": "raymond james financial|enterprise data office associate intern",
-   "source": "simplify",
-   "ts": 1796254511
-  },
-  {
-   "key": "tesla|cae engineer intern drive systems",
-   "source": "simplify",
-   "ts": 1796254511
-  },
-  {
-   "key": "raymond james financial|technology associate intern",
-   "source": "simplify",
-   "ts": 1796254511
-  },
-  {
    "key": "hyundai motor company|ux prototype intern",
    "source": "simplify",
    "ts": 1796258110
@@ -2369,14 +2329,18 @@
    "key": "collaborative robotics|swe intern autonomy rising senior",
    "source": "speedyapply",
    "ts": 1797454820
+  },
+  {
+   "key": "schneider electric|software engineer intern",
+   "source": "simplify",
+   "ts": 1797464115
   }
  ],
  "last_heartbeat": "2026-12-16",
- "last_run": 1797463813,
- "push_count": 27,
+ "last_run": 1797464115,
+ "push_count": 28,
  "push_day": "2026-12-16",
  "runs": [
-  1797377710,
   1797378018,
   1797378310,
   1797378610,
@@ -2665,13 +2629,14 @@
   1797462916,
   1797463216,
   1797463509,
-  1797463813
+  1797463813,
+  1797464115
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797457816,
-   "last_ok": 1797463813,
+   "last_ok": 1797464115,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2697,7 +2662,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797463813,
+   "last_ok": 1797464115,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2716,7 +2681,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1797463813,
+   "last_ok": 1797464115,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2740,7 +2705,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797463813,
+   "last_ok": 1797464115,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3282,6 +3247,7 @@
     "3350268b-7da8-41ee-bcc6-c85f795975ac": 1791846997,
     "335f80f5-c466-4364-a041-7daa9748daa0": 1791846997,
     "338d9e1a-1a20-438f-a987-cab632ee2298": 1794960308,
+    "33a5759f-4527-4fff-87cf-23875e1f3df5": 1797464115,
     "33ae8cab-9f3b-486e-9f60-5c43fd1f1e48": 1791846997,
     "33bbbdb3-7bf2-4ddd-90dc-200d4e2d8f82": 1792105509,
     "33d87281-2914-4356-ad13-441114284934": 1791846997,
@@ -5631,11 +5597,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "35fbbb1beb6d1dd0f93571e7ecd8f12c05afb492"
+   "sha": "156d2052305ee82a1e769011d50d8aca69ed13ca"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797463813,
+   "last_ok": 1797464115,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
