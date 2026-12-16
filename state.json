@@ -2254,11 +2254,56 @@
    "key": "collaborative robotics|software engineer intern autonomy",
    "source": "simplify",
    "ts": 1797388509
+  },
+  {
+   "key": "nvidia|developer relations intern physical ai",
+   "source": "speedyapply",
+   "ts": 1797400209
+  },
+  {
+   "key": "air space intelligence|software engineer intern 27",
+   "source": "speedyapply",
+   "ts": 1797400209
+  },
+  {
+   "key": "businessolver|software engineering internship java work from home",
+   "source": "speedyapply",
+   "ts": 1797400209
+  },
+  {
+   "key": "collaborative robotics|swe intern platform",
+   "source": "speedyapply",
+   "ts": 1797400209
+  },
+  {
+   "key": "keysight technologies|software verification engineering intern",
+   "source": "speedyapply",
+   "ts": 1797400209
+  },
+  {
+   "key": "general dynamics mission systems|software intern engineer",
+   "source": "speedyapply",
+   "ts": 1797400209
+  },
+  {
+   "key": "infleqtion|software engineering intern",
+   "source": "speedyapply",
+   "ts": 1797400209
+  },
+  {
+   "key": "motorola solutions|software development intern internship",
+   "source": "speedyapply",
+   "ts": 1797400209
+  },
+  {
+   "key": "unisys|software engineer intern",
+   "source": "speedyapply",
+   "ts": 1797400209
   }
  ],
  "last_heartbeat": "2026-12-15",
- "last_run": 1797399915,
- "push_count": 0,
+ "last_run": 1797400209,
+ "push_count": 9,
  "push_day": "2026-12-16",
  "runs": [
   1797313812,
@@ -2548,13 +2593,14 @@
   1797399012,
   1797399314,
   1797399610,
-  1797399915
+  1797399915,
+  1797400209
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797392713,
-   "last_ok": 1797399915,
+   "last_ok": 1797400209,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2580,7 +2626,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797399915,
+   "last_ok": 1797400209,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2599,7 +2645,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1797399915,
+   "last_ok": 1797400209,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2623,7 +2669,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797399915,
+   "last_ok": 1797400209,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5503,7 +5549,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797399915,
+   "last_ok": 1797400209,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
@@ -5580,6 +5626,8 @@
     "https://apply.workable.com/bask-health-1/j/98DB106D88/": 1794598221,
     "https://apply.workable.com/bask-health-1/j/9C2964C7CD/": 1794598221,
     "https://apply.workable.com/bask-health-1/j/E81C7F7D3B/": 1794598221,
+    "https://apply.workable.com/coldquanta/j/762CA7A812/": 1797400209,
+    "https://apply.workable.com/coldquanta/j/C9C9A6A200/": 1797400209,
     "https://apply.workable.com/coldquanta/j/EB77DE8198/": 1793298012,
     "https://apply.workable.com/digital-control/j/AB9A181560/": 1795728015,
     "https://apply.workable.com/enfos-inc/j/CA15908E0A/": 1791846997,
@@ -5685,6 +5733,7 @@
     "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Austin-TX-US/Software-Engineer-Intern---Summer-2027_333037": 1791846997,
     "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Denver-CO-US/Cleared-Software-Engineer-Intern---Summer-2027_331999": 1793039708,
     "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Florham-Park-NJ-US/Software-Engineering-Intern---Summer-2027_332543": 1792168215,
+    "https://caci.wd1.myworkdayjobs.com/en-US/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149": 1797400209,
     "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Oklahoma-City-OK-US/Software-Development-Intern---Summer-2027_333085": 1791846997,
     "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Omaha-NE-US/Software-Engineer-Intern---Summer-2027_332776": 1791846997,
     "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Reston-VA-US/Software-Engineering-Intern---Summer-2027_332041": 1791846997,
@@ -5738,6 +5787,7 @@
     "https://careers-gdms.icims.com/jobs/88302/software-intern-engineer-for-crypto-and-cross-domain-solutions/job": 1796967612,
     "https://careers-gdms.icims.com/jobs/88962/software-engineering-intern/job": 1796967612,
     "https://careers-gdms.icims.com/jobs/89952/software-test-engineering-intern/job": 1797054011,
+    "https://careers-gdms.icims.com/jobs/90612/software-intern-engineer/job": 1797400209,
     "https://careers-here.icims.com/jobs/83731/software-engineer-intern/job": 1795119610,
     "https://careers-hrblock.icims.com/jobs/76987/embark-software-engineering-intern---s/job": 1792514711,
     "https://careers-hrblock.icims.com/jobs/76987/software-engineering-intern---s/job": 1791846997,
@@ -5747,6 +5797,7 @@
     "https://careers-keysight.icims.com/jobs/55110/job": 1794425412,
     "https://careers-keysight.icims.com/jobs/56415/job": 1794425412,
     "https://careers-keysight.icims.com/jobs/58488/job": 1796309716,
+    "https://careers-keysight.icims.com/jobs/61986/job": 1797400209,
     "https://careers-mcdean.icims.com/jobs/35389/job": 1797054011,
     "https://careers-peraton.icims.com/jobs/169665/summer-2027-software-engineer-intern/job": 1791846997,
     "https://careers-peraton.icims.com/jobs/172061/summer-2027-software-development-intern--topeka%2c-ks/job": 1791846997,
@@ -6275,6 +6326,7 @@
     "https://jobs.ashbyhq.com/Talos-Trading/91fd5274-3b6b-43cf-b366-9f6dc2ae5977": 1794262210,
     "https://jobs.ashbyhq.com/Terranova/a8e5a8d2-4af3-4736-b66e-e0804447f7a0": 1794262210,
     "https://jobs.ashbyhq.com/Valon/b5a62c0c-823c-42dd-8cb5-e4b1455bcc64": 1794262210,
+    "https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018": 1797400209,
     "https://jobs.ashbyhq.com/allen-control-systems/1cd2b432-9a01-4ae0-8eb2-6ebd9c278b94": 1791846997,
     "https://jobs.ashbyhq.com/allen-control-systems/ed5c58a7-6a3c-474b-aa07-43ff2051cb5c": 1791846997,
     "https://jobs.ashbyhq.com/ambrook/e458b046-aa7f-4022-bca5-63cdfd495456": 1791846997,
@@ -6300,6 +6352,7 @@
     "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099": 1795558511,
     "https://jobs.ashbyhq.com/bild-ai/b333f0f7-0ca6-4509-8697-9303396b5364": 1791846997,
     "https://jobs.ashbyhq.com/claylabs/5b7eced2-36bd-4265-a2a8-da0f786e47aa": 1791846997,
+    "https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a": 1797400209,
     "https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a": 1796870711,
     "https://jobs.ashbyhq.com/coderabbit/c30ab34a-98f3-4c41-b4ba-179bdbab32c9": 1795728015,
     "https://jobs.ashbyhq.com/conductorai/d6a1b110-10ad-4b5e-83a0-88c5fd7bc891": 1791846997,
@@ -6415,6 +6468,7 @@
     "https://jobs.dayforcehcm.com/en-US/yss/candidateportal/jobs/4902": 1795728015,
     "https://jobs.eu.lever.co/cirrus/c5c67b95-e487-470b-97db-4c84e78e7f61": 1795119610,
     "https://jobs.eu.lever.co/quantinuum/782bea0b-1959-48cc-8872-1305aece51bf": 1792856709,
+    "https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-7a84efa3-0f7e-4bb0-abcd-b6cc5d8458eb": 1797400209,
     "https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-dc52724f-b401-447c-90ba-07c04b433bde": 1796309716,
     "https://jobs.gusto.com/postings/game-plan-tech-llc-software-engineering-intern-bc91da14-6a89-4532-9ee0-367e0f51f3ea": 1791846997,
     "https://jobs.jobvite.com/gei-consultants/job/ogR5zfwv": 1791918609,
@@ -6669,6 +6723,7 @@
     "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Salt-Lake-City-UT-UT17/Software-Engineering-Intern---2027-Internship-Program_R70950": 1795728015,
     "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Mission-Critical-Networks-Software-Engineer---Summer-2027-Internship_R70631": 1795558511,
     "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Software-Engineering-Intern---2027-Summer-Internship_R70179": 1794598221,
+    "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446": 1797400209,
     "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Virginia-Remote-Work/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R69250": 1793821211,
     "https://myhrabc.wd5.myworkdayjobs.com/en-US/global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039": 1791846997,
     "https://myhrabc.wd5.myworkdayjobs.com/en-US/global/job/Conshohocken-PA/IT-Software-Intern_R2614031": 1791846997,
@@ -6719,6 +6774,7 @@
     "https://ntst.wd1.myworkdayjobs.com/en-US/careers/job/Overland-Park-KS/Software-Engineer-Intern--Summer-2027-Internship-_R015667": 1791846997,
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Operations-Intern--AI-Clouds---Summer-2027_JR2029119-1": 1794425412,
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794": 1796309716,
+    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603": 1797400209,
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332": 1796309716,
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178": 1795728015,
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NVIDIA-2027-Ignite-Internships--Software-Engineering_JR2026958": 1791846997,
@@ -6961,6 +7017,7 @@
     "https://udig.com/careers/job-listing/?gh_jid=7999436003": 1791846997,
     "https://uline.wd1.myworkdayjobs.com/en-US/uline_careers/job/Pleasant-Prairie-WI/Software-Development-Internship---Summer-2027_R265684": 1791846997,
     "https://uline.wd1.myworkdayjobs.com/en-US/uline_careers/job/Pleasant-Prairie-WI/Software-Development-Internship---Summer-2027_R268537": 1792856709,
+    "https://unisys.wd5.myworkdayjobs.com/en-US/external/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422": 1797400209,
     "https://ursamajor.com/careers/?gh_jid=4746827005": 1792856709,
     "https://us-careers-rivian.icims.com/jobs/34303/job": 1794425412,
     "https://us-careers-rivian.icims.com/jobs/34315/job": 1794425412,
@@ -7066,6 +7123,7 @@
     "https://www.amazon.jobs/jobs/10621265/apply": 1796501711,
     "https://www.amazon.jobs/jobs/10621266/apply": 1796501711,
     "https://www.amazon.jobs/jobs/10621267/apply": 1796501711,
+    "https://www.amazon.jobs/jobs/10622146/apply": 1797400209,
     "https://www.amazon.jobs/jobs/10622148/apply": 1796967612,
     "https://www.amazon.jobs/jobs/10622149/apply": 1796967612,
     "https://www.amazon.jobs/jobs/10622150/apply": 1796967612,
@@ -7076,6 +7134,7 @@
     "https://www.biodesix.com/careers/current-openings?gh_jid=4485410009": 1795119610,
     "https://www.brex.com/careers/8936403002?gh_jid=8936403002": 1794948310,
     "https://www.burns-group.com/careers/current-openings/?gh_jid=4467848009": 1793123412,
+    "https://www.businessolver.com/careers/openings/?gh_jid=8487756": 1797400209,
     "https://www.citadel.com/careers/details/software-engineer-intern-us/": 1791846997,
     "https://www.citadelsecurities.com/careers/details/software-engineer-intern-us/": 1791846997,
     "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315": 1791846997,
@@ -7126,7 +7185,7 @@
     "https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern": 1794598221,
     "https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI": 1794598221
    },
-   "sha": "20e83c2537bdd135a14130d0b0ec08460bb8fe42"
+   "sha": "04b78d231c0109dd1257721fdff1957a1baffc8e"
   }
  },
  "started": 1791846997
