@@ -1,51 +1,6 @@
 {
  "alerts": [
   {
-   "key": "hyundai motor company|ux prototype intern",
-   "source": "simplify",
-   "ts": 1796258110
-  },
-  {
-   "key": "withum|technology innovation intern",
-   "source": "simplify",
-   "ts": 1796258110
-  },
-  {
-   "key": "shamrock foods company|data science intern workforce intelligence",
-   "source": "simplify",
-   "ts": 1796258110
-  },
-  {
-   "key": "atlassian|financial data analyst intern",
-   "source": "simplify",
-   "ts": 1796258110
-  },
-  {
-   "key": "staples|software engineer intern enterprise product pricing platforms",
-   "source": "simplify",
-   "ts": 1796258110
-  },
-  {
-   "key": "arkansas blue cross|data integration developer intern",
-   "source": "simplify",
-   "ts": 1796258110
-  },
-  {
-   "key": "t mobile|software engineer intern",
-   "source": "simplify",
-   "ts": 1796258110
-  },
-  {
-   "key": "tapestry|data analyst intern",
-   "source": "simplify",
-   "ts": 1796258110
-  },
-  {
-   "key": "podium|software engineer intern",
-   "source": "simplify",
-   "ts": 1796258110
-  },
-  {
    "key": "rivian and volkswagen group technologies|software engineer intern connected systems",
    "source": "simplify",
    "ts": 1796268911
@@ -2392,12 +2347,10 @@
   }
  ],
  "last_heartbeat": "2026-12-16",
- "last_run": 1797467709,
+ "last_run": 1797468012,
  "push_count": 39,
  "push_day": "2026-12-16",
  "runs": [
-  1797381310,
-  1797381610,
   1797381919,
   1797382210,
   1797382508,
@@ -2686,13 +2639,14 @@
   1797466810,
   1797467115,
   1797467412,
-  1797467709
+  1797467709,
+  1797468012
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797457816,
-   "last_ok": 1797467709,
+   "last_ok": 1797468012,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2718,7 +2672,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797467709,
+   "last_ok": 1797468012,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2737,7 +2691,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1797467709,
+   "last_ok": 1797468012,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2761,7 +2715,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797467709,
+   "last_ok": 1797468012,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5668,7 +5622,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797467709,
+   "last_ok": 1797468012,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
