@@ -2359,11 +2359,26 @@
    "key": "tesla|machine learning software engineer intern information security",
    "source": "simplify",
    "ts": 1797476713
+  },
+  {
+   "key": "apple|ai ml resident human centered machine learning",
+   "source": "simplify",
+   "ts": 1797478508
+  },
+  {
+   "key": "apple|aiml resident audio algorithms",
+   "source": "simplify",
+   "ts": 1797478508
+  },
+  {
+   "key": "handshake|software engineer intern",
+   "source": "simplify",
+   "ts": 1797478508
   }
  ],
  "last_heartbeat": "2026-12-16",
- "last_run": 1797478216,
- "push_count": 42,
+ "last_run": 1797478508,
+ "push_count": 45,
  "push_day": "2026-12-16",
  "runs": [
   1797392114,
@@ -2656,13 +2671,14 @@
   1797477610,
   1797477908,
   1797478098,
-  1797478216
+  1797478216,
+  1797478508
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797457816,
-   "last_ok": 1797478216,
+   "last_ok": 1797478508,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2688,7 +2704,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797478216,
+   "last_ok": 1797478508,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2707,7 +2723,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1797478216,
+   "last_ok": 1797478508,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2731,7 +2747,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797478216,
+   "last_ok": 1797478508,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3112,6 +3128,7 @@
     "2247704b-93b0-4876-ad62-d4f545683157": 1796862918,
     "225c690b-8396-44d6-946a-9df808bff1e7": 1795476911,
     "229eef02-3f6a-438c-8418-e238047cac56": 1791846997,
+    "22bf44ad-49d4-4d00-9a94-a72ce3a22464": 1797478508,
     "22c498d3-8378-49bf-8181-93668696961d": 1791846997,
     "22d244c4-56e5-4139-a741-e4cdcc0d8842": 1791846997,
     "22e0e398-2efa-4443-a503-6e3431e6d5a4": 1792622108,
@@ -4778,6 +4795,7 @@
     "b6b0bc09-5fc8-4d8e-ad3f-ffdd70e0315e": 1791846997,
     "b6b193dc-5974-4336-a73b-253af3ceaec2": 1793054108,
     "b6c102ff-263e-4702-96a9-65f26a42bb79": 1793867708,
+    "b6d632d9-d720-428f-b6e4-599f9905ce5f": 1797478508,
     "b6fb4775-b029-410e-8d24-d84afb8fb694": 1795566911,
     "b71e17fa-8cfc-4470-998c-563ade508ae9": 1791846997,
     "b730a995-0701-41d5-84f5-aa52b4735693": 1795521911,
@@ -4954,6 +4972,7 @@
     "c4f9efb0-cfe9-4fa9-8eba-dd91a195bd79": 1791846997,
     "c5020e56-97ee-4c3f-a215-6a6ef25b4a49": 1791846997,
     "c5138e81-eb36-45f4-8460-5c616a7abbf5": 1793401508,
+    "c54fb2a9-d765-4bca-af78-7370ae7da11f": 1797478508,
     "c553bd8b-5df6-4e4f-b2aa-ab7731814f81": 1793895011,
     "c579fad0-b08a-4e65-a2cf-77f72aa87439": 1794441909,
     "c57abcec-5e89-47ba-b6c2-a19d6a94917b": 1792550107,
@@ -5637,11 +5656,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "ed23cb95f64e0e1d4b018b3652a41891934331ce"
+   "sha": "a78cc80c3a7a7fd7b0af2c548a8c426c54f92203"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797478216,
+   "last_ok": 1797478508,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
