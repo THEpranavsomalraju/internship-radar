@@ -2189,15 +2189,28 @@
    "key": "ninjaholdings|data science intern",
    "source": "simplify",
    "ts": 1797530710
+  },
+  {
+   "key": "motorola solutions|android platform software engineer intern",
+   "source": "simplify",
+   "ts": 1797536114
+  },
+  {
+   "key": "rtx|networking and machine learning research intern",
+   "source": "simplify",
+   "ts": 1797536114
+  },
+  {
+   "key": "synopsys|simulation and analysis design intern",
+   "source": "simplify",
+   "ts": 1797536114
   }
  ],
  "last_heartbeat": "2026-12-17",
- "last_run": 1797535811,
- "push_count": 8,
+ "last_run": 1797536114,
+ "push_count": 11,
  "push_day": "2026-12-17",
  "runs": [
-  1797449418,
-  1797449713,
   1797450016,
   1797450310,
   1797450614,
@@ -2487,13 +2500,14 @@
   1797534929,
   1797535211,
   1797535509,
-  1797535811
+  1797535811,
+  1797536114
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797523215,
-   "last_ok": 1797535811,
+   "last_ok": 1797536114,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2519,7 +2533,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797535811,
+   "last_ok": 1797536114,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2537,7 +2551,7 @@
    }
   },
   "sas": {
-   "fail_count": 42,
+   "fail_count": 43,
    "last_error": "HTTP 504 from careers-sas.icims.com",
    "last_fail_push": 1797524417,
    "last_ok": 1797523533,
@@ -2564,7 +2578,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797535811,
+   "last_ok": 1797536114,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2918,6 +2932,7 @@
     "1fd1fefe-0577-40e1-9bdc-01d1a1bbf326": 1792625710,
     "1fd32548-9b70-43de-815b-740a8ac20359": 1791846997,
     "1fe84d82-9e4e-4ab2-a67d-5886a1a51abb": 1793662508,
+    "204cb0ef-b094-4626-9947-3073769eb116": 1797536114,
     "2074752d-1b8d-48fd-ad70-5c0f295423ea": 1797235511,
     "20754e5e-e165-40e6-b859-c1dca81f7bdf": 1791846997,
     "20898b37-1e46-4759-b318-1a51ae4d1200": 1791846997,
@@ -4362,6 +4377,7 @@
     "a014bdcb-b818-451c-b76b-0622a8e2cd29": 1795829710,
     "a01d5838-0b05-459c-b1c7-dec1ce57ac47": 1791846997,
     "a023874d-88f4-4e6c-a29a-681d54bc45f9": 1791846997,
+    "a026ff30-a5ad-47ea-af68-2534019944e3": 1797536114,
     "a04221b8-f136-4a5d-beb9-2807f67970c2": 1791846997,
     "a05d7a49-eb81-476c-8100-ee50da876874": 1791846997,
     "a0647259-2f84-43f9-ab8c-0647746c4fe3": 1793142308,
@@ -5329,6 +5345,7 @@
     "f18fa1ab-80b4-44d0-8b46-711de826394f": 1796862918,
     "f1913663-f443-410e-930f-eb7dff9c3450": 1791846997,
     "f19abac7-34db-421e-bbfb-6b4bf288fca8": 1796438110,
+    "f1a35b4e-b0c7-404f-8247-62deb4004156": 1797536114,
     "f1a3df70-4295-4283-9d7a-8dfcf541f0b5": 1797291311,
     "f1a4558f-cc89-48e1-8df1-49420374b44d": 1791846997,
     "f1c48f63-d8ea-4e90-8539-67591d5ad08f": 1793664309,
@@ -5500,11 +5517,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "978337c1aac04462df4542eb357d0dc95be963aa"
+   "sha": "2604ee122f56b2955133e829fe59b96b28e26df3"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797535811,
+   "last_ok": 1797536114,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
