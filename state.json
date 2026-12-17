@@ -1,161 +1,6 @@
 {
  "alerts": [
   {
-   "key": "rivian|software engineering intern applications may june december",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "nvidia|developer relationship management intern nvidia drive automotive",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "nvidia|business operations innovation intern software and services operations",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "diamond foundry|front end engineering team intern",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "garmin|software engineer intern",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "minitab|devops software engineering intern",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "podium|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "anyware robotics|robotics infrastructure software intern",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "docusign|software engineer intern observability platform",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "first premier bank|premier software development internship",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "general dynamics mission systems|enterprise software asset management data quality intern",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "general dynamics mission systems|network developer intern",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "intuitive|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "keysight technologies|software engineer intern",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "moloco|software engineer intern u s",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "amentum|dod skillbridge intern software engineering",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "blacksmith|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "gusto|software engineer internship",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "national information solutions cooperative|intern technical application analyst financials software sql",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "proofpoint|software engineer intern",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "proofpoint|software engineering intern agentic security",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "qts data centers|internship software engineering devops",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "robinhood|software engineering intern ios",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "stand insurance|software engineer intern applied science",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "state street|software engineer internship full time jan june",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "arkansas blue cross|federal employee program developer intern",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "dairyland power cooperative|intern software engineering",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "honeywell|intern bachelors software engineer",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "invitation homes|intern software engineering",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "kla|software quality engineering intern",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
-   "key": "red hat|cloud services intern",
-   "source": "speedyapply",
-   "ts": 1796309716
-  },
-  {
    "key": "first citizens bancshares|model risk validation intern model risk management validation",
    "source": "simplify",
    "ts": 1796313911
@@ -2367,11 +2212,10 @@
   }
  ],
  "last_heartbeat": "2026-12-17",
- "last_run": 1797519309,
+ "last_run": 1797519620,
  "push_count": 2,
  "push_day": "2026-12-17",
  "runs": [
-  1797432916,
   1797433223,
   1797433510,
   1797433811,
@@ -2662,13 +2506,14 @@
   1797518412,
   1797518709,
   1797519010,
-  1797519309
+  1797519309,
+  1797519620
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797501615,
-   "last_ok": 1797519309,
+   "last_ok": 1797519620,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2694,7 +2539,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797519309,
+   "last_ok": 1797519620,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2713,7 +2558,7 @@
   },
   "sas": {
    "fail_count": 0,
-   "last_ok": 1797519309,
+   "last_ok": 1797519620,
    "seeded": true,
    "seen": {
     "42750": 1794930908,
@@ -2737,7 +2582,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797519309,
+   "last_ok": 1797519620,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5672,7 +5517,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797519309,
+   "last_ok": 1797519620,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
