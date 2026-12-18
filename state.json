@@ -1,51 +1,6 @@
 {
  "alerts": [
   {
-   "key": "rivian|software engineering intern vehicle controls may june december",
-   "source": "speedyapply",
-   "ts": 1796416812
-  },
-  {
-   "key": "rivian|software engineering intern connected systems may june december",
-   "source": "speedyapply",
-   "ts": 1796416812
-  },
-  {
-   "key": "gdit|software development internship",
-   "source": "speedyapply",
-   "ts": 1796416812
-  },
-  {
-   "key": "gofundme|software engineer intern",
-   "source": "speedyapply",
-   "ts": 1796416812
-  },
-  {
-   "key": "pacific defense|software engineering intern mukilteo wa",
-   "source": "speedyapply",
-   "ts": 1796416812
-  },
-  {
-   "key": "woodmenlife|software engineer intern",
-   "source": "speedyapply",
-   "ts": 1796416812
-  },
-  {
-   "key": "arkansas blue cross|enterprise system team developer intern",
-   "source": "speedyapply",
-   "ts": 1796416812
-  },
-  {
-   "key": "northrop grumman|intern software engineer",
-   "source": "speedyapply",
-   "ts": 1796416812
-  },
-  {
-   "key": "northrop grumman|software engineering intern chandler az",
-   "source": "speedyapply",
-   "ts": 1796416812
-  },
-  {
    "key": "first financial bank|advanced analytics product delivery intern",
    "source": "simplify",
    "ts": 1796427314
@@ -2397,11 +2352,10 @@
   }
  ],
  "last_heartbeat": "2026-12-18",
- "last_run": 1797626129,
+ "last_run": 1797626418,
  "push_count": 44,
  "push_day": "2026-12-18",
  "runs": [
-  1797540016,
   1797540310,
   1797540543,
   1797540616,
@@ -2692,13 +2646,14 @@
   1797625229,
   1797625523,
   1797625816,
-  1797626129
+  1797626129,
+  1797626418
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797609932,
-   "last_ok": 1797626129,
+   "last_ok": 1797626418,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2725,7 +2680,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797626129,
+   "last_ok": 1797626418,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2743,7 +2698,7 @@
    }
   },
   "sas": {
-   "fail_count": 347,
+   "fail_count": 348,
    "last_error": "HTTP 504 from careers-sas.icims.com",
    "last_fail_push": 1797611114,
    "last_ok": 1797523533,
@@ -2770,7 +2725,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797626129,
+   "last_ok": 1797626418,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5766,11 +5721,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "c600cf6588ab7885e2e453ddca62ec2bc4c02bc2"
+   "sha": "b5abfbc3926abe198b93f979fd25f9d5fb562eb9"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797626129,
+   "last_ok": 1797626418,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
