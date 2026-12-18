@@ -2264,14 +2264,18 @@
    "key": "corsair|e commerce data analytics intern",
    "source": "simplify",
    "ts": 1797590114
+  },
+  {
+   "key": "lenovo|isg system internship",
+   "source": "lenovo",
+   "ts": 1797608716
   }
  ],
  "last_heartbeat": "2026-12-18",
- "last_run": 1797608415,
- "push_count": 12,
+ "last_run": 1797608716,
+ "push_count": 13,
  "push_day": "2026-12-18",
  "runs": [
-  1797522315,
   1797522611,
   1797522909,
   1797523214,
@@ -2563,13 +2567,14 @@
   1797607513,
   1797607818,
   1797608114,
-  1797608415
+  1797608415,
+  1797608716
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797588332,
-   "last_ok": 1797608415,
+   "last_ok": 1797608716,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2590,12 +2595,13 @@
     "84554": 1796160310,
     "84762": 1796755223,
     "84894": 1797265511,
+    "84990": 1797608716,
     "84996": 1797352810
    }
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797608415,
+   "last_ok": 1797608716,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2613,7 +2619,7 @@
    }
   },
   "sas": {
-   "fail_count": 288,
+   "fail_count": 289,
    "last_error": "HTTP 504 from careers-sas.icims.com",
    "last_fail_push": 1797524417,
    "last_ok": 1797523533,
@@ -2640,7 +2646,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797608415,
+   "last_ok": 1797608716,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5619,7 +5625,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797608415,
+   "last_ok": 1797608716,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
