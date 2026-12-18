@@ -2204,14 +2204,18 @@
    "key": "tesla|software engineer intern cell data engineering",
    "source": "simplify",
    "ts": 1797563113
+  },
+  {
+   "key": "lux aeterna|software engineer intern ground operations",
+   "source": "simplify",
+   "ts": 1797566727
   }
  ],
  "last_heartbeat": "2026-12-17",
- "last_run": 1797566418,
+ "last_run": 1797566727,
  "push_count": 30,
  "push_day": "2026-12-17",
  "runs": [
-  1797480309,
   1797480611,
   1797480909,
   1797481210,
@@ -2502,13 +2506,14 @@
   1797565516,
   1797565812,
   1797566113,
-  1797566418
+  1797566418,
+  1797566727
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797566436,
-   "last_ok": 1797566418,
+   "last_ok": 1797566727,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2534,7 +2539,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797566418,
+   "last_ok": 1797566727,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2552,7 +2557,7 @@
    }
   },
   "sas": {
-   "fail_count": 146,
+   "fail_count": 147,
    "last_error": "HTTP 504 from careers-sas.icims.com",
    "last_fail_push": 1797524417,
    "last_ok": 1797523533,
@@ -2579,7 +2584,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797566418,
+   "last_ok": 1797566727,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -4932,6 +4937,7 @@
     "cca92450-5ead-4d71-8d7f-084c27b9d1f9": 1791846997,
     "cca94bc1-ca14-4a30-b4a1-7484452d46f6": 1791846997,
     "ccd409c8-bde0-4f95-9027-e15f55ea8e47": 1797314712,
+    "ccdddf21-e63b-47b2-9b27-10fffabb6a4d": 1797566727,
     "ccee3e39-6a88-4c3c-b913-c7af244fc90c": 1795566911,
     "cd04939e-41ff-4433-9c3d-b29cd8035646": 1794969308,
     "cd1367e5-3901-4191-a371-333c94139364": 1796344511,
@@ -5537,11 +5543,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "3b432b2528b12258bbcbaeb0859a90676f92c90a"
+   "sha": "cac47ad990bded2ba47ea3f376b87d1b1a0ea6fb"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797566418,
+   "last_ok": 1797566727,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
