@@ -2379,15 +2379,28 @@
    "key": "boston dynamics|software engineer intern multiple teams",
    "source": "simplify",
    "ts": 1797624637
+  },
+  {
+   "key": "kontoor brands|data analytics intern analytics data governance",
+   "source": "simplify",
+   "ts": 1797626129
+  },
+  {
+   "key": "corning|software engineer intern",
+   "source": "simplify",
+   "ts": 1797626129
+  },
+  {
+   "key": "vertiv|technical innovation intern",
+   "source": "simplify",
+   "ts": 1797626129
   }
  ],
  "last_heartbeat": "2026-12-18",
- "last_run": 1797625816,
- "push_count": 41,
+ "last_run": 1797626129,
+ "push_count": 44,
  "push_day": "2026-12-18",
  "runs": [
-  1797539418,
-  1797539710,
   1797540016,
   1797540310,
   1797540543,
@@ -2678,13 +2691,14 @@
   1797624914,
   1797625229,
   1797625523,
-  1797625816
+  1797625816,
+  1797626129
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797609932,
-   "last_ok": 1797625816,
+   "last_ok": 1797626129,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2711,7 +2725,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797625816,
+   "last_ok": 1797626129,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2729,7 +2743,7 @@
    }
   },
   "sas": {
-   "fail_count": 346,
+   "fail_count": 347,
    "last_error": "HTTP 504 from careers-sas.icims.com",
    "last_fail_push": 1797611114,
    "last_ok": 1797523533,
@@ -2756,7 +2770,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797625816,
+   "last_ok": 1797626129,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -4781,6 +4795,7 @@
     "b0484564-9325-4e1a-a91d-2005a8c9bbfb": 1793981108,
     "b058e4f4-66d1-4259-8983-1c888392410d": 1791846997,
     "b05ba4c5-016d-48b3-888c-f09fa7f253ad": 1791846997,
+    "b07e403d-4276-4adb-8b9e-a0fb7f8e08ea": 1797626129,
     "b0a16fef-11b5-41ac-9847-3b4ac324f5b7": 1791846997,
     "b0b20473-ab96-400f-adc1-7e807c7e6e46": 1791846997,
     "b0d0060c-2d0c-4a83-874e-ea2eb2436956": 1793961307,
@@ -5001,6 +5016,7 @@
     "c0f9841a-4867-4a52-8302-9f1d9e05ca08": 1794270909,
     "c101ff9c-9897-4854-bc18-a135671acfc2": 1791846997,
     "c14846a9-b307-4b18-9d34-4bd6cf414db6": 1794355509,
+    "c152a68f-5a1f-42d2-a12c-98c5cfa0b76b": 1797626129,
     "c1623229-faaa-4f1d-bdd8-fc0b46bc74a0": 1791846997,
     "c191a9d6-9b36-4a73-8c8d-003126f28df7": 1791846997,
     "c1ba6f20-fc24-4161-a598-49b44171c273": 1793316908,
@@ -5525,6 +5541,7 @@
     "ed605070-d6fd-49c3-a4f4-dc442d4fbc15": 1792191908,
     "ed7434b9-376e-4899-b642-573225c9c7c9": 1795046712,
     "ed7ea0ce-4fb7-47ab-b4d5-bb2a0657868a": 1791846997,
+    "edb74af8-fbc4-4e89-a811-629ec275fa84": 1797626129,
     "edbfe6a0-64b5-4ceb-8e7f-1ba82a46bfa4": 1791846997,
     "edd669e1-e493-4446-99d3-e8e668188696": 1793432108,
     "ede8c3f5-fd50-49d4-b347-bece731058ad": 1792758910,
@@ -5749,11 +5766,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "33a6b5de6c1117c8ad63e45b374434ab2eabb64e"
+   "sha": "c600cf6588ab7885e2e453ddca62ec2bc4c02bc2"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797625816,
+   "last_ok": 1797626129,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
