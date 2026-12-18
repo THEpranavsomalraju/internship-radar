@@ -1,81 +1,6 @@
 {
  "alerts": [
   {
-   "key": "waters|it intern ai center of excellence",
-   "source": "simplify",
-   "ts": 1796344511
-  },
-  {
-   "key": "globalfoundries|commercial data insights intern",
-   "source": "simplify",
-   "ts": 1796344511
-  },
-  {
-   "key": "jabil|software engineer intern power electronics",
-   "source": "simplify",
-   "ts": 1796344511
-  },
-  {
-   "key": "cme group|data analytics intern",
-   "source": "simplify",
-   "ts": 1796344511
-  },
-  {
-   "key": "blue cross blue shield of massachusetts|healthcare data analytics cost reporting intern",
-   "source": "simplify",
-   "ts": 1796344511
-  },
-  {
-   "key": "starkey|systems engineering intern data analytics",
-   "source": "simplify",
-   "ts": 1796344511
-  },
-  {
-   "key": "general dynamics information technology|technical writer data analytics analyst intern",
-   "source": "simplify",
-   "ts": 1796344511
-  },
-  {
-   "key": "arkansas blue cross|data engineer intern",
-   "source": "simplify",
-   "ts": 1796344511
-  },
-  {
-   "key": "cambridge associates|data science ai engineer intern",
-   "source": "simplify",
-   "ts": 1796344511
-  },
-  {
-   "key": "sonatype|software engineer intern",
-   "source": "simplify",
-   "ts": 1796344511
-  },
-  {
-   "key": "motorola solutions|data scientist intern",
-   "source": "simplify",
-   "ts": 1796344511
-  },
-  {
-   "key": "the andersons|application development intern information services",
-   "source": "simplify",
-   "ts": 1796344511
-  },
-  {
-   "key": "the andersons|data analytics intern information services",
-   "source": "simplify",
-   "ts": 1796344511
-  },
-  {
-   "key": "the andersons|ai development intern information services",
-   "source": "simplify",
-   "ts": 1796344511
-  },
-  {
-   "key": "synopsys|research and development intern",
-   "source": "simplify",
-   "ts": 1796344511
-  },
-  {
    "key": "tesla|software engineer intern robotaxi",
    "source": "simplify",
    "ts": 1796351709
@@ -2252,12 +2177,10 @@
   }
  ],
  "last_heartbeat": "2026-12-17",
- "last_run": 1797554108,
+ "last_run": 1797554415,
  "push_count": 23,
  "push_day": "2026-12-17",
  "runs": [
-  1797467709,
-  1797468012,
   1797468310,
   1797468609,
   1797468907,
@@ -2549,13 +2472,14 @@
   1797553217,
   1797553531,
   1797553812,
-  1797554108
+  1797554108,
+  1797554415
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797544836,
-   "last_ok": 1797554108,
+   "last_ok": 1797554415,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2581,7 +2505,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797554108,
+   "last_ok": 1797554415,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2599,7 +2523,7 @@
    }
   },
   "sas": {
-   "fail_count": 105,
+   "fail_count": 106,
    "last_error": "HTTP 504 from careers-sas.icims.com",
    "last_fail_push": 1797524417,
    "last_ok": 1797523533,
@@ -2626,7 +2550,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797554108,
+   "last_ok": 1797554415,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5581,7 +5505,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797554108,
+   "last_ok": 1797554415,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
