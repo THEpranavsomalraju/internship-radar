@@ -1,21 +1,6 @@
 {
  "alerts": [
   {
-   "key": "t mobile|data science intern",
-   "source": "simplify",
-   "ts": 1796342711
-  },
-  {
-   "key": "zebra technologies|machine learning engineer intern wlan engineer mobile computing",
-   "source": "simplify",
-   "ts": 1796342711
-  },
-  {
-   "key": "reyes coca cola|data science intern",
-   "source": "simplify",
-   "ts": 1796342711
-  },
-  {
    "key": "waters|it intern ai center of excellence",
    "source": "simplify",
    "ts": 1796344511
@@ -2252,11 +2237,10 @@
   }
  ],
  "last_heartbeat": "2026-12-17",
- "last_run": 1797552019,
+ "last_run": 1797552315,
  "push_count": 20,
  "push_day": "2026-12-17",
  "runs": [
-  1797465909,
   1797466209,
   1797466510,
   1797466810,
@@ -2548,13 +2532,14 @@
   1797551414,
   1797551713,
   1797551838,
-  1797552019
+  1797552019,
+  1797552315
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797544836,
-   "last_ok": 1797552019,
+   "last_ok": 1797552315,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2580,7 +2565,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797552019,
+   "last_ok": 1797552315,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2598,7 +2583,7 @@
    }
   },
   "sas": {
-   "fail_count": 98,
+   "fail_count": 99,
    "last_error": "HTTP 504 from careers-sas.icims.com",
    "last_fail_push": 1797524417,
    "last_ok": 1797523533,
@@ -2625,7 +2610,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797552019,
+   "last_ok": 1797552315,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5573,11 +5558,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "f7de0a4e074074e764c862838f8a61d696e991e9"
+   "sha": "5f6fb6d9fface6ca66acb7ee1e23c4baf1456e28"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797552019,
+   "last_ok": 1797552315,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
