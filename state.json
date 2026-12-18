@@ -1,21 +1,6 @@
 {
  "alerts": [
   {
-   "key": "chick fil a|digital transformation and technology software engineer intern",
-   "source": "simplify",
-   "ts": 1796400312
-  },
-  {
-   "key": "carebridge|engineering intern",
-   "source": "simplify",
-   "ts": 1796400312
-  },
-  {
-   "key": "costar group|data science intern",
-   "source": "simplify",
-   "ts": 1796400312
-  },
-  {
    "key": "ralliant|software engineer intern",
    "source": "simplify",
    "ts": 1796403910
@@ -2269,11 +2254,26 @@
    "key": "lenovo|isg system internship",
    "source": "lenovo",
    "ts": 1797608716
+  },
+  {
+   "key": "continental properties|data governance intern",
+   "source": "simplify",
+   "ts": 1797609914
+  },
+  {
+   "key": "learfield|partner intelligence intern",
+   "source": "simplify",
+   "ts": 1797609914
+  },
+  {
+   "key": "sidearm sports|partner intelligence intern",
+   "source": "simplify",
+   "ts": 1797609914
   }
  ],
  "last_heartbeat": "2026-12-18",
- "last_run": 1797609619,
- "push_count": 13,
+ "last_run": 1797609914,
+ "push_count": 16,
  "push_day": "2026-12-18",
  "runs": [
   1797523533,
@@ -2568,13 +2568,14 @@
   1797608716,
   1797609017,
   1797609314,
-  1797609619
+  1797609619,
+  1797609914
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
-   "last_full": 1797588332,
-   "last_ok": 1797609619,
+   "last_full": 1797609932,
+   "last_ok": 1797609914,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2601,7 +2602,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797609619,
+   "last_ok": 1797609914,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2619,7 +2620,7 @@
    }
   },
   "sas": {
-   "fail_count": 292,
+   "fail_count": 293,
    "last_error": "HTTP 504 from careers-sas.icims.com",
    "last_fail_push": 1797524417,
    "last_ok": 1797523533,
@@ -2646,7 +2647,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797609619,
+   "last_ok": 1797609914,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3210,6 +3211,7 @@
     "3413b6b5-f579-4fba-a273-c3cbea3a7a62": 1793315109,
     "341ad57c-d6c1-47e3-97ae-3056b177f31e": 1791846997,
     "34237b64-67e9-4cd9-be04-b033bc4dfe90": 1791846997,
+    "343de1ba-e106-4e1f-abba-f593e61b4a7e": 1797609914,
     "344927cc-8496-444d-b228-79f0ae7304fc": 1793140508,
     "344a5721-caef-4009-ad22-b1bb652897ff": 1796945711,
     "344ab169-a8ca-4178-8d88-e864f5408c19": 1791846997,
@@ -3244,6 +3246,7 @@
     "36ded0a7-bb49-4395-ad3a-32a1fa86b8b2": 1791846997,
     "36e1c66a-1cae-4b36-b414-d74b38a44a7f": 1791846997,
     "36f067d2-5ba6-440a-9dcf-1e2fd5f4ba50": 1793142308,
+    "3702cd33-dca4-4e23-a238-8762d262c374": 1797609914,
     "371c8592-d416-40cf-88fb-3f95ac049ad3": 1791846997,
     "371f3fc2-df75-4478-a3c1-902ce972609f": 1795476911,
     "374818f1-99ab-4a9d-a418-e947a86cc7a0": 1791846997,
@@ -5569,6 +5572,7 @@
     "fb864212-d3c0-4051-9019-29f9bcfde6ac": 1791846997,
     "fb88f1c3-967a-419b-8ac4-535d941480ac": 1791846997,
     "fba89481-0b7d-445a-8095-d1343c53c916": 1791846997,
+    "fbb66c28-510c-4fd7-8b33-73f6d61839ad": 1797609914,
     "fbc330bb-a6c5-48a8-b0d9-537f8bf68269": 1791846997,
     "fbce5260-2c6c-443e-bfe8-a28e03ebccf1": 1797296710,
     "fbd137b9-267c-4610-bdde-cba470f000ff": 1797314712,
@@ -5621,11 +5625,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "a96245e21fd73048dbdf9cf9bb1fcca8bbee88c5"
+   "sha": "1e4675db107fd560237983ff6f087c6f0383c995"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797609619,
+   "last_ok": 1797609914,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
