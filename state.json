@@ -1,86 +1,6 @@
 {
  "alerts": [
   {
-   "key": "amazon|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1796501711
-  },
-  {
-   "key": "i3 corps|software engineering internship",
-   "source": "speedyapply",
-   "ts": 1796501711
-  },
-  {
-   "key": "idemia|software engineering internship enrollment and credentialing services",
-   "source": "speedyapply",
-   "ts": 1796501711
-  },
-  {
-   "key": "rescale|intern software engineer ai",
-   "source": "speedyapply",
-   "ts": 1796501711
-  },
-  {
-   "key": "starfish space|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1796501711
-  },
-  {
-   "key": "chick fil a|digital transformation technology software engineer intern",
-   "source": "speedyapply",
-   "ts": 1796501711
-  },
-  {
-   "key": "crane|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1796501711
-  },
-  {
-   "key": "ncr|software engineer intern",
-   "source": "speedyapply",
-   "ts": 1796501711
-  },
-  {
-   "key": "t mobile|software engineering ai data intelligence internship",
-   "source": "speedyapply",
-   "ts": 1796501711
-  },
-  {
-   "key": "t mobile|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1796501711
-  },
-  {
-   "key": "trek bicycle|software delivery intern",
-   "source": "speedyapply",
-   "ts": 1796501711
-  },
-  {
-   "key": "us foods|intern application developer hybrid onsite remote",
-   "source": "speedyapply",
-   "ts": 1796501711
-  },
-  {
-   "key": "dairyland power cooperative|intern reliability engineering on site la crosse wi",
-   "source": "speedyapply",
-   "ts": 1796501711
-  },
-  {
-   "key": "raytheon|intern engineering agile software development onsite",
-   "source": "speedyapply",
-   "ts": 1796501711
-  },
-  {
-   "key": "raytheon|engineering intern agile software development onsite",
-   "source": "speedyapply",
-   "ts": 1796501711
-  },
-  {
-   "key": "t mobile|software engineering internship",
-   "source": "speedyapply",
-   "ts": 1796501711
-  },
-  {
    "key": "philips|service operations intern",
    "source": "simplify",
    "ts": 1796600110
@@ -2352,12 +2272,10 @@
   }
  ],
  "last_heartbeat": "2026-12-19",
- "last_run": 1797711013,
+ "last_run": 1797711315,
  "push_count": 14,
  "push_day": "2026-12-19",
  "runs": [
-  1797624637,
-  1797624914,
   1797625229,
   1797625523,
   1797625816,
@@ -2646,13 +2564,14 @@
   1797710114,
   1797710419,
   1797710711,
-  1797711013
+  1797711013,
+  1797711315
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797696932,
-   "last_ok": 1797711013,
+   "last_ok": 1797711315,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2679,7 +2598,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797711013,
+   "last_ok": 1797711315,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2697,7 +2616,7 @@
    }
   },
   "sas": {
-   "fail_count": 632,
+   "fail_count": 633,
    "last_error": "HTTP 504 from careers-sas.icims.com",
    "last_fail_push": 1797697515,
    "last_ok": 1797523533,
@@ -2724,7 +2643,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797711013,
+   "last_ok": 1797711315,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5755,7 +5674,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797711013,
+   "last_ok": 1797711315,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
