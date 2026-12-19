@@ -2304,15 +2304,58 @@
    "key": "invesco|early career intern engineering",
    "source": "simplify",
    "ts": 1797692714
+  },
+  {
+   "key": "ambiq|mcu software security intern",
+   "source": "speedyapply",
+   "ts": 1797699016
+  },
+  {
+   "key": "element biosciences|software automation test intern",
+   "source": "speedyapply",
+   "ts": 1797699016
+  },
+  {
+   "key": "milwaukee bucks|digital platforms developer intern",
+   "source": "speedyapply",
+   "ts": 1797699016
+  },
+  {
+   "key": "rubrik|software engineering intern",
+   "source": "speedyapply",
+   "ts": 1797699016
+  },
+  {
+   "key": "boston dynamics|software intern ai ml logistics robotics stretch team",
+   "source": "speedyapply",
+   "ts": 1797699016
+  },
+  {
+   "key": "boston dynamics|software intern general software logistics robotics stretch team",
+   "source": "speedyapply",
+   "ts": 1797699016
+  },
+  {
+   "key": "boston dynamics|software intern controls logistics robotics stretch team",
+   "source": "speedyapply",
+   "ts": 1797699016
+  },
+  {
+   "key": "boston dynamics|software intern ai ml logistics robotics atlas team",
+   "source": "speedyapply",
+   "ts": 1797699016
+  },
+  {
+   "key": "evolv technologies holdings|front end software engineering intern 27",
+   "source": "speedyapply",
+   "ts": 1797699016
   }
  ],
  "last_heartbeat": "2026-12-19",
- "last_run": 1797698714,
- "push_count": 5,
+ "last_run": 1797699016,
+ "push_count": 14,
  "push_day": "2026-12-19",
  "runs": [
-  1797612322,
-  1797612615,
   1797612927,
   1797613219,
   1797613535,
@@ -2600,13 +2643,14 @@
   1797697814,
   1797698113,
   1797698414,
-  1797698714
+  1797698714,
+  1797699016
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797696932,
-   "last_ok": 1797698714,
+   "last_ok": 1797699016,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2633,7 +2677,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797698714,
+   "last_ok": 1797699016,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2651,7 +2695,7 @@
    }
   },
   "sas": {
-   "fail_count": 591,
+   "fail_count": 592,
    "last_error": "HTTP 504 from careers-sas.icims.com",
    "last_fail_push": 1797697515,
    "last_ok": 1797523533,
@@ -2678,7 +2722,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797698714,
+   "last_ok": 1797699016,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5709,7 +5753,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797698714,
+   "last_ok": 1797699016,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
@@ -5791,6 +5835,7 @@
     "https://apply.workable.com/coldquanta/j/EB77DE8198/": 1793298012,
     "https://apply.workable.com/digital-control/j/AB9A181560/": 1795728015,
     "https://apply.workable.com/enfos-inc/j/CA15908E0A/": 1791846997,
+    "https://apply.workable.com/evolv-technology/j/164E81E772/": 1797699016,
     "https://apply.workable.com/falcomm/j/41F139E6F7/": 1795119610,
     "https://apply.workable.com/falcomm/j/64D0E86EFE/": 1795119610,
     "https://apply.workable.com/geoprobe/j/C17B5D6E69/": 1796967612,
@@ -5883,6 +5928,10 @@
     "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Tukwila-WA/Boeing-Engineering---Technology-Innovation-Graduate-Researcher-Program--Software-Engineering-Artificial-Intelligence-Intern_JR2026523687": 1791846997,
     "https://borgwarner.wd5.myworkdayjobs.com/en-US/borgwarner_careers/job/Auburn-Hills---Michigan---USA/Software-Engineering-Intern--Year-Round-_R2026-2448-1": 1793908209,
     "https://borgwarner.wd5.myworkdayjobs.com/en-US/borgwarner_careers/job/Auburn-Hills---Michigan---USA/Software-Test-Intern_R2026-4385-1": 1793992210,
+    "https://bostondynamics.wd1.myworkdayjobs.com/en-US/boston_dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1": 1797699016,
+    "https://bostondynamics.wd1.myworkdayjobs.com/en-US/boston_dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547": 1797699016,
+    "https://bostondynamics.wd1.myworkdayjobs.com/en-US/boston_dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549": 1797699016,
+    "https://bostondynamics.wd1.myworkdayjobs.com/en-US/boston_dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548": 1797699016,
     "https://bracco.wd103.myworkdayjobs.com/en-US/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Quality-Analyst-Intern--Software-_JR100314": 1791846997,
     "https://bracco.wd103.myworkdayjobs.com/en-US/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Software-Engineering-Intern_JR100328": 1791846997,
     "https://brevanhoward.wd3.myworkdayjobs.com/en-US/bh_externalcareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Systematic-Trading-Technology-Software-Engineer--New-York_JR101597": 1791918609,
@@ -6036,6 +6085,7 @@
     "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Full-Stack-Backend-I--Intern----United-States_2033710": 1797054011,
     "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Data---AI-II--Intern----United-States_2026798": 1791997216,
     "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2024647-1": 1794339308,
+    "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924": 1797699016,
     "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-II--Intern----United-States_2026800": 1791918609,
     "https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Boise/Salesforce-Developer-Intern_R12215": 1791918609,
     "https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Boise/Software-Development-Intern_R12098": 1791846997,
@@ -6296,6 +6346,7 @@
     "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--300-Flight-Software-Engineering_R24632": 1797054011,
     "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Engineering_R24633": 1797054011,
     "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631": 1797054011,
+    "https://investure.bamboohr.com/careers/87": 1797699016,
     "https://invitation-charter.icims.com/jobs/81715/2027-summer-intern%3a-software-engineer/job": 1794598221,
     "https://invitation-charter.icims.com/jobs/81795/2027-summer-intern%3a-software-engineer/job": 1793821211,
     "https://invitation-charter.icims.com/jobs/81912/2027-summer-intern%3a-software-engineer/job": 1794425412,
@@ -6321,6 +6372,7 @@
     "https://job-boards.greenhouse.io/affirm/jobs/8008645003": 1791846997,
     "https://job-boards.greenhouse.io/affirm/jobs/8011590003": 1791846997,
     "https://job-boards.greenhouse.io/aidashinc/jobs/4436057009": 1792168215,
+    "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009": 1797699016,
     "https://job-boards.greenhouse.io/amca/jobs/4425120009": 1791918609,
     "https://job-boards.greenhouse.io/appian/jobs/8041237": 1791846997,
     "https://job-boards.greenhouse.io/arcesiumllc/jobs/5257176007": 1791846997,
@@ -6346,6 +6398,7 @@
     "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005": 1791846997,
     "https://job-boards.greenhouse.io/dvtrading/jobs/4730886005": 1791846997,
     "https://job-boards.greenhouse.io/dvtrading/jobs/4733138005": 1791846997,
+    "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293645004": 1797699016,
     "https://job-boards.greenhouse.io/emergentlabsinc/jobs/4323651009": 1791846997,
     "https://job-boards.greenhouse.io/enova/jobs/8239619": 1791846997,
     "https://job-boards.greenhouse.io/eulerity/jobs/4709040006": 1791846997,
@@ -6996,6 +7049,7 @@
     "https://premierinc.wd1.myworkdayjobs.com/en-US/external_professional/job/Charlotte-NC/Software-Engineer-Intern_R0008480": 1791846997,
     "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093": 1796870711,
     "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Pittsburgh-PA/Software-Engineer-Intern_R15069": 1796309716,
+    "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1": 1797699016,
     "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Sunnyvale-CA/Software-Engineering-Intern--Agentic-Security_R15072": 1796309716,
     "https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015": 1795204510,
     "https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Boston-MA-USA/Onshape-Site-Reliability-Engineering-Intern--Summer-2027-_JR112926": 1794598221,
@@ -7277,8 +7331,10 @@
     "https://wing.com/careers/8872472002?gh_jid=8872472002": 1791997216,
     "https://wing.com/careers/8872476002?gh_jid=8872476002": 1791997216,
     "https://wing.com/careers/8872477002?gh_jid=8872477002": 1791997216,
+    "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=575730": 1797699016,
     "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1c6d33f4-8e70-4489-b6b7-2f1d9ca08e81&jobId=605209": 1795119610,
     "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=624270": 1795895411,
+    "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77d4d61b-4b95-4899-a88f-59c566712325&jobId=575730": 1797699016,
     "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf1a92f4-16eb-4267-86ca-bc956024f426&jobId=565843": 1791846997,
     "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=585838": 1795558511,
     "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=586110": 1796416812,
@@ -7322,6 +7378,7 @@
     "https://www.comeet.com/jobs/penlink/E5.002": 1796967612,
     "https://www.comeet.com/jobs/penlink/E5.002/position/97.675": 1797054011,
     "https://www.comeet.com/jobs/penlink/E5.002/software-support-intern/97.675": 1797135018,
+    "https://www.comeet.com/jobs/penlink/E5.002/software-support-intern/97.675?jr_id=6b1a112d75b6738bbb62d3b9": 1797699016,
     "https://www.dltrading.io/careers?gh_jid=7814660003": 1791918609,
     "https://www.fglife.com/about/careers/intern/apply.html?gh_jid=7994868003": 1791918609,
     "https://www.fglife.com/about/careers/intern/apply.html?gh_jid=7996103003": 1791918609,
@@ -7344,6 +7401,7 @@
     "https://www.pinterestcareers.com/jobs/?gh_jid=8443043": 1796870711,
     "https://www.quantbot.com/careers/4341038009?gh_jid=4341038009": 1791846997,
     "https://www.riotgames.com/en/work-with-us/job/8222014?gh_jid=8222014": 1791846997,
+    "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334": 1797699016,
     "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719520006": 1791846997,
     "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719536006": 1791846997,
     "https://www.samsara.com/company/careers/roles/8082091?gh_jid=8082091": 1791846997,
@@ -7365,7 +7423,7 @@
     "https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern": 1794598221,
     "https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI": 1794598221
    },
-   "sha": "93f076fc271791df9458e85d548e915f3c33c917"
+   "sha": "e423ba071364f882e7c38ba1ade6e90784492b16"
   }
  },
  "started": 1791846997
