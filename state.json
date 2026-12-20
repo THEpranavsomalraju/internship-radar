@@ -2272,11 +2272,10 @@
   }
  ],
  "last_heartbeat": "2026-12-20",
- "last_run": 1797789635,
+ "last_run": 1797789927,
  "push_count": 2,
  "push_day": "2026-12-20",
  "runs": [
-  1797703513,
   1797703815,
   1797704129,
   1797704414,
@@ -2564,13 +2563,14 @@
   1797788712,
   1797789015,
   1797789313,
-  1797789635
+  1797789635,
+  1797789927
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797784234,
-   "last_ok": 1797789635,
+   "last_ok": 1797789927,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2597,7 +2597,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797789635,
+   "last_ok": 1797789927,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2615,8 +2615,8 @@
    }
   },
   "sas": {
-   "fail_count": 895,
-   "last_error": "fetch failed: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake f...",
+   "fail_count": 896,
+   "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1797784217,
    "last_ok": 1797523533,
    "seeded": true,
@@ -2642,7 +2642,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797789635,
+   "last_ok": 1797789927,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5669,11 +5669,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "31dab9884d65fd24a3f349c053288a617a2efefa"
+   "sha": "b20f719d8d3d6f7061aef166b8c7200be3213e3c"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797789635,
+   "last_ok": 1797789927,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
