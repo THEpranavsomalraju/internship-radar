@@ -1,61 +1,6 @@
 {
  "alerts": [
   {
-   "key": "oclc|security engineer intern",
-   "source": "simplify",
-   "ts": 1796686511
-  },
-  {
-   "key": "abbvie|rdqa external partner oversight intern",
-   "source": "simplify",
-   "ts": 1796686511
-  },
-  {
-   "key": "state of north carolina|recovery court data support intern",
-   "source": "simplify",
-   "ts": 1796686511
-  },
-  {
-   "key": "state of north carolina|environmental science intern",
-   "source": "simplify",
-   "ts": 1796686511
-  },
-  {
-   "key": "state of north carolina|groundwater quality data visualization intern",
-   "source": "simplify",
-   "ts": 1796686511
-  },
-  {
-   "key": "state of north carolina|geographic information system intern",
-   "source": "simplify",
-   "ts": 1796686511
-  },
-  {
-   "key": "state of north carolina|application development intern",
-   "source": "simplify",
-   "ts": 1796686511
-  },
-  {
-   "key": "state of north carolina|geographic information system technician intern",
-   "source": "simplify",
-   "ts": 1796686511
-  },
-  {
-   "key": "state of north carolina|economic research intern",
-   "source": "simplify",
-   "ts": 1796686511
-  },
-  {
-   "key": "smartsheet|software engineering intern subscriptions team",
-   "source": "simplify",
-   "ts": 1796686511
-  },
-  {
-   "key": "gm financial|robotic process automation intern",
-   "source": "simplify",
-   "ts": 1796686511
-  },
-  {
    "key": "pnc financial services|data modeling and analytics intern modeling",
    "source": "simplify",
    "ts": 1796688310
@@ -2299,11 +2244,26 @@
    "key": "insulet|product analytics intern",
    "source": "simplify",
    "ts": 1797887115
+  },
+  {
+   "key": "entergy|student intern data scientist engineering",
+   "source": "simplify",
+   "ts": 1797896114
+  },
+  {
+   "key": "nissan|customer loyalty data analytics intern",
+   "source": "simplify",
+   "ts": 1797896114
+  },
+  {
+   "key": "corbion|data lab intern",
+   "source": "simplify",
+   "ts": 1797896114
   }
  ],
  "last_heartbeat": "2026-12-21",
- "last_run": 1797895833,
- "push_count": 14,
+ "last_run": 1797896114,
+ "push_count": 17,
  "push_day": "2026-12-21",
  "runs": [
   1797809714,
@@ -2594,13 +2554,14 @@
   1797894915,
   1797895215,
   1797895513,
-  1797895833
+  1797895833,
+  1797896114
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797892839,
-   "last_ok": 1797895833,
+   "last_ok": 1797896114,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2628,7 +2589,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797895833,
+   "last_ok": 1797896114,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2646,7 +2607,7 @@
    }
   },
   "sas": {
-   "fail_count": 1250,
+   "fail_count": 1251,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1797870618,
    "last_ok": 1797523533,
@@ -2673,7 +2634,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797895833,
+   "last_ok": 1797896114,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2690,6 +2651,7 @@
     "00a52ad4-067c-472b-a535-cacfc706483d": 1791846997,
     "00b1c762-9ca4-4c23-afff-d070ee8279e6": 1794960308,
     "00cd908d-fc5f-4712-97e8-b714c9ca0b11": 1795133107,
+    "00e996c2-3ff2-4ab7-865c-cc7b7670f628": 1797896114,
     "010e6455-86be-4519-b8c5-1333cb629853": 1796774710,
     "012bfa56-3374-4695-bdad-47dc6c2744d8": 1797638714,
     "01621fc8-7548-4424-b9ad-9317028540a5": 1797314712,
@@ -2768,6 +2730,7 @@
     "07166977-0f43-4e6b-8382-d7e51eab8091": 1797539710,
     "071e1ee1-8695-49cf-91ac-316a4d241cda": 1791846997,
     "071ff8ba-0296-491c-bb56-3965a546e2af": 1796949313,
+    "076ac96c-a10e-4b8c-ac2d-574cc254aa3c": 1797896114,
     "078a0d59-f760-49ed-85e4-bee8ad39b32e": 1795919709,
     "0790a4f5-ca92-4aa6-8eb4-c89aae19c2f3": 1797467709,
     "0798f561-9eaf-425b-aaf1-80d2da8691a2": 1793228708,
@@ -3163,6 +3126,7 @@
     "2b618d42-4ed5-4c28-afba-944f17ce61fd": 1792625710,
     "2b8a623c-d139-413c-aff2-d9afce6a38e4": 1792710308,
     "2b909bae-5bd4-4ea4-bf9a-e7bb804cddcc": 1793239509,
+    "2b9700b2-e8ee-4140-84a2-fcc1d7e866d4": 1797896114,
     "2bc31101-6642-4ce8-9de0-bd8422a0ea1e": 1791846997,
     "2bd67d45-bd9b-41eb-b554-ba1f192e4e4a": 1797293111,
     "2bda6894-9fdb-4005-a6e9-43d2f626fd06": 1791902109,
@@ -4835,6 +4799,7 @@
     "b87a0b81-a911-4993-996f-c2e07ab05067": 1791846997,
     "b884d6ac-a1a0-4677-80ed-ce53c57be6e9": 1791846997,
     "b887b47d-3ded-45eb-8d5a-268813a2e75d": 1791846997,
+    "b894bcf8-a7d1-498c-8afe-d3e2a576a6df": 1797896114,
     "b8a54b88-9910-4166-a059-feed9edfad49": 1797291311,
     "b8ac49c9-f97b-46ad-ae44-97388fcf9972": 1791846997,
     "b8af3c73-ae72-4e65-9e91-d90b4215c39d": 1791846997,
@@ -4979,6 +4944,7 @@
     "c36ab777-30bb-4843-9f8e-eb51269d6083": 1791846997,
     "c3c60bf7-f580-4aaa-ab45-84224b74cdbb": 1793228708,
     "c3cdc8d7-6453-4372-998a-5b325638910a": 1792105509,
+    "c40ec364-8064-4f13-a84e-daa57dbf68c2": 1797896114,
     "c4157ca6-6683-4211-a89c-4017ce63e8bf": 1796920511,
     "c44ccf4f-7352-4f14-9f9d-43ce7522c340": 1791846997,
     "c454abc2-a511-45d0-87e5-5aad1b28f7d5": 1794278108,
@@ -5716,11 +5682,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "d054ebcdd20e95bd867a9f8c071ab8dbe14de618"
+   "sha": "55e7c370f033d5cc6b8218ff777fa72833055554"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797895833,
+   "last_ok": 1797896114,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
