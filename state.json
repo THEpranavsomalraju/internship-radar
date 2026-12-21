@@ -2252,7 +2252,7 @@
   }
  ],
  "last_heartbeat": "2026-12-21",
- "last_run": 1797870016,
+ "last_run": 1797870312,
  "push_count": 2,
  "push_day": "2026-12-21",
  "runs": [
@@ -2541,13 +2541,14 @@
   1797869127,
   1797869416,
   1797869715,
-  1797870016
+  1797870016,
+  1797870312
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797849621,
-   "last_ok": 1797870016,
+   "last_ok": 1797870312,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2574,7 +2575,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797870016,
+   "last_ok": 1797870312,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2592,7 +2593,7 @@
    }
   },
   "sas": {
-   "fail_count": 1163,
+   "fail_count": 1164,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1797784217,
    "last_ok": 1797523533,
@@ -2619,7 +2620,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797870016,
+   "last_ok": 1797870312,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5654,7 +5655,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797870016,
+   "last_ok": 1797870312,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
