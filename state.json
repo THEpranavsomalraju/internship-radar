@@ -1,21 +1,6 @@
 {
  "alerts": [
   {
-   "key": "solventum|data science intern",
-   "source": "simplify",
-   "ts": 1796630709
-  },
-  {
-   "key": "rtx|engine diagnostics analytics and data engineer intern",
-   "source": "simplify",
-   "ts": 1796630709
-  },
-  {
-   "key": "rtx|statistics data analytics intern",
-   "source": "simplify",
-   "ts": 1796630709
-  },
-  {
    "key": "microsoft|software engineer intern coreai",
    "source": "simplify",
    "ts": 1796641510
@@ -2272,11 +2257,10 @@
   }
  ],
  "last_heartbeat": "2026-12-20",
- "last_run": 1797840021,
+ "last_run": 1797840312,
  "push_count": 0,
  "push_day": "2026-12-21",
  "runs": [
-  1797753911,
   1797754215,
   1797754514,
   1797754814,
@@ -2561,13 +2545,14 @@
   1797839116,
   1797839423,
   1797839728,
-  1797840021
+  1797840021,
+  1797840312
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797827737,
-   "last_ok": 1797840021,
+   "last_ok": 1797840312,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2594,7 +2579,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797840021,
+   "last_ok": 1797840312,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2612,7 +2597,7 @@
    }
   },
   "sas": {
-   "fail_count": 1062,
+   "fail_count": 1063,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1797784217,
    "last_ok": 1797523533,
@@ -2639,7 +2624,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797840021,
+   "last_ok": 1797840312,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5667,11 +5652,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "500c15b5fe8eeb81fc755d320b19e25ca4334c31"
+   "sha": "33c7b053ada071fa20a77efdbc02e6d2414e748b"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797840021,
+   "last_ok": 1797840312,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
