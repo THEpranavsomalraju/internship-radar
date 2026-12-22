@@ -2229,14 +2229,28 @@
    "key": "phoenix contact|business intelligence intern",
    "source": "simplify",
    "ts": 1797968112
+  },
+  {
+   "key": "roche|north america data support intern",
+   "source": "simplify",
+   "ts": 1797971714
+  },
+  {
+   "key": "accuweather|forecasting intern",
+   "source": "simplify",
+   "ts": 1797971714
+  },
+  {
+   "key": "td synnex|ai pioneer internship",
+   "source": "simplify",
+   "ts": 1797971714
   }
  ],
  "last_heartbeat": "2026-12-22",
- "last_run": 1797971418,
- "push_count": 6,
+ "last_run": 1797971714,
+ "push_count": 9,
  "push_day": "2026-12-22",
  "runs": [
-  1797885312,
   1797885614,
   1797885913,
   1797886213,
@@ -2525,13 +2539,14 @@
   1797970514,
   1797970816,
   1797971113,
-  1797971418
+  1797971418,
+  1797971714
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797957922,
-   "last_ok": 1797971418,
+   "last_ok": 1797971714,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2559,7 +2574,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797971418,
+   "last_ok": 1797971714,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2577,7 +2592,7 @@
    }
   },
   "sas": {
-   "fail_count": 1504,
+   "fail_count": 1505,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1797957032,
    "last_ok": 1797523533,
@@ -2604,7 +2619,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797971418,
+   "last_ok": 1797971714,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3517,6 +3532,7 @@
     "5171a739-acb4-4c4f-a86a-278d4ad1bcd6": 1791846997,
     "5182ae3f-a0b7-4e07-80fd-25a69767ee5d": 1791846997,
     "518a4697-aed0-4da3-a3ec-bfdd79e73a9a": 1793316908,
+    "519dc640-aa79-40bf-9493-b8933be99d27": 1797971714,
     "51a08e1f-0ee9-40d9-b528-55a2a522758d": 1796862918,
     "51d48261-01f8-4ec1-86ff-726615139a8c": 1797636912,
     "5207bd70-eb5d-4242-aba6-0714d0d37365": 1795507511,
@@ -4003,6 +4019,7 @@
     "78f00c1b-3940-465d-b526-efcfd2f70eca": 1793228708,
     "78f2f6fd-9234-4b7c-a26c-189023b24ca7": 1792794910,
     "78f881bd-6ece-4393-aaf1-e81fd8596d88": 1794270909,
+    "78fb45a7-77bb-489d-bec1-0423bd729932": 1797971714,
     "792220f4-3ba1-4cf8-843e-e23208ba8d24": 1792807507,
     "792c0825-337f-4b99-aa3f-bf1c72df18ac": 1793806509,
     "793a9ac6-92f9-400d-b060-1bb9144677cd": 1794911708,
@@ -4498,6 +4515,7 @@
     "a1b3672f-5dca-4ae0-a4a9-be3434e789c5": 1791846997,
     "a1c09c80-12bd-4e72-9d1b-0c4e7f726bc1": 1796258110,
     "a1d228c2-4f4a-4b42-9c68-ecfd7da6cd34": 1797624637,
+    "a1e9501a-dc7e-4cf2-a7d7-d83fffc44608": 1797971714,
     "a1eb1e2b-bd12-4ee2-b019-34e40010a803": 1791846997,
     "a1f44bba-d5c1-4c7c-ac07-e78ab47ee7a5": 1792537508,
     "a21b0917-b7a1-4928-bf8b-80237a4263ff": 1791846997,
@@ -4925,6 +4943,7 @@
     "c32b8ca6-4112-4686-b149-a74c13441788": 1793664309,
     "c35fa7e0-84f9-47b5-b3b2-bcf8c4b35214": 1792593308,
     "c36ab777-30bb-4843-9f8e-eb51269d6083": 1791846997,
+    "c383e0a7-a677-4277-bae2-f8c9e484b5ec": 1797971714,
     "c3c60bf7-f580-4aaa-ab45-84224b74cdbb": 1793228708,
     "c3cdc8d7-6453-4372-998a-5b325638910a": 1792105509,
     "c40ec364-8064-4f13-a84e-daa57dbf68c2": 1797896114,
@@ -5671,11 +5690,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "66ac50b2179d7763fc6605d2217834de033f7d27"
+   "sha": "8781a965e2b5ee28eafb488260da3fa0c1f3a905"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797971418,
+   "last_ok": 1797971714,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
