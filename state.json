@@ -1,66 +1,6 @@
 {
  "alerts": [
   {
-   "key": "lucid motors|it ai engineering intern",
-   "source": "simplify",
-   "ts": 1796772911
-  },
-  {
-   "key": "williams international|full stack developer intern",
-   "source": "simplify",
-   "ts": 1796772911
-  },
-  {
-   "key": "kentucky farm bureau|business research assistant intern",
-   "source": "simplify",
-   "ts": 1796772911
-  },
-  {
-   "key": "kentucky farm bureau|application programmer analyst intern",
-   "source": "simplify",
-   "ts": 1796772911
-  },
-  {
-   "key": "virginia green|applications analytics intern",
-   "source": "simplify",
-   "ts": 1796772911
-  },
-  {
-   "key": "the american housing|software engineering intern",
-   "source": "simplify",
-   "ts": 1796772911
-  },
-  {
-   "key": "viavi solutions|software engineer intern",
-   "source": "simplify",
-   "ts": 1796772911
-  },
-  {
-   "key": "asml|proto operations engineer intern",
-   "source": "simplify",
-   "ts": 1796772911
-  },
-  {
-   "key": "eversource energy|gis intern",
-   "source": "simplify",
-   "ts": 1796772911
-  },
-  {
-   "key": "boston scientific|software engineer intern",
-   "source": "simplify",
-   "ts": 1796772911
-  },
-  {
-   "key": "samsung research america|computational designer intern 3d specialist",
-   "source": "simplify",
-   "ts": 1796772911
-  },
-  {
-   "key": "samsung research america|computational designer intern",
-   "source": "simplify",
-   "ts": 1796772911
-  },
-  {
    "key": "baxter international|data science intern",
    "source": "simplify",
    "ts": 1796774710
@@ -2249,14 +2189,48 @@
    "key": "aerovironment|software engineer intern",
    "source": "simplify",
    "ts": 1797973513
+  },
+  {
+   "key": "cylndr studios|junior developer intern",
+   "source": "simplify",
+   "ts": 1797982513
+  },
+  {
+   "key": "faith technologies|data engineering intern",
+   "source": "simplify",
+   "ts": 1797982513
+  },
+  {
+   "key": "faith technologies|ai engineer intern",
+   "source": "simplify",
+   "ts": 1797982513
+  },
+  {
+   "key": "tesla|cell engineer intern cell qualification fleet analysis",
+   "source": "simplify",
+   "ts": 1797982513
+  },
+  {
+   "key": "amentum|software engineer intern",
+   "source": "simplify",
+   "ts": 1797982513
+  },
+  {
+   "key": "crane|operations analyst intern",
+   "source": "simplify",
+   "ts": 1797982513
+  },
+  {
+   "key": "port authority ny nj|intern tunnel bridges and terminals revenue and recovery",
+   "source": "simplify",
+   "ts": 1797982513
   }
  ],
  "last_heartbeat": "2026-12-22",
- "last_run": 1797982215,
- "push_count": 10,
+ "last_run": 1797982513,
+ "push_count": 17,
  "push_day": "2026-12-22",
  "runs": [
-  1797895833,
   1797896114,
   1797896429,
   1797896713,
@@ -2547,13 +2521,14 @@
   1797981326,
   1797981615,
   1797981914,
-  1797982215
+  1797982215,
+  1797982513
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797979522,
-   "last_ok": 1797982215,
+   "last_ok": 1797982513,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2581,7 +2556,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797982215,
+   "last_ok": 1797982513,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2599,7 +2574,7 @@
    }
   },
   "sas": {
-   "fail_count": 1541,
+   "fail_count": 1542,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1797957032,
    "last_ok": 1797523533,
@@ -2626,7 +2601,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797982215,
+   "last_ok": 1797982513,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3158,6 +3133,7 @@
     "2f4c5900-989e-4b19-afdd-c5d973e9b552": 1791846997,
     "2f4d691e-c368-4b0b-a6ca-641b6441ab48": 1791846997,
     "2f66f3c8-4ff6-4ae9-a40e-ab8552e65340": 1791846997,
+    "2f738a0e-23c8-4541-b02d-a7e3c225935e": 1797982513,
     "2f96e3d6-e7b7-4c8f-ac5d-832fdca16735": 1793806509,
     "2fa972aa-086f-4cfd-9a78-c7e1001cfa3d": 1797554108,
     "2fac82c2-bc73-4de9-bf75-0ff5935d9b47": 1795566911,
@@ -3290,6 +3266,7 @@
     "3b6dc022-3c3c-4202-b427-b53c873fb2d0": 1791846997,
     "3b700557-5c32-4773-8cfe-f11a66b71a4f": 1791846997,
     "3b7f6701-dabe-416a-af5f-efb2491cfbd4": 1791846997,
+    "3b8a1e9c-95f0-48a6-9240-24d3f59f6835": 1797982513,
     "3b8b782e-8048-4877-80bb-efb9a3ea6b99": 1796688310,
     "3bac23c2-132f-4250-8ad2-c05a6d8f2f88": 1795826109,
     "3bb1cef5-cd4d-4c81-afd9-b4770557e5b1": 1791846997,
@@ -3771,6 +3748,7 @@
     "6538dcdb-7ff2-4214-ba47-f53b40274027": 1793066708,
     "653df457-3dc0-4d64-87af-18df2883960b": 1795516510,
     "655d97a7-0a12-47d9-8378-a5a2e4f74f3f": 1797388509,
+    "656714f0-d110-4133-a1f4-b721d30da10e": 1797982513,
     "6575060e-aaff-40ad-933f-71de9e71e926": 1793113510,
     "65785384-970f-4899-9031-86e2d0633be7": 1795831510,
     "65953c6c-4e10-43b0-bebf-f1a326199c76": 1791846997,
@@ -4944,6 +4922,7 @@
     "c2d94f4d-4b20-4555-839d-59bfaea7bcd8": 1794499509,
     "c2e6377c-2c49-47ed-a0e6-12520a2d17a4": 1791846997,
     "c2f429c5-f9e2-4bd9-921c-2996bbc05b86": 1795831510,
+    "c2fb55ff-d001-4192-84fd-a1c80a26bfa5": 1797982513,
     "c305bb04-1a47-46b7-9176-388a1f0d73f2": 1791846997,
     "c30b4911-944f-40f8-8749-f247e99a100a": 1796344511,
     "c32610f4-7f0d-42bd-8186-eb8b18ba634d": 1792766109,
@@ -4970,6 +4949,7 @@
     "c4f9efb0-cfe9-4fa9-8eba-dd91a195bd79": 1791846997,
     "c5020e56-97ee-4c3f-a215-6a6ef25b4a49": 1791846997,
     "c5138e81-eb36-45f4-8460-5c616a7abbf5": 1793401508,
+    "c52b003a-c9e4-4cae-a7b4-f7392ce90339": 1797982513,
     "c542bfbc-502a-4de4-8fe3-87fd3cdba5d4": 1797636912,
     "c54fb2a9-d765-4bca-af78-7370ae7da11f": 1797478508,
     "c553bd8b-5df6-4e4f-b2aa-ab7731814f81": 1793895011,
@@ -5155,6 +5135,7 @@
     "d41d1a6f-e6bf-4872-a9db-fcc930ae53a9": 1791846997,
     "d429d89b-a684-47e8-a3c8-32639ab0d9c8": 1791846997,
     "d42fcbc7-e5de-4e30-bd8f-7a29b210a33e": 1793432108,
+    "d436c6e6-d816-44ff-bbdc-3ac270816638": 1797982513,
     "d449be3f-76e4-4a23-907f-0c7e8bcd8582": 1791846997,
     "d479bef7-8f0d-4384-8b62-13d11f539acd": 1793316908,
     "d489989d-98b0-4876-852a-50e2caecd69b": 1793662508,
@@ -5602,6 +5583,7 @@
     "f845f125-fa49-4e15-a653-128534761cd4": 1791846997,
     "f8463480-8941-40af-8b73-163d87c37eea": 1795831510,
     "f856d645-fee3-4ce9-a3ca-7610daf558ca": 1794528308,
+    "f865983d-c272-4cf2-a8bb-45bb67716c6e": 1797982513,
     "f865a3d4-ed0b-49c0-89c5-e6ce47db6f5a": 1794441909,
     "f86f7e91-c53b-4d47-bfae-2ce5ce9424ad": 1797897933,
     "f89dbf35-2e68-4087-a28a-1092da1e72d4": 1791846997,
@@ -5671,6 +5653,7 @@
     "fddb03c4-5ab3-4b23-9752-167fada38094": 1796956510,
     "fdf4dfa7-1147-46dc-a5e5-0873db565d6f": 1791846997,
     "fdfdd0e9-5dd3-4fd0-bbdf-5d31d4438d18": 1796774710,
+    "fe0db99d-61fa-402c-8cf8-e0d2df0d44d3": 1797982513,
     "fe0f0f3d-3ecc-46df-85f6-1122898c33f5": 1791846997,
     "fe413853-4493-4bf0-a4af-5723d1b9fdbc": 1792191908,
     "fe78548c-a1e1-4fcb-a85c-b5c7a51f9274": 1795161909,
@@ -5698,11 +5681,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "47c1744a810156085bc4900e7a0697830cf87592"
+   "sha": "8d06b576d2b2fbef49beeac50299ed5090933af4"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797982215,
+   "last_ok": 1797982513,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
