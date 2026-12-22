@@ -1,11 +1,6 @@
 {
  "alerts": [
   {
-   "key": "national life|data science intern",
-   "source": "simplify",
-   "ts": 1796744110
-  },
-  {
    "key": "marmon holdings|erp data reporting intern",
    "source": "simplify",
    "ts": 1796749513
@@ -2232,11 +2227,10 @@
   }
  ],
  "last_heartbeat": "2026-12-22",
- "last_run": 1797953418,
+ "last_run": 1797953714,
  "push_count": 1,
  "push_day": "2026-12-22",
  "runs": [
-  1797867020,
   1797867314,
   1797867616,
   1797867915,
@@ -2527,13 +2521,14 @@
   1797952515,
   1797952817,
   1797953115,
-  1797953418
+  1797953418,
+  1797953714
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797936322,
-   "last_ok": 1797953418,
+   "last_ok": 1797953714,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2561,7 +2556,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797953418,
+   "last_ok": 1797953714,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2579,7 +2574,7 @@
    }
   },
   "sas": {
-   "fail_count": 1444,
+   "fail_count": 1445,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1797870618,
    "last_ok": 1797523533,
@@ -2606,7 +2601,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797953418,
+   "last_ok": 1797953714,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5669,11 +5664,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "97575b0e9d7aac8e456f5d5959bce84278a5b880"
+   "sha": "dcb9ae3ee28ff138da0a08875d9201edba4eed80"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797953418,
+   "last_ok": 1797953714,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
