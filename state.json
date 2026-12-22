@@ -2184,14 +2184,58 @@
    "key": "self help credit union|clean energy impact intern",
    "source": "simplify",
    "ts": 1797899732
+  },
+  {
+   "key": "rolls royce motorcars|production digitalization intern data computer science",
+   "source": "simplify",
+   "ts": 1797908712
+  },
+  {
+   "key": "rolls royce motorcars|it innovation research intern",
+   "source": "simplify",
+   "ts": 1797908712
+  },
+  {
+   "key": "rolls royce motorcars|digitalization software developer intern",
+   "source": "simplify",
+   "ts": 1797908712
+  },
+  {
+   "key": "seagate technology|afm software and data analytics development intern",
+   "source": "simplify",
+   "ts": 1797908712
+  },
+  {
+   "key": "seagate technology|semiconductor equipment engineering intern",
+   "source": "simplify",
+   "ts": 1797908712
+  },
+  {
+   "key": "seagate technology|software engineer intern edge engineering client software",
+   "source": "simplify",
+   "ts": 1797908712
+  },
+  {
+   "key": "seagate technology|physical intelligence engineering intern",
+   "source": "simplify",
+   "ts": 1797908712
+  },
+  {
+   "key": "seagate technology|physical intelligence engineer intern",
+   "source": "simplify",
+   "ts": 1797908712
+  },
+  {
+   "key": "tesla|software engineer intern integration tools",
+   "source": "simplify",
+   "ts": 1797908712
   }
  ],
  "last_heartbeat": "2026-12-21",
- "last_run": 1797908417,
- "push_count": 22,
+ "last_run": 1797908712,
+ "push_count": 31,
  "push_day": "2026-12-21",
  "runs": [
-  1797822017,
   1797822315,
   1797822613,
   1797822914,
@@ -2481,13 +2525,14 @@
   1797907515,
   1797907815,
   1797908113,
-  1797908417
+  1797908417,
+  1797908712
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797892839,
-   "last_ok": 1797908417,
+   "last_ok": 1797908712,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2515,7 +2560,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797908417,
+   "last_ok": 1797908712,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2533,7 +2578,7 @@
    }
   },
   "sas": {
-   "fail_count": 1292,
+   "fail_count": 1293,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1797870618,
    "last_ok": 1797523533,
@@ -2560,7 +2605,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797908417,
+   "last_ok": 1797908712,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2678,6 +2723,7 @@
     "092fac4b-3753-4d79-b797-cb3aac771420": 1791846997,
     "093ca891-a330-4763-aeb5-b6195cb0df79": 1795831510,
     "097e5358-9e45-41e0-86bc-5289976e1828": 1791846997,
+    "0987d916-c02c-4a2c-8675-9e0fbb5bf2cc": 1797908712,
     "09883111-1a30-42d3-96e7-8e745b882866": 1796180715,
     "099a34f8-de36-4008-b851-c1546eb7f942": 1791846997,
     "09d77bd3-845b-4ffb-bc37-c77d9ed70dd6": 1792595108,
@@ -2816,6 +2862,7 @@
     "15714a59-bfd1-402a-8df7-ff72cb66194c": 1796141116,
     "157c3d24-c5e0-4535-9ed2-0627c925c4cc": 1791846997,
     "15bb018d-b34c-43c5-aedd-34e5959886e6": 1796870112,
+    "15bd9c6a-3b5c-41af-8b5f-a79cb3013dbc": 1797908712,
     "15dc91f7-a293-402d-901f-811134f675ec": 1791846997,
     "1608b956-c070-4a4f-ba60-5c4f0ad87021": 1796254511,
     "160aed5f-e0b7-4db2-a430-f960ce73d55c": 1797636912,
@@ -2866,6 +2913,7 @@
     "1aabc22e-1fb5-4112-982f-6ac8f727c097": 1792760710,
     "1ab1a45d-f5cc-4187-9f03-f2e2c5c3e021": 1791846997,
     "1ab8cb0f-fa13-4edb-a06c-1fb333f93ad9": 1791846997,
+    "1af6d019-39ec-4e27-bd19-9cf1529cebdc": 1797908712,
     "1b0bb488-c97a-4a6a-acd2-88b042ebf992": 1791846997,
     "1b288e59-0885-4ce7-bd60-b7cdda93c8bc": 1791846997,
     "1b4c62fa-cacc-4b8f-83f9-0b6e8ba11151": 1796976310,
@@ -3112,6 +3160,7 @@
     "31b313c6-e71a-4292-ae79-85f153472323": 1792019108,
     "31b95070-c5a6-4523-b7d4-54fbaa062677": 1792746308,
     "31ce397a-99c8-4b21-82b3-0f2617e5890b": 1791846997,
+    "31e7a081-0dcf-4852-909e-fb11e73f8d07": 1797908712,
     "31ee782b-3421-455d-9cc1-e5c1fc84b692": 1792775109,
     "3201641c-0fb8-4501-a614-976eeaa47ef5": 1791846997,
     "32187507-a443-41a2-946b-517e1ca6ab2d": 1791846997,
@@ -3308,6 +3357,7 @@
     "4369dfb3-d3ae-4686-b93d-79a09bcc5057": 1797419133,
     "436c4c36-f3de-487a-83b6-492a4266d8ff": 1795278910,
     "4374aa77-1cb7-43ac-b98c-61c5c9bc7f02": 1793664309,
+    "43777b9a-b8c3-4da1-941a-ae20fab922e8": 1797908712,
     "4380e085-d294-474c-8406-d6adf347b44e": 1793199912,
     "43832fe3-ec2d-404f-b649-e0d1f0cd6728": 1793315109,
     "43906c1b-7f09-425f-89c4-c110033758ce": 1791846997,
@@ -3315,6 +3365,7 @@
     "439c65c1-64f2-461c-8ca1-ca36969ef10a": 1791857109,
     "43abf6b4-05c4-4720-bda6-aaf7db1a6c71": 1791846997,
     "43bd0e8c-ddb3-484b-a69b-e2cc6506260a": 1797611712,
+    "43c4cc87-35f9-450e-8475-809343c44a05": 1797908712,
     "44076521-67dd-416f-8928-86fbe0b496b9": 1791846997,
     "440a7b43-921e-4e0a-b2b8-0b66d1366483": 1791846997,
     "4450e57d-6850-4b61-b0f6-39350674e9d9": 1793066708,
@@ -5216,6 +5267,7 @@
     "dff0eb47-2fa8-4636-9c21-34ff0fca9959": 1793428508,
     "dffa3f5f-d496-43e5-90e0-105b940da03c": 1791846997,
     "e007086a-e6c6-4095-b3c3-b3dc2d230048": 1795831510,
+    "e009fa99-5805-4655-af69-2afa29dff2a8": 1797908712,
     "e00d51e8-391a-473d-a100-37fa803e306d": 1793412316,
     "e0125f9d-5b88-4e1f-844e-39275d743833": 1791846997,
     "e012dfd4-c33a-4639-8ea0-3e6586db2b77": 1791846997,
@@ -5230,6 +5282,7 @@
     "e0cf8e4d-5b4b-471a-b7ae-fb2a0930de16": 1793790315,
     "e0eaa7f8-aae0-4a96-b1f6-10ad994f4751": 1794499509,
     "e0ffdbe5-df33-4606-8aff-34eb378a599e": 1791846997,
+    "e10700ed-07bd-4666-9565-50a5700c7335": 1797908712,
     "e10ce551-2780-4df7-898b-4416e1679bd9": 1794009908,
     "e1129632-f5f5-4638-a460-e45b79df40b2": 1791846997,
     "e1161c74-23ae-4b54-95e6-d165653358e8": 1793403308,
@@ -5507,6 +5560,7 @@
     "f6fb04a7-b7e2-4890-8a03-fe80a235e6e5": 1791846997,
     "f7015ad1-d3cf-45a2-ae0f-87c97d1f7db9": 1796686511,
     "f7300419-4cb7-4b86-bb44-cac2e3d6a836": 1794528308,
+    "f7e44164-2a1c-4b05-aaf6-1defe8e6e385": 1797908712,
     "f7f7fa98-cacf-4225-9118-d40ad3288633": 1791846997,
     "f80eca44-d898-4e0d-8399-e64e67e9e67d": 1791846997,
     "f8139c71-b2b0-4405-8d3c-7468022996e2": 1791846997,
@@ -5613,11 +5667,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "7ce7ce594fa048982e5472ee623db87a9ac31116"
+   "sha": "2a051d26d0309a1cfce83e1e0ecf1b774383dfa1"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797908417,
+   "last_ok": 1797908712,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
