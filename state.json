@@ -2224,14 +2224,18 @@
    "key": "tesla|software engineer intern integration tools",
    "source": "simplify",
    "ts": 1797908712
+  },
+  {
+   "key": "pnc financial services|technology undergraduate intern",
+   "source": "simplify",
+   "ts": 1797955514
   }
  ],
  "last_heartbeat": "2026-12-22",
- "last_run": 1797955219,
- "push_count": 1,
+ "last_run": 1797955514,
+ "push_count": 2,
  "push_day": "2026-12-22",
  "runs": [
-  1797868819,
   1797869127,
   1797869416,
   1797869715,
@@ -2522,13 +2526,14 @@
   1797954325,
   1797954614,
   1797954914,
-  1797955219
+  1797955219,
+  1797955514
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797936322,
-   "last_ok": 1797955219,
+   "last_ok": 1797955514,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2556,7 +2561,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797955219,
+   "last_ok": 1797955514,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2574,7 +2579,7 @@
    }
   },
   "sas": {
-   "fail_count": 1450,
+   "fail_count": 1451,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1797870618,
    "last_ok": 1797523533,
@@ -2601,7 +2606,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797955219,
+   "last_ok": 1797955514,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -4743,6 +4748,7 @@
     "b5e6a97a-6f1f-44bf-9fbf-61e72278b985": 1796171717,
     "b639bba8-cb2b-4262-9125-9b56aeefa4cb": 1791846997,
     "b6428bbb-bf53-4e9c-8121-3217159bb9b6": 1791846997,
+    "b6461bf5-c633-4ae8-9f43-d3867628531b": 1797955514,
     "b64d919f-170b-4ad3-aabb-30b23dc31666": 1793239509,
     "b688d90e-608e-4721-bdbf-1bf797649f91": 1796254511,
     "b68ac5d6-b7be-4531-a97e-c8921390cb1a": 1793664309,
@@ -5664,11 +5670,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "dcb9ae3ee28ff138da0a08875d9201edba4eed80"
+   "sha": "9d87319393f3aa15c69f57ab4f37e2eb372dfe7a"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797955219,
+   "last_ok": 1797955514,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
