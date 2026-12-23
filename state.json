@@ -1,76 +1,6 @@
 {
  "alerts": [
   {
-   "key": "baxter international|data science intern",
-   "source": "simplify",
-   "ts": 1796774710
-  },
-  {
-   "key": "the aerospace|data engineer intern",
-   "source": "simplify",
-   "ts": 1796774710
-  },
-  {
-   "key": "mercury|software engineer intern",
-   "source": "simplify",
-   "ts": 1796774710
-  },
-  {
-   "key": "synopsys|dme intern",
-   "source": "simplify",
-   "ts": 1796774710
-  },
-  {
-   "key": "tesla|software engineer intern engineering automation software engineer vehicle engineering",
-   "source": "simplify",
-   "ts": 1796774710
-  },
-  {
-   "key": "viking forest products|business analytics intern trading operations",
-   "source": "simplify",
-   "ts": 1796774710
-  },
-  {
-   "key": "smartsheet|software engineering intern knowledge graph team",
-   "source": "simplify",
-   "ts": 1796774710
-  },
-  {
-   "key": "t mobile|product owner intern",
-   "source": "simplify",
-   "ts": 1796774710
-  },
-  {
-   "key": "gordon food service|mmsc category technology intern",
-   "source": "simplify",
-   "ts": 1796774710
-  },
-  {
-   "key": "tesla|automated diagnostics intern",
-   "source": "simplify",
-   "ts": 1796774710
-  },
-  {
-   "key": "tesla|product support engineer intern service engineering",
-   "source": "simplify",
-   "ts": 1796774710
-  },
-  {
-   "key": "amgen|r d business insights performance intern",
-   "source": "simplify",
-   "ts": 1796774710
-  },
-  {
-   "key": "waymo|intern",
-   "source": "simplify",
-   "ts": 1796774710
-  },
-  {
-   "key": "absci|ai research intern antibody design",
-   "source": "simplify",
-   "ts": 1796774710
-  },
-  {
    "key": "geico|tdp software and ai intern",
    "source": "simplify",
    "ts": 1796776510
@@ -2224,14 +2154,28 @@
    "key": "port authority ny nj|intern tunnel bridges and terminals revenue and recovery",
    "source": "simplify",
    "ts": 1797982513
+  },
+  {
+   "key": "bloom energy|system test engineering software intern",
+   "source": "simplify",
+   "ts": 1797984312
+  },
+  {
+   "key": "synopsys|ai intern",
+   "source": "simplify",
+   "ts": 1797984312
+  },
+  {
+   "key": "infleqtion|quantum software intern",
+   "source": "simplify",
+   "ts": 1797984312
   }
  ],
  "last_heartbeat": "2026-12-22",
- "last_run": 1797984021,
- "push_count": 17,
+ "last_run": 1797984312,
+ "push_count": 20,
  "push_day": "2026-12-22",
  "runs": [
-  1797897631,
   1797897933,
   1797898214,
   1797898524,
@@ -2522,13 +2466,14 @@
   1797983114,
   1797983415,
   1797983713,
-  1797984021
+  1797984021,
+  1797984312
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1797979522,
-   "last_ok": 1797984021,
+   "last_ok": 1797984312,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2556,7 +2501,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1797984021,
+   "last_ok": 1797984312,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2574,7 +2519,7 @@
    }
   },
   "sas": {
-   "fail_count": 1547,
+   "fail_count": 1548,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1797957032,
    "last_ok": 1797523533,
@@ -2601,7 +2546,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1797984021,
+   "last_ok": 1797984312,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3117,6 +3062,7 @@
     "2daece64-1f02-4b15-8dd6-e4c4e1ce0b89": 1793054108,
     "2dcc58d5-e980-425f-8373-76d26b5546c2": 1795514578,
     "2e1a5e1d-e688-49b9-9369-a2f5deb491a6": 1793867708,
+    "2e322a6c-537f-4016-9608-459bbd4c7b5b": 1797984312,
     "2e3471cf-662d-486a-853c-85c6a9936243": 1791846997,
     "2e35f7c5-6439-4055-8645-1f6e1035fcd6": 1791846997,
     "2e60bfbc-eba1-46bb-b68b-c273e8465412": 1797869127,
@@ -5309,6 +5255,7 @@
     "e24c2017-99ff-4c15-9636-3246335193a8": 1791846997,
     "e25f0ff0-93f0-4496-a1b9-21a761e1704e": 1796663111,
     "e26673c4-161d-4226-8173-3170f696c9e9": 1796862918,
+    "e2813b69-1675-4ff4-b2d0-936fc8f99612": 1797984312,
     "e2ba2687-1ac6-40c9-a236-61fad22d9407": 1793981108,
     "e2eb087e-b56a-42ec-a623-0453920d302b": 1791846997,
     "e2fdc0a7-8838-42cf-98a0-f9ae2b5ba71f": 1796054710,
@@ -5482,6 +5429,7 @@
     "f05f1b68-dfbc-4b68-8298-c79fa904b249": 1795831510,
     "f06b088f-b45f-4daa-a9f2-f680f36623f0": 1791846997,
     "f080ba31-67e8-4a12-a748-8d74a2b6067b": 1794585910,
+    "f082c9e2-00a0-4f14-8c76-7e7e380d2a6e": 1797984312,
     "f087940e-a5b0-4548-a6bc-e189b1848910": 1791846997,
     "f096f832-5a90-40c5-b282-60a82886331e": 1793054108,
     "f09f0a56-4999-4d19-afb4-894ea819d401": 1791846997,
@@ -5681,11 +5629,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "8d06b576d2b2fbef49beeac50299ed5090933af4"
+   "sha": "3b77135dc58de7d9e6bd269a86b796ecfcd63c6d"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1797984021,
+   "last_ok": 1797984312,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
