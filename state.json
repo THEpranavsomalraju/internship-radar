@@ -2239,14 +2239,28 @@
    "key": "port authority ny nj|roadside tolling and data analytics intern",
    "source": "simplify",
    "ts": 1798056315
+  },
+  {
+   "key": "evolve technology|machine learning engineer intern edge ai model optimization",
+   "source": "simplify",
+   "ts": 1798068924
+  },
+  {
+   "key": "adobe|gtm ai engineer intern",
+   "source": "simplify",
+   "ts": 1798068924
+  },
+  {
+   "key": "kipp dc|data analyst intern",
+   "source": "simplify",
+   "ts": 1798068924
   }
  ],
  "last_heartbeat": "2026-12-23",
- "last_run": 1798068618,
- "push_count": 22,
+ "last_run": 1798068924,
+ "push_count": 25,
  "push_day": "2026-12-23",
  "runs": [
-  1797982513,
   1797982816,
   1797983114,
   1797983415,
@@ -2535,13 +2549,14 @@
   1798067712,
   1798068015,
   1798068311,
-  1798068618
+  1798068618,
+  1798068924
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798066225,
-   "last_ok": 1798068618,
+   "last_ok": 1798068924,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2569,7 +2584,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798068618,
+   "last_ok": 1798068924,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2588,7 +2603,7 @@
    }
   },
   "sas": {
-   "fail_count": 1831,
+   "fail_count": 1832,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798043714,
    "last_ok": 1797523533,
@@ -2615,7 +2630,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798068618,
+   "last_ok": 1798068924,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3216,6 +3231,7 @@
     "352ca30a-f20a-448d-8092-68c1f8720f68": 1792539309,
     "353598e3-d47c-4b21-8c18-40e3c1be1064": 1796142911,
     "355a0760-208b-425c-9769-6bd234775cfa": 1791846997,
+    "356b3ff2-59b5-4d06-a6c4-be249e8c1f65": 1798068924,
     "357a8995-a39b-432c-8928-9a27d752fd0f": 1796832310,
     "358e91d0-b574-450b-8f1a-c8785fc0cfc2": 1791846997,
     "359646ef-0304-487b-b71f-1a5efab05e2a": 1796949313,
@@ -4107,6 +4123,7 @@
     "8005e595-614b-4b9a-9c29-cb113c52566a": 1793027109,
     "800e06ea-4a8a-4db5-a93a-7aae82cfac49": 1791846997,
     "8028ea71-392c-4173-9d2a-1dc31c5a4571": 1791846997,
+    "803ab087-6387-4851-9ff5-2027fd0ec429": 1798068924,
     "803cedb0-a152-4f69-b47c-06849a829b3e": 1797496509,
     "8048e503-59e2-4c77-8cc6-ed34bd08e038": 1796083510,
     "80590ce8-e65c-44a9-907c-6a3ed264022d": 1795480511,
@@ -4449,6 +4466,7 @@
     "9b049391-06b9-426f-8b33-6c1b1de9fca8": 1791846997,
     "9b0a00f8-306d-4f85-be43-6b438422bb5c": 1792622108,
     "9b13cbf3-0b3e-4833-8129-fc5c95c7bb88": 1793237707,
+    "9b295b4b-dd58-47ac-82fa-12caef992663": 1798068924,
     "9b6715cc-7d85-49b5-8e81-d4623e296d95": 1793923509,
     "9b71b062-0254-4731-8c73-14ea6becaeb3": 1793097312,
     "9b814dc4-e65c-4e43-aa10-eb1cfeed3036": 1791846997,
@@ -5709,11 +5727,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "0ca3234e46ceb41ef0da87ae3fae39a70bd11816"
+   "sha": "94ddb62e2b1f55322c448e59eaf9c2bb26f904dc"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798068618,
+   "last_ok": 1798068924,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
