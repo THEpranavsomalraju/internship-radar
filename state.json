@@ -2224,14 +2224,28 @@
    "key": "motorola solutions|data scientist intern",
    "source": "simplify",
    "ts": 1798054514
+  },
+  {
+   "key": "engelhart|quantitative research intern",
+   "source": "simplify",
+   "ts": 1798056315
+  },
+  {
+   "key": "intera|environmental science intern data management technology",
+   "source": "simplify",
+   "ts": 1798056315
+  },
+  {
+   "key": "port authority ny nj|roadside tolling and data analytics intern",
+   "source": "simplify",
+   "ts": 1798056315
   }
  ],
  "last_heartbeat": "2026-12-23",
- "last_run": 1798056017,
- "push_count": 19,
+ "last_run": 1798056315,
+ "push_count": 22,
  "push_day": "2026-12-23",
  "runs": [
-  1797969619,
   1797969915,
   1797970234,
   1797970514,
@@ -2522,13 +2536,14 @@
   1798055114,
   1798055415,
   1798055712,
-  1798056017
+  1798056017,
+  1798056315
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798044622,
-   "last_ok": 1798056017,
+   "last_ok": 1798056315,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2556,7 +2571,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798056017,
+   "last_ok": 1798056315,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2575,7 +2590,7 @@
    }
   },
   "sas": {
-   "fail_count": 1789,
+   "fail_count": 1790,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798043714,
    "last_ok": 1797523533,
@@ -2602,7 +2617,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798056017,
+   "last_ok": 1798056315,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2781,6 +2796,7 @@
     "0f342529-4449-45db-8d27-40075631b3a6": 1792019108,
     "0f4448c3-2086-46c1-b64b-2ecdf04a0881": 1791857109,
     "0f5cf2c0-3c51-4582-801a-216964361bb5": 1797275110,
+    "0f5e376c-ff1e-4488-b82a-9b1f4bcf8727": 1798056315,
     "0f772ef3-bf68-469c-8f4e-85239e83014d": 1794238509,
     "0f917758-1fe5-43b0-9b33-f121566196ba": 1797005112,
     "0fb5cd0a-2141-450b-b5c0-d7a1d71036dd": 1791846997,
@@ -3493,6 +3509,7 @@
     "4e64cdd2-076a-4cc8-9b19-76a36026ca2a": 1791846997,
     "4ef18c97-61e7-45fb-96b5-55d9163a1786": 1791846997,
     "4ef4ca83-8d9c-4cd1-8e29-f387730d3a3b": 1791846997,
+    "4ef5dfb0-d8f5-42fd-ad59-9dc26d895627": 1798056315,
     "4f0257bc-0588-4ab9-b230-b1111acb93ed": 1793153108,
     "4f25a257-64eb-4345-9093-29d28e199773": 1792452908,
     "4f45fa19-d12a-4b2b-804a-16e5c8cdc02d": 1791846997,
@@ -4128,6 +4145,7 @@
     "8210627b-02c8-426b-976a-12e3772ac89f": 1793750709,
     "82185a0f-af48-47f8-a2bc-af676ba67dc3": 1793153108,
     "8254bef8-0753-4347-9bd2-47e5536eab40": 1791846997,
+    "8257cf1b-2473-42ee-aa5b-dfa758cf818d": 1798056315,
     "8262d1b0-a155-42eb-b4f5-a14a377ffb1b": 1791846997,
     "8277b93b-f1ee-4795-ac80-d8304e6f9a1b": 1791846997,
     "827ccc8c-5daf-4ca9-90a9-badca54261a8": 1791846997,
@@ -5693,11 +5711,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "2b3c2090935499ed04746556a76d07660091af56"
+   "sha": "be09f441d596fee439ba9f590ff3e92e3d4ecc52"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798056017,
+   "last_ok": 1798056315,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
