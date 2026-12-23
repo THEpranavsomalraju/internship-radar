@@ -1,16 +1,6 @@
 {
  "alerts": [
   {
-   "key": "icapital network|business solutions intern",
-   "source": "simplify",
-   "ts": 1796830510
-  },
-  {
-   "key": "icapital network|post investments technology intern",
-   "source": "simplify",
-   "ts": 1796830510
-  },
-  {
    "key": "booz allen|systems engineer intern",
    "source": "simplify",
    "ts": 1796832310
@@ -2167,12 +2157,10 @@
   }
  ],
  "last_heartbeat": "2026-12-23",
- "last_run": 1798039818,
+ "last_run": 1798040115,
  "push_count": 1,
  "push_day": "2026-12-23",
  "runs": [
-  1797953418,
-  1797953714,
   1797954026,
   1797954325,
   1797954614,
@@ -2462,13 +2450,14 @@
   1798038918,
   1798039216,
   1798039514,
-  1798039818
+  1798039818,
+  1798040115
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798022722,
-   "last_ok": 1798039818,
+   "last_ok": 1798040115,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2496,7 +2485,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798039818,
+   "last_ok": 1798040115,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2514,7 +2503,7 @@
    }
   },
   "sas": {
-   "fail_count": 1735,
+   "fail_count": 1736,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1797957032,
    "last_ok": 1797523533,
@@ -2541,7 +2530,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798039818,
+   "last_ok": 1798040115,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5626,11 +5615,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "cb34b8f0bf6e3b63e2f2b97877c5b0011a2c1249"
+   "sha": "fa3bc7a1ec53c6de8d42e024a41b0a012bf72915"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798039818,
+   "last_ok": 1798040115,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
