@@ -1,11 +1,6 @@
 {
  "alerts": [
   {
-   "key": "epri|energy supply student internship data analytics and data science intern",
-   "source": "simplify",
-   "ts": 1796801710
-  },
-  {
    "key": "icapital network|business solutions intern",
    "source": "simplify",
    "ts": 1796830510
@@ -2172,11 +2167,10 @@
   }
  ],
  "last_heartbeat": "2026-12-22",
- "last_run": 1798011018,
+ "last_run": 1798011312,
  "push_count": 0,
  "push_day": "2026-12-23",
  "runs": [
-  1797924627,
   1797924914,
   1797925227,
   1797925515,
@@ -2468,13 +2462,14 @@
   1798010125,
   1798010415,
   1798010722,
-  1798011018
+  1798011018,
+  1798011312
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798001122,
-   "last_ok": 1798011018,
+   "last_ok": 1798011312,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2502,7 +2497,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798011018,
+   "last_ok": 1798011312,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2520,7 +2515,7 @@
    }
   },
   "sas": {
-   "fail_count": 1639,
+   "fail_count": 1640,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1797957032,
    "last_ok": 1797523533,
@@ -2547,7 +2542,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798011018,
+   "last_ok": 1798011312,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5631,11 +5626,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "23f841d2e2c93864ef82f11de936aa39f0cedb3b"
+   "sha": "889d599d53c443f37b2d242c1e2bfca394bbcd50"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798011018,
+   "last_ok": 1798011312,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
