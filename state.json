@@ -1,11 +1,6 @@
 {
  "alerts": [
   {
-   "key": "nokia|quantum information research intern",
-   "source": "simplify",
-   "ts": 1796904311
-  },
-  {
    "key": "kla|edge ai smart sensors intern",
    "source": "simplify",
    "ts": 1796918711
@@ -2089,14 +2084,23 @@
    "key": "lenovo|hardware development intern",
    "source": "lenovo",
    "ts": 1798110617
+  },
+  {
+   "key": "guardant health|performance analytics intern",
+   "source": "simplify",
+   "ts": 1798113913
+  },
+  {
+   "key": "guardant health|software ai intern",
+   "source": "simplify",
+   "ts": 1798113913
   }
  ],
  "last_heartbeat": "2026-12-23",
- "last_run": 1798113621,
- "push_count": 2,
+ "last_run": 1798113913,
+ "push_count": 4,
  "push_day": "2026-12-24",
  "runs": [
-  1798027224,
   1798027514,
   1798027816,
   1798028124,
@@ -2386,13 +2390,14 @@
   1798112713,
   1798113040,
   1798113323,
-  1798113621
+  1798113621,
+  1798113913
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798109722,
-   "last_ok": 1798113621,
+   "last_ok": 1798113913,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2422,7 +2427,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798113621,
+   "last_ok": 1798113913,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2441,7 +2446,7 @@
    }
   },
   "sas": {
-   "fail_count": 1983,
+   "fail_count": 1984,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798043714,
    "last_ok": 1797523533,
@@ -2468,7 +2473,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798113621,
+   "last_ok": 1798113913,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -4202,6 +4207,7 @@
     "91abd7d8-1609-416d-86c1-d39cb2d3ddf4": 1796254511,
     "91bccef3-4875-4256-9f56-dc162f7fb33b": 1792105509,
     "91d2adab-28fa-4563-b4ba-2a64e372dbed": 1791846997,
+    "91d8e1a3-efb7-4784-b487-e2a495a99284": 1798113913,
     "91ecd9dd-6975-4776-a11f-118077135d45": 1797611712,
     "91f53ca8-397a-48a7-890f-5c6fe4147c32": 1796861112,
     "92028585-06ce-429a-8702-8cc1d5ce13f5": 1793270108,
@@ -5259,6 +5265,7 @@
     "e7293c88-f396-415f-920c-742686dde2e3": 1791846997,
     "e7350a2d-fa26-4da5-908e-82eb0a7a4b34": 1792622108,
     "e7367bf7-aaea-4883-ab30-ea927d7b66a9": 1792721108,
+    "e760204c-700f-47b2-8867-0c37fd5b547a": 1798113913,
     "e76320a7-376a-4fcb-a89b-c5f1d4aca9a7": 1791932708,
     "e772b664-062b-4315-9007-69460c23019c": 1792766109,
     "e786bf89-ffec-464d-ac76-19e884dfecd8": 1791846997,
@@ -5573,11 +5580,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "2c29204a9d1764aa32e86c297017b20eed9ed5a0"
+   "sha": "98ef9346faa13579fd03ab9447919a810b080477"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798113621,
+   "last_ok": 1798113913,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
