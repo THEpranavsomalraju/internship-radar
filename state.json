@@ -1,81 +1,6 @@
 {
  "alerts": [
   {
-   "key": "callaway golf|business data reporting and analytics intern",
-   "source": "simplify",
-   "ts": 1796862918
-  },
-  {
-   "key": "baird|finance data analytics intern",
-   "source": "simplify",
-   "ts": 1796862918
-  },
-  {
-   "key": "motorola solutions|edge ai engineer intern",
-   "source": "simplify",
-   "ts": 1796862918
-  },
-  {
-   "key": "leidos|software engineer intern",
-   "source": "simplify",
-   "ts": 1796862918
-  },
-  {
-   "key": "motorola solutions|audio software engineering intern",
-   "source": "simplify",
-   "ts": 1796862918
-  },
-  {
-   "key": "caterpillar|corporate intern autonomy intelligent systems engineering",
-   "source": "simplify",
-   "ts": 1796862918
-  },
-  {
-   "key": "bose|audio machine learning research intern",
-   "source": "simplify",
-   "ts": 1796862918
-  },
-  {
-   "key": "emerson collective|data intern",
-   "source": "simplify",
-   "ts": 1796862918
-  },
-  {
-   "key": "redapt|artificial intelligence intern ai",
-   "source": "simplify",
-   "ts": 1796862918
-  },
-  {
-   "key": "forward networks|ai engineering intern",
-   "source": "simplify",
-   "ts": 1796862918
-  },
-  {
-   "key": "forward networks|software engineer intern java apps team",
-   "source": "simplify",
-   "ts": 1796862918
-  },
-  {
-   "key": "forward networks|productivity engineering intern",
-   "source": "simplify",
-   "ts": 1796862918
-  },
-  {
-   "key": "waymo|software engineer intern multiple teams",
-   "source": "simplify",
-   "ts": 1796862918
-  },
-  {
-   "key": "smartsheet|software engineer intern agent engineering",
-   "source": "simplify",
-   "ts": 1796862918
-  },
-  {
-   "key": "viasat|full stack software engineer intern",
-   "source": "simplify",
-   "ts": 1796862918
-  },
-  {
    "key": "astrazeneca|research assistant intern ai drug discovery in preclinical hematology",
    "source": "simplify",
    "ts": 1796870112
@@ -2237,11 +2162,10 @@
   }
  ],
  "last_heartbeat": "2026-12-23",
- "last_run": 1798072513,
+ "last_run": 1798072821,
  "push_count": 30,
  "push_day": "2026-12-23",
  "runs": [
-  1797986413,
   1797986715,
   1797986982,
   1797987016,
@@ -2531,13 +2455,14 @@
   1798071629,
   1798071915,
   1798072228,
-  1798072513
+  1798072513,
+  1798072821
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798066225,
-   "last_ok": 1798072513,
+   "last_ok": 1798072821,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2565,7 +2490,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798072513,
+   "last_ok": 1798072821,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2584,7 +2509,7 @@
    }
   },
   "sas": {
-   "fail_count": 1845,
+   "fail_count": 1846,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798043714,
    "last_ok": 1797523533,
@@ -2611,7 +2536,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798072513,
+   "last_ok": 1798072821,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5717,7 +5642,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798072513,
+   "last_ok": 1798072821,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
