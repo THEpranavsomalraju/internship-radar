@@ -2104,11 +2104,16 @@
    "key": "guardant health|software engineer intern",
    "source": "simplify",
    "ts": 1798117514
+  },
+  {
+   "key": "guardant health|ai data science intern",
+   "source": "simplify",
+   "ts": 1798121112
   }
  ],
  "last_heartbeat": "2026-12-24",
- "last_run": 1798120824,
- "push_count": 7,
+ "last_run": 1798121112,
+ "push_count": 8,
  "push_day": "2026-12-24",
  "runs": [
   1798034729,
@@ -2401,13 +2406,14 @@
   1798119916,
   1798120217,
   1798120514,
-  1798120824
+  1798120824,
+  1798121112
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798109722,
-   "last_ok": 1798120824,
+   "last_ok": 1798121112,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2437,7 +2443,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798120824,
+   "last_ok": 1798121112,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2456,7 +2462,7 @@
    }
   },
   "sas": {
-   "fail_count": 2008,
+   "fail_count": 2009,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798043714,
    "last_ok": 1797523533,
@@ -2483,7 +2489,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798120824,
+   "last_ok": 1798121112,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2967,6 +2973,7 @@
     "29c0eb17-de6c-4332-addb-c6f0732b0b09": 1793664309,
     "29d4669a-675b-4d18-914c-50fdee2a6431": 1793142308,
     "29dccfec-8c43-420d-b9be-cb77d19d5499": 1792449309,
+    "29e18478-ec42-4070-b1fd-954f81cf4bd5": 1798121112,
     "29efc01f-ded3-4731-b798-5b9a09c13427": 1791846997,
     "2a4e1069-9cf2-40f7-8610-0110cfc1fdeb": 1792019108,
     "2a9865db-8f3e-40ac-a2fb-b90b64595d1e": 1793981108,
@@ -5256,6 +5263,7 @@
     "e575bfa5-7d0b-442d-9faf-8f9c5c8cdc1a": 1797303912,
     "e594a935-587e-4202-ab30-9e3057cbd9c8": 1792539309,
     "e595d9e8-49e8-4372-9e3b-e6e2708c26dc": 1792710308,
+    "e5a34506-8a5f-4e2d-b5e2-8d5e8b4d9350": 1798121112,
     "e5af8d1c-0a94-4c5a-a9eb-e9ba4107e46f": 1797350717,
     "e5b3e14d-c3ad-4946-ba43-d81148fc8179": 1796697311,
     "e5beef36-6b63-4638-857d-5e50db300042": 1791846997,
@@ -5592,11 +5600,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "a52d93ff8161940a479ef12aa9f590bd11e6645b"
+   "sha": "f3440adaf3f888cd3099d7bb5a60e99df7aec33e"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798120824,
+   "last_ok": 1798121112,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
