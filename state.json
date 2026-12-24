@@ -2209,14 +2209,38 @@
    "key": "kipp dc|data analyst intern",
    "source": "simplify",
    "ts": 1798068924
+  },
+  {
+   "key": "cincinnati financial|data science intern",
+   "source": "simplify",
+   "ts": 1798072513
+  },
+  {
+   "key": "genentech|intern multiple teams",
+   "source": "simplify",
+   "ts": 1798072513
+  },
+  {
+   "key": "metropolitan transportation authority|ridership analysis modeling intern",
+   "source": "simplify",
+   "ts": 1798072513
+  },
+  {
+   "key": "oceanx|data ai intern",
+   "source": "simplify",
+   "ts": 1798072513
+  },
+  {
+   "key": "oceanx|ocean data applications intern",
+   "source": "simplify",
+   "ts": 1798072513
   }
  ],
  "last_heartbeat": "2026-12-23",
- "last_run": 1798072228,
- "push_count": 25,
+ "last_run": 1798072513,
+ "push_count": 30,
  "push_day": "2026-12-23",
  "runs": [
-  1797986112,
   1797986413,
   1797986715,
   1797986982,
@@ -2506,13 +2530,14 @@
   1798071316,
   1798071629,
   1798071915,
-  1798072228
+  1798072228,
+  1798072513
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798066225,
-   "last_ok": 1798072228,
+   "last_ok": 1798072513,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2540,7 +2565,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798072228,
+   "last_ok": 1798072513,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2559,7 +2584,7 @@
    }
   },
   "sas": {
-   "fail_count": 1844,
+   "fail_count": 1845,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798043714,
    "last_ok": 1797523533,
@@ -2586,7 +2611,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798072228,
+   "last_ok": 1798072513,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3095,6 +3120,7 @@
     "2ccb7bdb-eb42-41b3-b45b-e051645a4a6b": 1798054514,
     "2d118061-4df0-42b0-bb7c-a4062ea46dd1": 1794873912,
     "2d1205f2-cb07-4355-a160-2ae1b57ed991": 1792764309,
+    "2d39f6de-17e7-4351-a5ff-7b8458e30b33": 1798072513,
     "2d3bc366-3d90-4883-b140-eb315b1d2186": 1797314712,
     "2d3cd1b8-063f-41a1-a9ba-c834e3114c68": 1791846997,
     "2d6f7f8c-b1c6-4413-a298-81aaa7f4a14b": 1797897933,
@@ -4278,6 +4304,7 @@
     "8ec2033a-ce88-4b22-8928-f0bcfa00049a": 1791846997,
     "8ee871d8-4385-49e0-9f0d-1f89f3ed0863": 1792683309,
     "8ee96a2f-fc3f-4a44-8437-768ac410726f": 1797539710,
+    "8ef84402-a65d-404d-b7bb-abb4e7c6e9e1": 1798072513,
     "8f05dd2f-befa-4ddd-8488-134b03cc716d": 1791846997,
     "8f397971-6580-432d-bfe7-66915ee279a4": 1796686511,
     "8f47d73c-faa0-4332-89e2-eebc74191786": 1794540909,
@@ -4563,6 +4590,7 @@
     "a7ab31bb-1242-4401-bfd0-198816ec25de": 1795829710,
     "a7c9aea2-4419-4128-b445-65d7c1f33bfe": 1791846997,
     "a7fc9580-0361-4ff0-9756-c14ebc75a0de": 1793750709,
+    "a807fb04-0c96-45b9-8b94-b6d1822f81ea": 1798072513,
     "a815c1a3-823d-405a-99ea-e82fbbb247cd": 1791857109,
     "a8194222-a2eb-4db4-961b-775abbc26e40": 1797275110,
     "a82291b6-25d8-4b60-a8c6-3b53f59eb558": 1797037509,
@@ -4923,6 +4951,7 @@
     "c30b4911-944f-40f8-8749-f247e99a100a": 1796344511,
     "c32610f4-7f0d-42bd-8186-eb8b18ba634d": 1792766109,
     "c32b8ca6-4112-4686-b149-a74c13441788": 1793664309,
+    "c32e74c9-394b-4137-b10f-9b322f651fcc": 1798072513,
     "c35cde84-173e-47f1-8cb1-cc1a3860686c": 1798054514,
     "c35fa7e0-84f9-47b5-b3b2-bcf8c4b35214": 1792593308,
     "c36ab777-30bb-4843-9f8e-eb51269d6083": 1791846997,
@@ -5316,6 +5345,7 @@
     "e36215ee-22f4-4838-820e-3fb56c3da112": 1795746910,
     "e37131d1-d111-4bf1-8493-2e54ad4ced68": 1794481508,
     "e37213e4-b577-4fe8-8489-091b1ea2837b": 1791846997,
+    "e3ae2f5c-abab-485f-b806-ef189133daf4": 1798072513,
     "e3aecdd8-6f13-40ba-9cff-b81b59d50ff5": 1791846997,
     "e3be4235-fcaf-4490-8b95-b83fef763aad": 1797467709,
     "e3c16702-69b1-496c-b4a7-13ea33504cfc": 1791846997,
@@ -5683,11 +5713,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "848fd92d08467f526447014e17b414c79bc00cbf"
+   "sha": "e8e8d1ece23507bdde92c9feb2ae50d829429242"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798072228,
+   "last_ok": 1798072513,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
