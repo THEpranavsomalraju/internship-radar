@@ -2164,14 +2164,18 @@
    "key": "silna health|ai deployment analyst intern",
    "source": "simplify",
    "ts": 1798074327
+  },
+  {
+   "key": "consumers credit union|enterprise data solutions intern",
+   "source": "simplify",
+   "ts": 1798079712
   }
  ],
  "last_heartbeat": "2026-12-23",
- "last_run": 1798079418,
- "push_count": 31,
+ "last_run": 1798079712,
+ "push_count": 32,
  "push_day": "2026-12-23",
  "runs": [
-  1797993020,
   1797993314,
   1797993629,
   1797993915,
@@ -2461,13 +2465,14 @@
   1798078525,
   1798078813,
   1798079127,
-  1798079418
+  1798079418,
+  1798079712
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798066225,
-   "last_ok": 1798079418,
+   "last_ok": 1798079712,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2495,7 +2500,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798079418,
+   "last_ok": 1798079712,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2514,7 +2519,7 @@
    }
   },
   "sas": {
-   "fail_count": 1868,
+   "fail_count": 1869,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798043714,
    "last_ok": 1797523533,
@@ -2541,7 +2546,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798079418,
+   "last_ok": 1798079712,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2717,6 +2722,7 @@
     "0e75cae4-e315-4886-9c81-87bc9f671a74": 1793054108,
     "0e942b8e-2ea9-4241-99a8-96482e3de3ee": 1794009908,
     "0e9bb9cd-7dee-4ce0-a479-654d1552f1bc": 1791846997,
+    "0eb864e8-269a-4a89-a2e2-e2e6ba5555fd": 1798079712,
     "0f342529-4449-45db-8d27-40075631b3a6": 1792019108,
     "0f4448c3-2086-46c1-b64b-2ecdf04a0881": 1791857109,
     "0f5cf2c0-3c51-4582-801a-216964361bb5": 1797275110,
@@ -5644,11 +5650,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "147d8ef74719836973a424f25a0a0f8f1f593c3b"
+   "sha": "d08f27e599853f28b71a505e64bef40b749a9561"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798079418,
+   "last_ok": 1798079712,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
