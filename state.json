@@ -1,51 +1,6 @@
 {
  "alerts": [
   {
-   "key": "genentech|intern multiple teams",
-   "source": "simplify",
-   "ts": 1796861112
-  },
-  {
-   "key": "westinghouse electric company|intern reporting analytics",
-   "source": "simplify",
-   "ts": 1796861112
-  },
-  {
-   "key": "baxter international|digital applications sw systems intern",
-   "source": "simplify",
-   "ts": 1796861112
-  },
-  {
-   "key": "goaly|applied ai engineer intern",
-   "source": "simplify",
-   "ts": 1796861112
-  },
-  {
-   "key": "icapital network|ai intern",
-   "source": "simplify",
-   "ts": 1796861112
-  },
-  {
-   "key": "roche|rds sequencing network intern sequencing software chapter",
-   "source": "simplify",
-   "ts": 1796861112
-  },
-  {
-   "key": "post holdings|applied analytics intern",
-   "source": "simplify",
-   "ts": 1796861112
-  },
-  {
-   "key": "stifel|data analyst intern",
-   "source": "simplify",
-   "ts": 1796861112
-  },
-  {
-   "key": "marvell|legal ai enablement intern",
-   "source": "simplify",
-   "ts": 1796861112
-  },
-  {
    "key": "callaway golf|business data reporting and analytics intern",
    "source": "simplify",
    "ts": 1796862918
@@ -2257,11 +2212,10 @@
   }
  ],
  "last_heartbeat": "2026-12-23",
- "last_run": 1798070424,
+ "last_run": 1798070731,
  "push_count": 25,
  "push_day": "2026-12-23",
  "runs": [
-  1797984312,
   1797984633,
   1797984915,
   1797985214,
@@ -2550,13 +2504,14 @@
   1798069524,
   1798069813,
   1798070121,
-  1798070424
+  1798070424,
+  1798070731
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798066225,
-   "last_ok": 1798070424,
+   "last_ok": 1798070731,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2584,7 +2539,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798070424,
+   "last_ok": 1798070731,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2603,7 +2558,7 @@
    }
   },
   "sas": {
-   "fail_count": 1837,
+   "fail_count": 1838,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798043714,
    "last_ok": 1797523533,
@@ -2630,7 +2585,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798070424,
+   "last_ok": 1798070731,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5727,11 +5682,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "94ddb62e2b1f55322c448e59eaf9c2bb26f904dc"
+   "sha": "848fd92d08467f526447014e17b414c79bc00cbf"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798070424,
+   "last_ok": 1798070731,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
