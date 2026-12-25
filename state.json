@@ -1,116 +1,6 @@
 {
  "alerts": [
   {
-   "key": "general dynamics mission systems|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "general dynamics mission systems|software intern engineer for crypto and cross domain solutions",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "hypercubic|founding software engineer backend intern",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "penlink|software support intern",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "smartsheet|software engineering internship agent engineering",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "systems planning and analysis|full stack ai developer intern",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "waymo|intern bs infrastructure software engineer simulation",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "asml|internship devops ai engineer",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "booz allen|university games software developer intern mclean va",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "leidos|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "mercury|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "portage learning|software development intern",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "qts data centers|internship software product development team",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "rave aerospace|intern software release management",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "roche|intern rds sequencing network sequencing software chapter",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "sallie mae|software engineering intern",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "smartsheet|software engineering internship knowledge graph team",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "the american housing|software engineering internship",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "viasat|software engineer intern",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "geico|tdp software and ai internship",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "geoprobe systems|software development intern",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
-   "key": "marel|software controls engineering intern",
-   "source": "speedyapply",
-   "ts": 1796967612
-  },
-  {
    "key": "adobe|design engineer intern",
    "source": "simplify",
    "ts": 1796976310
@@ -1982,11 +1872,10 @@
   }
  ],
  "last_heartbeat": "2026-12-24",
- "last_run": 1798176913,
+ "last_run": 1798177214,
  "push_count": 0,
  "push_day": "2026-12-25",
  "runs": [
-  1798090514,
   1798090815,
   1798091114,
   1798091413,
@@ -2276,13 +2165,14 @@
   1798176032,
   1798176313,
   1798176618,
-  1798176913
+  1798176913,
+  1798177214
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798175125,
-   "last_ok": 1798176913,
+   "last_ok": 1798177214,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2312,7 +2202,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798176913,
+   "last_ok": 1798177214,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2331,7 +2221,7 @@
    }
   },
   "sas": {
-   "fail_count": 2195,
+   "fail_count": 2196,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798130415,
    "last_ok": 1797523533,
@@ -2358,7 +2248,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798176913,
+   "last_ok": 1798177214,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5482,7 +5372,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798176913,
+   "last_ok": 1798177214,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
