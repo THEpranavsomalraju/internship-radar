@@ -2009,14 +2009,23 @@
    "key": "anyware robotics|robotics infrastructure software intern",
    "source": "speedyapply",
    "ts": 1798223713
+  },
+  {
+   "key": "stellantis|planning student program intern data analytics",
+   "source": "simplify",
+   "ts": 1798227312
+  },
+  {
+   "key": "stellantis|product design office ai design intern pdo",
+   "source": "simplify",
+   "ts": 1798227312
   }
  ],
  "last_heartbeat": "2026-12-25",
- "last_run": 1798227033,
- "push_count": 19,
+ "last_run": 1798227312,
+ "push_count": 21,
  "push_day": "2026-12-25",
  "runs": [
-  1798140891,
   1798141213,
   1798141516,
   1798141813,
@@ -2304,13 +2313,14 @@
   1798226114,
   1798226414,
   1798226729,
-  1798227033
+  1798227033,
+  1798227312
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798218921,
-   "last_ok": 1798227033,
+   "last_ok": 1798227312,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2340,7 +2350,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798227033,
+   "last_ok": 1798227312,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2359,7 +2369,7 @@
    }
   },
   "sas": {
-   "fail_count": 2363,
+   "fail_count": 2364,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798216826,
    "last_ok": 1797523533,
@@ -2386,7 +2396,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798227033,
+   "last_ok": 1798227312,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2630,6 +2640,7 @@
     "14448cc0-3d1c-4951-95e8-357816e7a042": 1791846997,
     "14536234-60d9-4e3f-a4e0-395db39bd0ea": 1791846997,
     "1461f1f6-683f-4743-a11d-5779aebc0f59": 1792191908,
+    "14940adb-94de-4cd6-a44e-3c170fdf7deb": 1798227312,
     "14b94b0f-6bb3-4494-8ba0-ac642f092799": 1793921709,
     "14baa8ae-f151-483f-b5e0-77ca5086d04e": 1791846997,
     "14c97baf-adf1-48d0-9433-db5048717b7e": 1793871314,
@@ -3159,6 +3170,7 @@
     "42c83536-2c93-4f65-bad9-24c556e1049d": 1794011709,
     "42f5973e-2aff-404f-84c2-f2aaba6998d1": 1791990308,
     "43314ea5-8533-4883-a5e5-5afdc6cff866": 1791846997,
+    "433f8fc1-2cb3-4583-a09d-b7a84e5a65e5": 1798227312,
     "4369dfb3-d3ae-4686-b93d-79a09bcc5057": 1797419133,
     "436c4c36-f3de-487a-83b6-492a4266d8ff": 1795278910,
     "4374aa77-1cb7-43ac-b98c-61c5c9bc7f02": 1793664309,
@@ -3311,6 +3323,7 @@
     "4fa09baa-9d2e-447f-a634-fa99e6a9201f": 1793662508,
     "4fad9043-edfc-44f1-82bf-a9f8834796b5": 1791846997,
     "4fda6f3c-c073-469a-90b9-cb1d79c5f369": 1791846997,
+    "500544a0-5e40-4c78-9e28-20241ad2b556": 1798227312,
     "50119efd-3a89-4665-8364-8b7776f19351": 1794909908,
     "5012230e-2a8b-4047-80ec-4b7c9ecbf427": 1791846997,
     "501aa792-9adc-45ac-b213-6e5af6627213": 1791846997,
@@ -3886,6 +3899,7 @@
     "7ddf277e-2015-4e65-ba79-906aa7c813de": 1792764309,
     "7e033411-77af-4e04-a912-be78b63d299a": 1798216512,
     "7e2ddc17-84b3-4327-99fb-1e197ca793c3": 1792191908,
+    "7e338437-78b5-4211-832e-6a623f57e18d": 1798227312,
     "7e450fbd-9292-460d-988b-8583bf42ae43": 1793027109,
     "7e5feb76-9fea-420d-a0ea-32c19e256975": 1791846997,
     "7e635a7d-4a28-41ba-a06c-d0b08875dfae": 1791846997,
@@ -5012,6 +5026,7 @@
     "d5c6977f-2ebb-44d2-a474-a645835a454c": 1791846997,
     "d5c81d8b-c787-44ed-a284-c277e61a29ab": 1797269711,
     "d5c8a4f3-a150-4968-813c-20fc2c81df18": 1792794910,
+    "d5e7cfbe-794f-4002-9fd0-916dc28c8fe8": 1798227312,
     "d5f10439-1231-496b-a535-96be20ab9808": 1791846997,
     "d5f1160b-114b-4a0e-b196-adf32447203e": 1791846997,
     "d606fd23-1fc7-4881-be9f-510e14b54aa6": 1795827911,
@@ -5553,11 +5568,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "a0e1fe7a47d706e243981e07bddb151bc06c819c"
+   "sha": "df47bb47e6ee995e61e574537c94dd4d78290721"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798227033,
+   "last_ok": 1798227312,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
