@@ -1,21 +1,6 @@
 {
  "alerts": [
   {
-   "key": "the clearing house|data ai intern",
-   "source": "simplify",
-   "ts": 1797037509
-  },
-  {
-   "key": "the clearing house|real time payments intern",
-   "source": "simplify",
-   "ts": 1797037509
-  },
-  {
-   "key": "the clearing house|chips tech intern",
-   "source": "simplify",
-   "ts": 1797037509
-  },
-  {
    "key": "salesforce|intern devops engineer security government",
    "source": "speedyapply",
    "ts": 1797054011
@@ -2047,12 +2032,10 @@
   }
  ],
  "last_heartbeat": "2026-12-25",
- "last_run": 1798246820,
+ "last_run": 1798247112,
  "push_count": 34,
  "push_day": "2026-12-25",
  "runs": [
-  1798160420,
-  1798160711,
   1798161015,
   1798161314,
   1798161616,
@@ -2340,13 +2323,14 @@
   1798245913,
   1798246213,
   1798246512,
-  1798246820
+  1798246820,
+  1798247112
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798240524,
-   "last_ok": 1798246820,
+   "last_ok": 1798247112,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2376,7 +2360,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798246820,
+   "last_ok": 1798247112,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2395,7 +2379,7 @@
    }
   },
   "sas": {
-   "fail_count": 2429,
+   "fail_count": 2430,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798216826,
    "last_ok": 1797523533,
@@ -2422,7 +2406,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798246820,
+   "last_ok": 1798247112,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5614,11 +5598,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "4ff7155c901ef8409f18fabfa842408ab0d45dc7"
+   "sha": "fb55b46d37b7e380b10c94831ae0c247847efecf"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798246820,
+   "last_ok": 1798247112,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
