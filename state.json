@@ -2047,12 +2047,10 @@
   }
  ],
  "last_heartbeat": "2026-12-25",
- "last_run": 1798245017,
+ "last_run": 1798245314,
  "push_count": 34,
  "push_day": "2026-12-25",
  "runs": [
-  1798158630,
-  1798158913,
   1798159214,
   1798159513,
   1798159815,
@@ -2340,13 +2338,14 @@
   1798244116,
   1798244414,
   1798244713,
-  1798245017
+  1798245017,
+  1798245314
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798240524,
-   "last_ok": 1798245017,
+   "last_ok": 1798245314,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2376,7 +2375,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798245017,
+   "last_ok": 1798245314,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2395,7 +2394,7 @@
    }
   },
   "sas": {
-   "fail_count": 2423,
+   "fail_count": 2424,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798216826,
    "last_ok": 1797523533,
@@ -2422,7 +2421,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798245017,
+   "last_ok": 1798245314,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -4095,6 +4094,7 @@
     "8a398659-4aa5-4cf4-a9d1-222302c48e50": 1791846997,
     "8a3a2fbf-c843-4e59-936b-52ef8c326944": 1791846997,
     "8a4958f8-39fa-460d-aee3-431f86156db1": 1796258110,
+    "8a4cd6cc-46d9-4bb9-9c3c-a6148bdc2302": 1798245314,
     "8a4e9608-ce8b-49b7-8abf-67ae536f0ded": 1794528308,
     "8a5da3a8-9d5d-4f5b-8bd3-fdfafdd0bc9b": 1797530710,
     "8a8235b9-0209-4902-835b-e388fcb5d70a": 1797476713,
@@ -5613,11 +5613,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "85ca86ef08f6a3fdeddf97a32f9e757650b7f58b"
+   "sha": "4ff7155c901ef8409f18fabfa842408ab0d45dc7"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798245017,
+   "last_ok": 1798245314,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
