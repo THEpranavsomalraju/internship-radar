@@ -2219,11 +2219,21 @@
    "key": "americo financial life and annuity|software development intern",
    "source": "simplify",
    "ts": 1798304713
+  },
+  {
+   "key": "ventrilo ai|software engineer intern",
+   "source": "speedyapply",
+   "ts": 1798306512
+  },
+  {
+   "key": "lockheed martin|software engineering intern",
+   "source": "speedyapply",
+   "ts": 1798306512
   }
  ],
  "last_heartbeat": "2026-12-26",
- "last_run": 1798306224,
- "push_count": 48,
+ "last_run": 1798306512,
+ "push_count": 50,
  "push_day": "2026-12-26",
  "runs": [
   1798220112,
@@ -2516,13 +2526,14 @@
   1798305315,
   1798305614,
   1798305913,
-  1798306224
+  1798306224,
+  1798306512
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798305920,
-   "last_ok": 1798306224,
+   "last_ok": 1798306512,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2552,7 +2563,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798306224,
+   "last_ok": 1798306512,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2571,7 +2582,7 @@
    }
   },
   "sas": {
-   "fail_count": 2630,
+   "fail_count": 2631,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798303514,
    "last_ok": 1797523533,
@@ -2598,7 +2609,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798306224,
+   "last_ok": 1798306512,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5898,11 +5909,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "bed6fbbe01e61ab1deb5f5e6bbecf078c12df0ce"
+   "sha": "65f0e31fd4cffe456822741d3fbebb24637af833"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798306224,
+   "last_ok": 1798306512,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
@@ -6023,6 +6034,10 @@
     "https://assurant.wd1.myworkdayjobs.com/en-US/external_limited_posting/job/Atlanta-GA/Summer-2027-Intern--Software-Engineering-Intern_R-115727": 1791918609,
     "https://astrolab.pinpointhq.com/en/postings/a32e9426-2a4e-434e-b7fd-a3fd63b1e005": 1793039708,
     "https://athene.wd5.myworkdayjobs.com/en-US/athene_careers/job/West-Des-Moines-Iowa/Software-Developer-Internship-_R255125": 1791846997,
+    "https://ats.rippling.com/apexanalytix-careers/jobs/101ae05c-1f3c-4d80-9f71-216aa078c164": 1798306512,
+    "https://ats.rippling.com/apexanalytix-careers/jobs/40e4727d-e132-4de0-89ba-b4fdbd5860a7": 1798306512,
+    "https://ats.rippling.com/apexanalytix-careers/jobs/c2519ae5-9e05-4182-a4ea-7c4cfae6840a": 1798306512,
+    "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a": 1798306512,
     "https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395": 1794948310,
     "https://ats.rippling.com/rippling/jobs/f9de04c3-e2c5-41f9-8e46-a0684707f89d": 1795813218,
     "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Lawrence-KS/Software-Engineering-Intern_9360": 1794866108,
@@ -6313,6 +6328,7 @@
     "https://explore.jobs.netflix.net/careers/job/790318904468": 1794425412,
     "https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/job/San-Jose/Software-Development-Engineer-Intern--San-Jose--CA-_RP1039076": 1791846997,
     "https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/job/Seattle/Software-Development-Engineer-Intern--Seattle--WA-_RP1039073": 1791846997,
+    "https://fireflyspace.wd115.myworkdayjobs.com/en-US/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491": 1798306512,
     "https://firstpremier.wd503.myworkdayjobs.com/en-US/equest/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557": 1796309716,
     "https://firstpremier.wd503.myworkdayjobs.com/en-US/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1": 1796309716,
     "https://fis.wd5.myworkdayjobs.com/en-US/searchjobs/job/US-FL-JAX-347/Intern--Software-Engineer--FIS-University-Program_JR0309512": 1791846997,
@@ -6584,8 +6600,10 @@
     "https://job-boards.greenhouse.io/gusto/jobs/8415853": 1796309716,
     "https://job-boards.greenhouse.io/haigroup/jobs/4409386009": 1791846997,
     "https://job-boards.greenhouse.io/hasbro/jobs/4439483009": 1791918609,
+    "https://job-boards.greenhouse.io/hearst/jobs/4466334009": 1798306512,
     "https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004": 1796870711,
     "https://job-boards.greenhouse.io/hexarmor/jobs/8206200003": 1794948310,
+    "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007": 1798306512,
     "https://job-boards.greenhouse.io/hpiq/jobs/6111955004": 1791846997,
     "https://job-boards.greenhouse.io/hpiq/jobs/6114781004": 1793992210,
     "https://job-boards.greenhouse.io/hpiq/jobs/6114890004": 1791846997,
@@ -6681,6 +6699,7 @@
     "https://job-boards.greenhouse.io/togetherai/jobs/5271149007": 1793123412,
     "https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690": 1796870711,
     "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004": 1793466611,
+    "https://job-boards.greenhouse.io/usafacts/jobs/4472154009": 1798306512,
     "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003": 1791846997,
     "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003?gh_jid=8010159003": 1797615314,
     "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003": 1794262210,
@@ -6702,8 +6721,10 @@
     "https://jobs.ashbyhq.com/Crusoe/07a8a6a9-975e-471c-ac31-b5aaa97f9af5": 1795119610,
     "https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8": 1794425412,
     "https://jobs.ashbyhq.com/REGENT/1da518a0-9030-48d1-a58c-15d1f88f0eaa": 1794339308,
+    "https://jobs.ashbyhq.com/Relling/fd72719f-24d6-4b1c-9e34-285d6a575e3e": 1798306512,
     "https://jobs.ashbyhq.com/Serval/d7fb089c-db8a-4877-a5f3-73a09e67f54b": 1794262210,
     "https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e": 1794262210,
+    "https://jobs.ashbyhq.com/Skyband%20Systems/1e68c6d9-c810-418d-9171-f2a23f013d06": 1798306512,
     "https://jobs.ashbyhq.com/StandInsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58": 1796309716,
     "https://jobs.ashbyhq.com/Strava/02999001-164a-45c2-a763-03dedf458f0c": 1795558511,
     "https://jobs.ashbyhq.com/Strava/0a1c94e3-c19c-47a4-9974-5cc86b74e3e9": 1795558511,
@@ -6753,6 +6774,7 @@
     "https://jobs.ashbyhq.com/cowboyspace/56d1d7e4-fa7e-4c25-aa8b-6828447fc64a": 1791846997,
     "https://jobs.ashbyhq.com/crusoe/07a8a6a9-975e-471c-ac31-b5aaa97f9af5": 1792688415,
     "https://jobs.ashbyhq.com/ctgt/f657c2f5-125e-42b6-a68a-646bbea3d155": 1791846997,
+    "https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5": 1798306512,
     "https://jobs.ashbyhq.com/cyvl/8bfc4116-b0bb-47f8-bca1-7069a37db328": 1791846997,
     "https://jobs.ashbyhq.com/dandy/d43558e9-8e51-4980-b00d-39275063f099": 1791846997,
     "https://jobs.ashbyhq.com/exa/a9e01521-66f1-481b-89da-ec01d4620f16": 1791846997,
@@ -6848,11 +6870,13 @@
     "https://jobs.ashbyhq.com/valon/b5a62c0c-823c-42dd-8cb5-e4b1455bcc64": 1791846997,
     "https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942": 1794598221,
     "https://jobs.ashbyhq.com/walrusfi/7dd09f17-cfff-48d8-8e4e-c3e016fe8cf5": 1792688415,
+    "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28": 1798306512,
     "https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab": 1795728015,
     "https://jobs.dayforcehcm.com/en-US/ibgllc/candidateportal/jobs/2135": 1791918609,
     "https://jobs.dayforcehcm.com/en-US/newcell/candidateportal/jobs/1528": 1791918609,
     "https://jobs.dayforcehcm.com/en-US/pcg/candidateportal/jobs/11345": 1795204510,
     "https://jobs.dayforcehcm.com/en-US/texasfarm/candidateportal/jobs/1400": 1791918609,
+    "https://jobs.dayforcehcm.com/en-US/twentysixd/esacareersite/jobs/10780": 1798306512,
     "https://jobs.dayforcehcm.com/en-US/woodmenlife/candidateportal/jobs/2855": 1791997216,
     "https://jobs.dayforcehcm.com/en-US/woodmenlife/candidateportal/jobs/2923": 1793821211,
     "https://jobs.dayforcehcm.com/en-US/woodmenlife/candidateportal/jobs/3007": 1796416812,
@@ -6880,6 +6904,7 @@
     "https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85": 1796309716,
     "https://jobs.lever.co/dynamiccatholic/603f082e-07c8-4b1c-ac09-8963c51229ad": 1795119610,
     "https://jobs.lever.co/dynamiccatholic/e94fa581-892c-4958-9515-0221f862ce57": 1795119610,
+    "https://jobs.lever.co/futo-org/7dd9877a-9009-408d-aa50-623cd5153f70": 1798306512,
     "https://jobs.lever.co/hermeus/555263f6-c5ec-4489-ab07-1aea546b70e7": 1795728015,
     "https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796": 1795728015,
     "https://jobs.lever.co/immuta/3c4cb235-6138-4a50-add2-666a5216427e": 1791846997,
@@ -6936,6 +6961,8 @@
     "https://jobs.smartrecruiters.com/ServiceNow/744000161209600-assoc-ai-engineering-cloud-security-automation-intern?oga=true": 1794598221,
     "https://jobs.smartrecruiters.com/ServiceNow/744000162827365-security-software-engineer-intern?oga=true": 1795477512,
     "https://jobs.smartrecruiters.com/Skyward1/744000147320799-software-engineer-intern?oga=true": 1791918609,
+    "https://jobs.smartrecruiters.com/Solidigm/744000164417609-ai-software-engineer-intern?oga=true": 1798306512,
+    "https://jobs.smartrecruiters.com/Solidigm/744000165085689-ai-software-engineer-intern?oga=true": 1798306512,
     "https://jobs.smartrecruiters.com/WellmarkInc/744000148915793-software-engineer-internship-user-experience-team-?oga=true": 1791997216,
     "https://jobs.smartrecruiters.com/WellmarkInc/744000150732768-software-engineer-internship-technology-healthcare-innovation?oga=true": 1791997216,
     "https://jobs.smartrecruiters.com/WellmarkInc/744000152679699-software-engineer-internship-metadata-enablement-team?oga=true": 1791997216,
@@ -7060,6 +7087,7 @@
     "https://lnw.wd5.myworkdayjobs.com/en-US/lightwonderexternalcareers/job/Las-Vegas-NV/Intern-Software-Engineering_R322982": 1792688415,
     "https://lnw.wd5.myworkdayjobs.com/en-US/lightwonderexternalcareers/job/Las-Vegas-NV/Software-Engineer---Intern_R323017": 1792688415,
     "https://lnw.wd5.myworkdayjobs.com/en-US/lightwonderexternalcareers/job/Reno-NV/Intern-Software-Engineering_R322885": 1793992210,
+    "https://lockheedmartin.eightfold.ai/careers/job/996477854794": 1798306512,
     "https://lockheedmartin.eightfold.ai/careers/job/996477971944": 1796588117,
     "https://lockheedmartin.eightfold.ai/careers/job/996477984584": 1795813218,
     "https://lockheedmartin.eightfold.ai/careers/job/996477988823": 1795813218,
@@ -7073,6 +7101,8 @@
     "https://lockheedmartin.eightfold.ai/careers/job/996478257928": 1797054011,
     "https://lockheedmartin.eightfold.ai/careers/job/996478289395": 1797054011,
     "https://lockheedmartin.eightfold.ai/careers/job/996478571656": 1797615314,
+    "https://lockheedmartin.eightfold.ai/careers/job/996478758564": 1798306512,
+    "https://lockheedmartin.eightfold.ai/careers/job/996478761923": 1798306512,
     "https://lplfinancial.wd1.myworkdayjobs.com/en-US/university/job/Fort-MillCharlotte/Summer-Intern-2027--Software-Engineer_R-052921": 1791918609,
     "https://lthc.wd1.myworkdayjobs.com/en-US/excellusbcbscareers/job/Rochester/College-Intern---Summer-2027---Mobile-Software-Engineering-Team_JR104025-3": 1791846997,
     "https://lthc.wd1.myworkdayjobs.com/en-US/excellusbcbscareers/job/Rochester/College-Intern---Summer-2027---Software-Testing-and-Automation_JR104024-2": 1791846997,
@@ -7172,6 +7202,7 @@
     "https://ninjaholdings.breezy.hr/p/23a015fea536-software-engineer-intern": 1791846997,
     "https://nordsonhcm.wd501.myworkdayjobs.com/en-US/nordsoncareers/job/USA---Minnesota---Minneapolis---5900-Golden-Hills-Drive/Software-Intern_REQ52945": 1791846997,
     "https://nordsonhcm.wd501.myworkdayjobs.com/en-US/nordsoncareers/job/USA---Rhode-Island---East-Providence/Intern--Software-Engineering-_REQ53006": 1791846997,
+    "https://nrel.wd5.myworkdayjobs.com/en-US/nlr/job/Golden-CO/Undergraduate-Graduate-Intern---Quantum-Embedding-for-Strongly-Correlated-Materials_R14629": 1798306512,
     "https://ntst.wd1.myworkdayjobs.com/en-US/careers/job/Overland-Park-KS/Cloud-Engineer-Future---Summer-2027-Internship-_R015668": 1791846997,
     "https://ntst.wd1.myworkdayjobs.com/en-US/careers/job/Overland-Park-KS/Software-Engineer-Intern--Summer-2027-Internship-_R015667": 1791846997,
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Operations-Intern--AI-Clouds---Summer-2027_JR2029119-1": 1794425412,
@@ -7200,6 +7231,7 @@
     "https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/oshkosh/job/Dodge-Center-Minnesota-United-States/Engineer-Intern---Software--Summer-2026-_R49786": 1791846997,
     "https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/oshkosh/job/Greenville-Wisconsin-United-States/Engineer-Intern---Software--Summer-2027-_R49745": 1794425412,
     "https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/oshkosh/job/San-Francisco-California-United-States/Software-Engineering-Intern_R49493": 1791846997,
+    "https://p3it.bamboohr.com/careers/37": 1798306512,
     "https://pacificlife.wd1.myworkdayjobs.com/en-US/pacificlifecareers/job/Newport-Beach-CA-700/Summer-2027-Software-Engineering-Internship_R17826": 1791846997,
     "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117": 1798052113,
     "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MI-Detroit/Software-Programmer-Intern_R0169773": 1795119610,
@@ -7463,6 +7495,7 @@
     "https://usfoods.wd1.myworkdayjobs.com/en-US/usfoodscareersexternal/job/Rosemont-IL/Intern---Software-Engineer--Legacy-Systems--Hybrid--Onsite---Remote-_R282106": 1791846997,
     "https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs/job/Troy-MI/Software-Engineer-Intern--Year-Round-_REQ2026081794": 1794678907,
     "https://valeris.wd108.myworkdayjobs.com/en-US/valeris/job/Louisville-KY/Software-Engineer-Intern_JR1044": 1795119610,
+    "https://ventrilo.rippling-ats.com/job/690576": 1798306512,
     "https://veradigm.wd12.myworkdayjobs.com/en-US/vr/job/Raleigh-NC/Software-Development-Intern_JR11267": 1797135018,
     "https://vermeer.wd5.myworkdayjobs.com/en-US/externalcareersite/job/Pella-Iowa-USA---Corporate-Office/IT-Software-Engineer-Internship-Summer-2027_REQ-22178": 1791846997,
     "https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464": 1796870711,
@@ -7508,6 +7541,7 @@
     "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=624270": 1795895411,
     "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77d4d61b-4b95-4899-a88f-59c566712325&jobId=575730": 1797699016,
     "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf1a92f4-16eb-4267-86ca-bc956024f426&jobId=565843": 1791846997,
+    "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d1bbed86-b8f3-4234-bd7b-d96e7853d0dc&jobId=597848": 1798306512,
     "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=585838": 1795558511,
     "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=586110": 1796416812,
     "https://www.akunacapital.com/careers/job/8018847/?gh_jid=8018847": 1791846997,
@@ -7595,7 +7629,7 @@
     "https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern": 1794598221,
     "https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI": 1794598221
    },
-   "sha": "2802b32ee2ba6fd112839b6566110cabba30f18c"
+   "sha": "654d104a70bd5b2882c0287874d79e15ef6d76b1"
   }
  },
  "started": 1791846997
