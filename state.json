@@ -2214,14 +2214,18 @@
    "key": "elmington|data analytics intern business intelligence",
    "source": "simplify",
    "ts": 1798302913
+  },
+  {
+   "key": "americo financial life and annuity|software development intern",
+   "source": "simplify",
+   "ts": 1798304713
   }
  ],
  "last_heartbeat": "2026-12-26",
- "last_run": 1798304419,
- "push_count": 47,
+ "last_run": 1798304713,
+ "push_count": 48,
  "push_day": "2026-12-26",
  "runs": [
-  1798218023,
   1798218318,
   1798218615,
   1798218914,
@@ -2513,13 +2517,14 @@
   1798303514,
   1798303816,
   1798304114,
-  1798304419
+  1798304419,
+  1798304713
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798284023,
-   "last_ok": 1798304419,
+   "last_ok": 1798304713,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2549,7 +2554,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798304419,
+   "last_ok": 1798304713,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2568,7 +2573,7 @@
    }
   },
   "sas": {
-   "fail_count": 2624,
+   "fail_count": 2625,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798303514,
    "last_ok": 1797523533,
@@ -2595,7 +2600,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798304419,
+   "last_ok": 1798304713,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3418,6 +3423,7 @@
     "43abf6b4-05c4-4720-bda6-aaf7db1a6c71": 1791846997,
     "43bd0e8c-ddb3-484b-a69b-e2cc6506260a": 1797611712,
     "43c4cc87-35f9-450e-8475-809343c44a05": 1797908712,
+    "43e033bf-59e6-4489-bdee-b67a792d4840": 1798304713,
     "44076521-67dd-416f-8928-86fbe0b496b9": 1791846997,
     "440a7b43-921e-4e0a-b2b8-0b66d1366483": 1791846997,
     "4450e57d-6850-4b61-b0f6-39350674e9d9": 1793066708,
@@ -5894,11 +5900,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "57ff8a30a8abcf155bb3adc78f31cc127f0c22fc"
+   "sha": "bed6fbbe01e61ab1deb5f5e6bbecf078c12df0ce"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798304419,
+   "last_ok": 1798304713,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
