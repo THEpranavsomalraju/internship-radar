@@ -1,26 +1,6 @@
 {
  "alerts": [
   {
-   "key": "centene|quality improvement undergraduate intern",
-   "source": "simplify",
-   "ts": 1797262512
-  },
-  {
-   "key": "freddie mac|software engineering and data intern",
-   "source": "simplify",
-   "ts": 1797262512
-  },
-  {
-   "key": "quest analytics|data engineer intern",
-   "source": "simplify",
-   "ts": 1797262512
-  },
-  {
-   "key": "medpace|data engineer intern",
-   "source": "simplify",
-   "ts": 1797262512
-  },
-  {
    "key": "lenovo|integrated marketing intern",
    "source": "lenovo",
    "ts": 1797265511
@@ -2219,14 +2199,18 @@
    "key": "applied technical services|agentic ai developer intern",
    "source": "simplify",
    "ts": 1798457714
+  },
+  {
+   "key": "icm|commercial analyst intern",
+   "source": "simplify",
+   "ts": 1798472125
   }
  ],
  "last_heartbeat": "2026-12-28",
- "last_run": 1798471818,
- "push_count": 3,
+ "last_run": 1798472125,
+ "push_count": 4,
  "push_day": "2026-12-28",
  "runs": [
-  1798385713,
   1798386015,
   1798386316,
   1798386613,
@@ -2516,13 +2500,14 @@
   1798470915,
   1798471216,
   1798471514,
-  1798471818
+  1798471818,
+  1798472125
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798458322,
-   "last_ok": 1798471818,
+   "last_ok": 1798472125,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2552,7 +2537,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798471818,
+   "last_ok": 1798472125,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2571,7 +2556,7 @@
    }
   },
   "sas": {
-   "fail_count": 3189,
+   "fail_count": 3190,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798390215,
    "last_ok": 1797523533,
@@ -2598,7 +2583,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798471818,
+   "last_ok": 1798472125,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3266,6 +3251,7 @@
     "366274e0-e64f-4640-aa6c-e415b2b75d05": 1797267910,
     "367919b2-9f9f-4104-a7e7-811ae0b98c01": 1791846997,
     "3686f5c7-2317-4936-bc43-f0fa9697c64d": 1793748908,
+    "368b8a91-466d-4fd5-a584-97463b771ca3": 1798472125,
     "36ca9c42-5715-4e50-acfe-f95b266ced75": 1791846997,
     "36ded0a7-bb49-4395-ad3a-32a1fa86b8b2": 1791846997,
     "36e1c66a-1cae-4b36-b414-d74b38a44a7f": 1791846997,
@@ -4865,6 +4851,7 @@
     "b251ec7b-f829-40c1-81e0-97f54d07609a": 1796083510,
     "b27347a8-1623-4004-9e22-bb313e6550af": 1795161909,
     "b29f7462-630f-4a75-8dca-924bcd83bd11": 1791846997,
+    "b2d4d970-a4cc-4a54-a0e4-24b46286e6ae": 1798472125,
     "b2e84c57-98b1-4ca5-8c5e-4be0368bca64": 1792105509,
     "b2f1fe9d-fc42-40d8-9d37-4d7457195c8d": 1793412316,
     "b31743bd-7fcf-42a4-aca1-0e6146dfb105": 1791846997,
@@ -5554,6 +5541,7 @@
     "e5217e17-90e2-41dc-82d1-4ece15675868": 1797624637,
     "e5307ac6-20bb-4dc4-b8f0-1763ebe0d0b3": 1791846997,
     "e5525848-530e-40a2-aaef-750613a40730": 1791846997,
+    "e557afc8-009d-464e-a765-a92b4a72e18a": 1798472125,
     "e55a7700-5c93-43ed-a30e-6398ef65a328": 1791846997,
     "e56fc6cf-2283-4163-bd37-3a76a7894bb5": 1793140508,
     "e575bfa5-7d0b-442d-9faf-8f9c5c8cdc1a": 1797303912,
@@ -5925,11 +5913,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "8549fc98cc65b13681e7522193944f10f43d9e4b"
+   "sha": "e30c6413727070d2a4a733689a872570e4deeaab"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798471818,
+   "last_ok": 1798472125,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
