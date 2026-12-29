@@ -1,46 +1,6 @@
 {
  "alerts": [
   {
-   "key": "metropolitan transportation authority|open data engineer intern",
-   "source": "simplify",
-   "ts": 1797366911
-  },
-  {
-   "key": "corcept therapeutics|data science engineering intern market planning operations",
-   "source": "simplify",
-   "ts": 1797366911
-  },
-  {
-   "key": "crowdstrike|rev ops launch intern",
-   "source": "simplify",
-   "ts": 1797366911
-  },
-  {
-   "key": "air space intelligence|software engineer intern",
-   "source": "simplify",
-   "ts": 1797366911
-  },
-  {
-   "key": "abbvie|global patient safety advanced capabilities ai acceleration intern",
-   "source": "simplify",
-   "ts": 1797366911
-  },
-  {
-   "key": "general dynamics information technology|technical intern",
-   "source": "simplify",
-   "ts": 1797366911
-  },
-  {
-   "key": "caci|application developer intern",
-   "source": "simplify",
-   "ts": 1797366911
-  },
-  {
-   "key": "tesla|software engineer intern si infrastructure",
-   "source": "simplify",
-   "ts": 1797366911
-  },
-  {
    "key": "ralliant|ai product quality innovation intern",
    "source": "simplify",
    "ts": 1797379508
@@ -2214,11 +2174,21 @@
    "key": "qualcomm|government technologies machine learning ai engineer intern multiple teams",
    "source": "simplify",
    "ts": 1798574715
+  },
+  {
+   "key": "caresource|internship quality and performance outcomes",
+   "source": "simplify",
+   "ts": 1798576513
+  },
+  {
+   "key": "sharp electronics|ai automation intern",
+   "source": "simplify",
+   "ts": 1798576513
   }
  ],
  "last_heartbeat": "2026-12-29",
- "last_run": 1798576219,
- "push_count": 7,
+ "last_run": 1798576513,
+ "push_count": 9,
  "push_day": "2026-12-29",
  "runs": [
   1798490114,
@@ -2507,13 +2477,14 @@
   1798575316,
   1798575616,
   1798575915,
-  1798576219
+  1798576219,
+  1798576513
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798566921,
-   "last_ok": 1798576219,
+   "last_ok": 1798576513,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2543,7 +2514,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798576219,
+   "last_ok": 1798576513,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2562,7 +2533,7 @@
    }
   },
   "sas": {
-   "fail_count": 3537,
+   "fail_count": 3538,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798563622,
    "last_ok": 1797523533,
@@ -2589,7 +2560,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798576219,
+   "last_ok": 1798576513,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3312,6 +3283,7 @@
     "3ac201b9-c986-40a8-ad3b-b9749cea91c8": 1791846997,
     "3ae54954-c218-444e-aaec-8d2b4da82e49": 1791846997,
     "3ae9bc6e-d495-495e-8e13-65d584c347f6": 1791846997,
+    "3aff9e7e-9ff3-4aa0-acfa-72564da20a3d": 1798576513,
     "3affcaac-d7f9-45d1-8139-19defc762e13": 1793412316,
     "3b263339-ab18-4363-b881-4222882cc14b": 1791846997,
     "3b44efc2-7d58-43bc-a375-21f4344932d3": 1791846997,
@@ -5027,6 +4999,7 @@
     "bafe3732-d178-4e2d-bf6c-1ddf689474fe": 1791846997,
     "bb1a4a31-3d4f-474b-8718-fca0e46439d1": 1791846997,
     "bb2f8b27-d8ac-4010-844d-cd271e47879e": 1791846997,
+    "bb4ef25b-c750-4105-b31a-d7fdde364ed7": 1798576513,
     "bb5c00e9-57e3-48fd-8113-a2d429c4d05c": 1795480511,
     "bb6a3336-da15-4b50-b989-9e84766d0e86": 1791846997,
     "bb8a4664-4f0f-425c-bdb0-8c200228a024": 1791846997,
@@ -5980,11 +5953,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "fe90ff56aafb402b6d14cb963d3bf0ac1402e7cb"
+   "sha": "18089afd50334b5af4e83f355dda666db7856198"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798576219,
+   "last_ok": 1798576513,
    "seeded": true,
    "seen": {
     "http://codal.jobs?gh_jid=5520773008": 1798573825,
