@@ -2179,15 +2179,18 @@
    "key": "cologix|data center ai and software development intern",
    "source": "simplify",
    "ts": 1798509930
+  },
+  {
+   "key": "jack henry|ai platform support engineer intern",
+   "source": "simplify",
+   "ts": 1798562113
   }
  ],
  "last_heartbeat": "2026-12-29",
- "last_run": 1798561820,
- "push_count": 1,
+ "last_run": 1798562113,
+ "push_count": 2,
  "push_day": "2026-12-29",
  "runs": [
-  1798475421,
-  1798475712,
   1798476013,
   1798476314,
   1798476613,
@@ -2473,13 +2476,14 @@
   1798560917,
   1798561231,
   1798561512,
-  1798561820
+  1798561820,
+  1798562113
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798545320,
-   "last_ok": 1798561820,
+   "last_ok": 1798562113,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2509,7 +2513,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798561820,
+   "last_ok": 1798562113,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2528,7 +2532,7 @@
    }
   },
   "sas": {
-   "fail_count": 3489,
+   "fail_count": 3490,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798476915,
    "last_ok": 1797523533,
@@ -2555,7 +2559,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798561820,
+   "last_ok": 1798562113,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5014,6 +5018,7 @@
     "bd33ada7-01d7-4b42-afd3-dbfd56e9010e": 1795161909,
     "bd516886-5b53-42ad-9c59-b4a473b1ab77": 1798302913,
     "bd56bba8-0e52-4875-842d-95672f25f4b6": 1797563113,
+    "bd5b03cb-9c5e-44be-88d9-cb1a8be7d0c7": 1798562113,
     "bd5bcba3-bc5c-484a-a92c-e9c440439f68": 1796774710,
     "bd6ec78b-2eac-4b39-9630-8f19dde11f7b": 1797366911,
     "bd7ada29-f71e-424e-8370-4d26909b6805": 1797642313,
@@ -5940,11 +5945,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "16b08acb636607bbe12409e9d049d1f1c19d5fd9"
+   "sha": "fc83ef70e684ff3820a4b0cec5cc02c66a553fd2"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798561820,
+   "last_ok": 1798562113,
    "seeded": true,
    "seen": {
     "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Software-Development-Summer-Intern_R0019771": 1791846997,
