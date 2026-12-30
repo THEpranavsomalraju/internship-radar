@@ -1,26 +1,6 @@
 {
  "alerts": [
   {
-   "key": "collaborative robotics|swe intern autonomy",
-   "source": "speedyapply",
-   "ts": 1797454820
-  },
-  {
-   "key": "collaborative robotics|swe intern agentic robotics graduate",
-   "source": "speedyapply",
-   "ts": 1797454820
-  },
-  {
-   "key": "collaborative robotics|swe intern agentic robotics rising senior undergraduate",
-   "source": "speedyapply",
-   "ts": 1797454820
-  },
-  {
-   "key": "collaborative robotics|swe intern autonomy rising senior",
-   "source": "speedyapply",
-   "ts": 1797454820
-  },
-  {
    "key": "schneider electric|software engineer intern",
    "source": "simplify",
    "ts": 1797464115
@@ -2157,12 +2137,10 @@
   }
  ],
  "last_heartbeat": "2026-12-30",
- "last_run": 1798664112,
+ "last_run": 1798664421,
  "push_count": 23,
  "push_day": "2026-12-30",
  "runs": [
-  1798577712,
-  1798578020,
   1798578314,
   1798578630,
   1798578913,
@@ -2452,13 +2430,14 @@
   1798663216,
   1798663522,
   1798663815,
-  1798664112
+  1798664112,
+  1798664421
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798653921,
-   "last_ok": 1798664112,
+   "last_ok": 1798664421,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2488,7 +2467,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798664112,
+   "last_ok": 1798664421,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2507,7 +2486,7 @@
    }
   },
   "sas": {
-   "fail_count": 3833,
+   "fail_count": 3834,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798650328,
    "last_ok": 1797523533,
@@ -2534,7 +2513,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798664112,
+   "last_ok": 1798664421,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5954,7 +5933,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798664112,
+   "last_ok": 1798664421,
    "seeded": true,
    "seen": {
     "http://codal.jobs?gh_jid=5520773008": 1798573825,
