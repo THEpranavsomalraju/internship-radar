@@ -1,26 +1,6 @@
 {
  "alerts": [
   {
-   "key": "asml|diagnostics and data intelligence intern diagnostics and data intelligence",
-   "source": "simplify",
-   "ts": 1797388509
-  },
-  {
-   "key": "collaborative robotics|ai research engineer intern",
-   "source": "simplify",
-   "ts": 1797388509
-  },
-  {
-   "key": "collaborative robotics|software engineer intern rising senior undergraduate agentic robotics",
-   "source": "simplify",
-   "ts": 1797388509
-  },
-  {
-   "key": "collaborative robotics|software engineer intern autonomy",
-   "source": "simplify",
-   "ts": 1797388509
-  },
-  {
    "key": "nvidia|developer relations intern physical ai",
    "source": "speedyapply",
    "ts": 1797400209
@@ -2182,11 +2162,10 @@
   }
  ],
  "last_heartbeat": "2026-12-29",
- "last_run": 1798597816,
+ "last_run": 1798598111,
  "push_count": 11,
  "push_day": "2026-12-29",
  "runs": [
-  1798511418,
   1798511713,
   1798512016,
   1798512314,
@@ -2475,13 +2454,14 @@
   1798596913,
   1798597215,
   1798597513,
-  1798597816
+  1798597816,
+  1798598111
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798588531,
-   "last_ok": 1798597816,
+   "last_ok": 1798598111,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2511,7 +2491,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798597816,
+   "last_ok": 1798598111,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2530,7 +2510,7 @@
    }
   },
   "sas": {
-   "fail_count": 3610,
+   "fail_count": 3611,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798563622,
    "last_ok": 1797523533,
@@ -2557,7 +2537,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798597816,
+   "last_ok": 1798598111,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5954,11 +5934,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "f74adad10941da6539a72a6cb11541eb6fb78818"
+   "sha": "e731bba93c1633ec2d0b2f05646d60ca0bb405f6"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798597816,
+   "last_ok": 1798598111,
    "seeded": true,
    "seen": {
     "http://codal.jobs?gh_jid=5520773008": 1798573825,
