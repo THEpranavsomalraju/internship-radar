@@ -1,36 +1,6 @@
 {
  "alerts": [
   {
-   "key": "alexion|statistical programming intern",
-   "source": "simplify",
-   "ts": 1797453310
-  },
-  {
-   "key": "port authority ny nj|intern data analytics digital products",
-   "source": "simplify",
-   "ts": 1797453310
-  },
-  {
-   "key": "tiktok|software engineer intern video on demand algorithm",
-   "source": "simplify",
-   "ts": 1797453310
-  },
-  {
-   "key": "the wonderful company|corporate social responsibility intern health and wellness data and analytics",
-   "source": "simplify",
-   "ts": 1797453310
-  },
-  {
-   "key": "coserv|gis real estate intern",
-   "source": "simplify",
-   "ts": 1797453310
-  },
-  {
-   "key": "barracuda networks|data engineer intern",
-   "source": "simplify",
-   "ts": 1797453310
-  },
-  {
    "key": "collaborative robotics|swe intern autonomy",
    "source": "speedyapply",
    "ts": 1797454820
@@ -2187,7 +2157,7 @@
   }
  ],
  "last_heartbeat": "2026-12-30",
- "last_run": 1798662620,
+ "last_run": 1798662913,
  "push_count": 23,
  "push_day": "2026-12-30",
  "runs": [
@@ -2481,13 +2451,14 @@
   1798661713,
   1798662014,
   1798662312,
-  1798662620
+  1798662620,
+  1798662913
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798653921,
-   "last_ok": 1798662620,
+   "last_ok": 1798662913,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2517,7 +2488,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798662620,
+   "last_ok": 1798662913,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2536,7 +2507,7 @@
    }
   },
   "sas": {
-   "fail_count": 3828,
+   "fail_count": 3829,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798650328,
    "last_ok": 1797523533,
@@ -2563,7 +2534,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798662620,
+   "last_ok": 1798662913,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5979,11 +5950,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "51c262f66de05fa3f22020954f058da1bdfc761c"
+   "sha": "85480db11a76d99a06b151fb8736900646247d83"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798662620,
+   "last_ok": 1798662913,
    "seeded": true,
    "seen": {
     "http://codal.jobs?gh_jid=5520773008": 1798573825,
