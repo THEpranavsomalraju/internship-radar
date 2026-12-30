@@ -2149,14 +2149,33 @@
    "key": "green bay packaging|data analytics intern",
    "source": "simplify",
    "ts": 1798650328
+  },
+  {
+   "key": "nvidia|developer relations manager intern csp team",
+   "source": "speedyapply",
+   "ts": 1798658414
+  },
+  {
+   "key": "forj medical|design software engineering intern",
+   "source": "speedyapply",
+   "ts": 1798658414
+  },
+  {
+   "key": "forj medical|software engineering intern",
+   "source": "speedyapply",
+   "ts": 1798658414
+  },
+  {
+   "key": "woven by toyota|software engineer tooling internship",
+   "source": "speedyapply",
+   "ts": 1798658414
   }
  ],
  "last_heartbeat": "2026-12-30",
- "last_run": 1798658116,
- "push_count": 14,
+ "last_run": 1798658414,
+ "push_count": 18,
  "push_day": "2026-12-30",
  "runs": [
-  1798571716,
   1798572016,
   1798572330,
   1798572616,
@@ -2447,13 +2466,14 @@
   1798657223,
   1798657513,
   1798657814,
-  1798658116
+  1798658116,
+  1798658414
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798653921,
-   "last_ok": 1798658116,
+   "last_ok": 1798658414,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2483,7 +2503,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798658116,
+   "last_ok": 1798658414,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2502,7 +2522,7 @@
    }
   },
   "sas": {
-   "fail_count": 3813,
+   "fail_count": 3814,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798650328,
    "last_ok": 1797523533,
@@ -2529,7 +2549,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798658116,
+   "last_ok": 1798658414,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5944,7 +5964,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798658116,
+   "last_ok": 1798658414,
    "seeded": true,
    "seen": {
     "http://codal.jobs?gh_jid=5520773008": 1798573825,
@@ -6329,6 +6349,7 @@
     "https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1": 1795119610,
     "https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112593": 1795119610,
     "https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335": 1798052113,
+    "https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572": 1798658414,
     "https://cox.wd1.myworkdayjobs.com/en-US/cox_external_career_site_1/job/Atlanta-GA/Software-Engineering-Intern---Summer-2027--Atlanta--GA-_R202682166": 1791846997,
     "https://cox.wd1.myworkdayjobs.com/en-US/cox_external_career_site_1/job/Austin-TX/Software-Engineering-Intern---Summer-2027--Austin--TX-_R202682168": 1791846997,
     "https://cox.wd1.myworkdayjobs.com/en-US/cox_external_career_site_1/job/Burlington-VT/Software-Engineering-Intern---Summer-2027--Burlington--VT-_R202682172-1": 1791846997,
@@ -6923,6 +6944,8 @@
     "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28": 1798306512,
     "https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab": 1795728015,
     "https://jobs.dayforcehcm.com/en-US/ibgllc/candidateportal/jobs/2135": 1791918609,
+    "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073": 1798658414,
+    "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085": 1798658414,
     "https://jobs.dayforcehcm.com/en-US/newcell/candidateportal/jobs/1528": 1791918609,
     "https://jobs.dayforcehcm.com/en-US/pcg/candidateportal/jobs/11345": 1795204510,
     "https://jobs.dayforcehcm.com/en-US/texasfarm/candidateportal/jobs/1400": 1791918609,
@@ -6949,6 +6972,7 @@
     "https://jobs.jobvite.com/tylertech/job/ouQXAfwB": 1798394429,
     "https://jobs.lever.co/BestEgg/c29a9c21-d939-4a5a-82fd-4b1440d71392": 1795728015,
     "https://jobs.lever.co/CesiumAstro/d406d2ed-cc05-4346-90ea-b13dfa07e411": 1794948310,
+    "https://jobs.lever.co/SimbeRobotics/d91f42b9-50b8-4b5f-8daf-00281d7dd61c": 1798658414,
     "https://jobs.lever.co/Xpansiv%20/08b36c40-254b-4579-b2f2-19463e6ed2c3": 1798573825,
     "https://jobs.lever.co/acronaviation/17b5f12d-f590-432d-a421-d6f90274ae9a": 1791918609,
     "https://jobs.lever.co/acronaviation/19dbac7d-b4fb-4d21-9247-dc610bf55fed": 1791846997,
@@ -6992,6 +7016,7 @@
     "https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2": 1795728015,
     "https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7": 1795728015,
     "https://jobs.lever.co/viget/b18cc87d-fca2-485a-a0f2-ad6197db63f2": 1791846997,
+    "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296": 1798658414,
     "https://jobs.lever.co/xcimer/fee9965c-8040-4614-8fd1-10bddfe3b911": 1791846997,
     "https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877": 1793992210,
     "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520": 1793992210,
@@ -7189,6 +7214,8 @@
     "https://mfs.wd1.myworkdayjobs.com/en-US/mfs-careers/job/Boston/Summer-2027-Software-Engineer-Intern--June---August-_MFS-231983": 1791846997,
     "https://mfs.wd1.myworkdayjobs.com/en-US/mfs-careers/job/Boston/Summer-2027-Software-Engineer-Intern--June---August-_MFS-231984": 1791846997,
     "https://mfs.wd1.myworkdayjobs.com/en-US/mfs-careers/job/Boston/Summer-2027-Software-Engineer-Intern--June---August-_MFS-231985": 1791846997,
+    "https://michaels.wd5.myworkdayjobs.com/en-US/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Digital-eCommerce-Engineering_R00328727": 1798658414,
+    "https://michaels.wd5.myworkdayjobs.com/en-US/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Software-Engineering_R00328731": 1798658414,
     "https://micron.wd1.myworkdayjobs.com/en-US/external/job/Boise-ID---Main-Site/Intern---IT-Software-Engineer_JR111582": 1794598221,
     "https://micron.wd1.myworkdayjobs.com/en-US/external/job/Boise-ID---Main-Site/Intern---IT-Software-Engineer_JR113941": 1791846997,
     "https://micron.wd1.myworkdayjobs.com/en-US/external/job/Boise-ID---Main-Site/Intern---Product-Yield-Software-Engineer_JR115864": 1793211310,
@@ -7266,6 +7293,7 @@
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Operations-Intern--AI-Clouds---Summer-2027_JR2029119-1": 1794425412,
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794": 1796309716,
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603": 1797400209,
+    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048": 1798658414,
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332": 1796309716,
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178": 1795728015,
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NVIDIA-2027-Ignite-Internships--Software-Engineering_JR2026958": 1791846997,
@@ -7700,7 +7728,7 @@
     "https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI": 1794598221,
     "https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI-Summer-2027": 1798573825
    },
-   "sha": "1768108d88f4dead70fc07ef4e8bfee5ab963def"
+   "sha": "8359c77980d0975e4e50f92e3416f18e2949be96"
   }
  },
  "started": 1791846997
