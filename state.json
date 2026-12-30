@@ -1,16 +1,6 @@
 {
  "alerts": [
   {
-   "key": "salesforce|finance intern finance operations associate",
-   "source": "simplify",
-   "ts": 1797451513
-  },
-  {
-   "key": "amtrak|system engineer intern",
-   "source": "simplify",
-   "ts": 1797451513
-  },
-  {
    "key": "alexion|statistical programming intern",
    "source": "simplify",
    "ts": 1797453310
@@ -2169,15 +2159,38 @@
    "key": "woven by toyota|software engineer tooling internship",
    "source": "speedyapply",
    "ts": 1798658414
+  },
+  {
+   "key": "rocket lab|information systems intern",
+   "source": "simplify",
+   "ts": 1798661124
+  },
+  {
+   "key": "haemonetics|service org analytics intern",
+   "source": "simplify",
+   "ts": 1798661124
+  },
+  {
+   "key": "haemonetics|software development intern r d",
+   "source": "simplify",
+   "ts": 1798661124
+  },
+  {
+   "key": "terac|engineering intern",
+   "source": "simplify",
+   "ts": 1798661124
+  },
+  {
+   "key": "united airlines|digital technology intern",
+   "source": "simplify",
+   "ts": 1798661124
   }
  ],
  "last_heartbeat": "2026-12-30",
- "last_run": 1798660819,
- "push_count": 18,
+ "last_run": 1798661124,
+ "push_count": 23,
  "push_day": "2026-12-30",
  "runs": [
-  1798574434,
-  1798574715,
   1798575016,
   1798575316,
   1798575616,
@@ -2467,13 +2480,14 @@
   1798659913,
   1798660215,
   1798660513,
-  1798660819
+  1798660819,
+  1798661124
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798653921,
-   "last_ok": 1798660819,
+   "last_ok": 1798661124,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2503,7 +2517,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798660819,
+   "last_ok": 1798661124,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2522,7 +2536,7 @@
    }
   },
   "sas": {
-   "fail_count": 3822,
+   "fail_count": 3823,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798650328,
    "last_ok": 1797523533,
@@ -2549,7 +2563,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798660819,
+   "last_ok": 1798661124,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2609,6 +2623,7 @@
     "03dcc6a0-7074-41ed-b801-a60f6116f591": 1793664309,
     "03ddbf84-5e23-46af-b5c3-428a7ef7f009": 1791846997,
     "0421e841-beed-4315-83cf-cbc7ffc68617": 1791846997,
+    "042429df-22ed-4bf4-b86e-05716343d4da": 1798661124,
     "044ee2f0-a8b5-474b-9c1d-bbb5611214d7": 1793867708,
     "046091a9-a6ce-44b7-9a9f-151534102afe": 1793403308,
     "048f06f7-cfb7-4d36-a4ed-f717dd172112": 1797453310,
@@ -2948,6 +2963,7 @@
     "1f4532b7-e752-421a-b3d7-e6730be2f4c4": 1796774710,
     "1f65e1dc-4f67-432b-822e-9d4bf09cfc3d": 1791846997,
     "1f6994e4-cfef-43ec-baf8-45318248d228": 1798216512,
+    "1f76928c-8344-4410-8498-51a5499ebdc8": 1798661124,
     "1f80afa8-c775-4da7-b930-bcb71e621fad": 1792710308,
     "1f848145-7080-4e90-93d2-c9aa90a18448": 1798590928,
     "1f8a0413-c78d-4d89-a614-ceba126efdf8": 1791846997,
@@ -3890,6 +3906,7 @@
     "6a4e45f8-1b33-43c4-ad0c-eff30becd150": 1791846997,
     "6a52bbeb-8e4d-4bdc-a47d-146909ee1af7": 1792019108,
     "6a77ab97-fc80-4343-a702-94ab9a23dbb4": 1797995113,
+    "6a96df0e-b3b0-4c7e-b470-38a718ba4430": 1798661124,
     "6aa170bf-e222-48a6-9347-463d48fbd362": 1796254511,
     "6aab9099-e210-40cb-8088-d27b253dd0a7": 1791846997,
     "6ac2e364-495e-444e-af86-7251d6903028": 1798630514,
@@ -3955,6 +3972,7 @@
     "6ee86cce-994f-4bd6-84a4-30d100dce5fc": 1796342711,
     "6ef197b4-1ae6-4a42-a81e-80e6283959fd": 1791846997,
     "6eff9788-f38e-4357-8646-cd6f5984f3cb": 1796862918,
+    "6f0465f0-0bc4-4bd3-8f02-993c3d0d6c34": 1798661124,
     "6f069745-31e1-45f2-af36-bde65c0a7d96": 1798313721,
     "6f0ac1d2-020c-4403-bbe7-85b5e31d912d": 1791846997,
     "6f0dbd5a-a41a-4a05-a5f4-7fa193dbc2ab": 1791846997,
@@ -5433,6 +5451,7 @@
     "d9bfb3b7-c504-48ac-8f1e-adf618a567f2": 1796168111,
     "d9dfbdc8-c094-4676-99ce-4f1cb9346b62": 1791846997,
     "da019f62-73d5-4a2c-8601-9b62b96f300c": 1791846997,
+    "da164d6b-0ed9-42d4-8706-fc43682a44ae": 1798661124,
     "da18a6f1-1675-4ee9-addf-e819685c6b7e": 1794614708,
     "da1c2712-58ba-46d1-8cea-127f9a2b00d7": 1791846997,
     "da454250-765f-4b44-b25d-f4f5492cb3ec": 1792105509,
@@ -5960,11 +5979,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "798453d7eb1f4bb46643ea1b97dd63748f7cef9b"
+   "sha": "51c262f66de05fa3f22020954f058da1bdfc761c"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798660819,
+   "last_ok": 1798661124,
    "seeded": true,
    "seen": {
     "http://codal.jobs?gh_jid=5520773008": 1798573825,
