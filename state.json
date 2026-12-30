@@ -1,11 +1,6 @@
 {
  "alerts": [
   {
-   "key": "ralliant|ai product quality innovation intern",
-   "source": "simplify",
-   "ts": 1797379508
-  },
-  {
    "key": "wps health solutions|data analyst intern",
    "source": "simplify",
    "ts": 1797383118
@@ -2184,14 +2179,18 @@
    "key": "sharp electronics|ai automation intern",
    "source": "simplify",
    "ts": 1798576513
+  },
+  {
+   "key": "loop|ai software engineer intern",
+   "source": "simplify",
+   "ts": 1798589117
   }
  ],
  "last_heartbeat": "2026-12-29",
- "last_run": 1798588828,
- "push_count": 9,
+ "last_run": 1798589117,
+ "push_count": 10,
  "push_day": "2026-12-29",
  "runs": [
-  1798502713,
   1798503015,
   1798503314,
   1798503913,
@@ -2478,13 +2477,14 @@
   1798587931,
   1798588214,
   1798588523,
-  1798588828
+  1798588828,
+  1798589117
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798588531,
-   "last_ok": 1798588828,
+   "last_ok": 1798589117,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2514,7 +2514,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798588828,
+   "last_ok": 1798589117,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2533,7 +2533,7 @@
    }
   },
   "sas": {
-   "fail_count": 3580,
+   "fail_count": 3581,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798563622,
    "last_ok": 1797523533,
@@ -2560,7 +2560,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798588828,
+   "last_ok": 1798589117,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3568,6 +3568,7 @@
     "5171a739-acb4-4c4f-a86a-278d4ad1bcd6": 1791846997,
     "5182ae3f-a0b7-4e07-80fd-25a69767ee5d": 1791846997,
     "518a4697-aed0-4da3-a3ec-bfdd79e73a9a": 1793316908,
+    "51938c01-bb4a-46d7-b661-d22f52c46fac": 1798589117,
     "519dc640-aa79-40bf-9493-b8933be99d27": 1797971714,
     "51a08e1f-0ee9-40d9-b528-55a2a522758d": 1796862918,
     "51d48261-01f8-4ec1-86ff-726615139a8c": 1797636912,
@@ -4256,6 +4257,7 @@
     "84ac8ab7-abcc-40b8-a4f6-f5d5125165dc": 1794366213,
     "84b43ef9-4cf8-4353-9a11-2577b1557a34": 1795651515,
     "84cc2b26-b1b3-4d2b-b9c5-6358d90c3cf1": 1793239509,
+    "84e43da4-4b41-45f2-ae89-fb478ecfd250": 1798589117,
     "85155421-9a12-4395-b6f9-1c6406a235a3": 1797275110,
     "85280965-7125-463a-a884-99a9b4d568fb": 1791846997,
     "85296cc2-e177-4e6b-a942-962f6643c9b5": 1793748908,
@@ -5931,6 +5933,7 @@
     "fe78548c-a1e1-4fcb-a85c-b5c7a51f9274": 1795161909,
     "fe8d2783-4265-46f3-bf32-0172e2ddfe65": 1793867708,
     "fe8fd0a0-0ded-47c1-8bba-8ac16fdd2926": 1791846997,
+    "fe95613c-1e1a-496e-83b3-fd9f7fae2de6": 1798589117,
     "feb00904-55ab-4b9b-9b5c-7fc84f1dd85a": 1796686511,
     "feb14d7c-0983-4d3c-84e7-6384ed0ae783": 1791846997,
     "fec9533c-b5cc-4a22-b148-01e36f9516d4": 1791846997,
@@ -5953,11 +5956,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "a63ef4cb0578000c4f790a0b88d781ba55b078e4"
+   "sha": "39092686c980d770c4ae4334787f33263af7193b"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798588828,
+   "last_ok": 1798589117,
    "seeded": true,
    "seen": {
     "http://codal.jobs?gh_jid=5520773008": 1798573825,
