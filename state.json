@@ -1,11 +1,6 @@
 {
  "alerts": [
   {
-   "key": "hud|research engineer intern",
-   "source": "simplify",
-   "ts": 1797420908
-  },
-  {
    "key": "caresource|ai healthcare operations intern",
    "source": "simplify",
    "ts": 1797437109
@@ -2114,14 +2109,68 @@
    "key": "imerys|engineering intern",
    "source": "simplify",
    "ts": 1798590928
+  },
+  {
+   "key": "dc water|engineering and technical services planning intern multiple teams",
+   "source": "simplify",
+   "ts": 1798630514
+  },
+  {
+   "key": "dc water|intern lfdc inventory data",
+   "source": "simplify",
+   "ts": 1798630514
+  },
+  {
+   "key": "dc water|intern it data and analytics",
+   "source": "simplify",
+   "ts": 1798630514
+  },
+  {
+   "key": "dc water|intern project management information systems analyst",
+   "source": "simplify",
+   "ts": 1798630514
+  },
+  {
+   "key": "dc water|water infrastructure intern",
+   "source": "simplify",
+   "ts": 1798630514
+  },
+  {
+   "key": "dc water|intern innovation",
+   "source": "simplify",
+   "ts": 1798630514
+  },
+  {
+   "key": "dc water|intern pumping data analytics",
+   "source": "simplify",
+   "ts": 1798630514
+  },
+  {
+   "key": "dc water|intern operations asset management",
+   "source": "simplify",
+   "ts": 1798630514
+  },
+  {
+   "key": "dc water|gis intern gis",
+   "source": "simplify",
+   "ts": 1798630514
+  },
+  {
+   "key": "dc water|water infrastructure intern water infrastructure",
+   "source": "simplify",
+   "ts": 1798630514
+  },
+  {
+   "key": "dc water|facilities asset data analytics intern",
+   "source": "simplify",
+   "ts": 1798630514
   }
  ],
  "last_heartbeat": "2026-12-29",
- "last_run": 1798630218,
- "push_count": 0,
+ "last_run": 1798630514,
+ "push_count": 11,
  "push_day": "2026-12-30",
  "runs": [
-  1798544113,
   1798544414,
   1798544715,
   1798545015,
@@ -2412,13 +2461,14 @@
   1798629315,
   1798629614,
   1798629913,
-  1798630218
+  1798630218,
+  1798630514
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798610429,
-   "last_ok": 1798630218,
+   "last_ok": 1798630514,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2448,7 +2498,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798630218,
+   "last_ok": 1798630514,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2467,7 +2517,7 @@
    }
   },
   "sas": {
-   "fail_count": 3720,
+   "fail_count": 3721,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798563622,
    "last_ok": 1797523533,
@@ -2494,7 +2544,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798630218,
+   "last_ok": 1798630514,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3076,6 +3126,7 @@
     "2e8bb17d-0726-4482-af62-5f868bede92c": 1791846997,
     "2eb3705f-a33e-4d5b-878b-0b1bd882c4bc": 1797968112,
     "2eb8f69c-6ffc-48aa-b698-e8a3431fd625": 1796083510,
+    "2eba14bc-a17c-47e8-adb0-03cc1e684053": 1798630514,
     "2ec23968-d5b0-4157-a73c-01469fb31a79": 1791846997,
     "2ed5af7a-589d-4925-a790-0008c9fafa02": 1794326709,
     "2f0ce744-ccb1-4843-adeb-0f63d5bd2b49": 1791846997,
@@ -3104,6 +3155,7 @@
     "30f6a8d2-2959-422e-977f-26acdf02c387": 1791846997,
     "311ec440-4ace-4b64-9b10-5400f36e62ac": 1792571709,
     "314a03b6-35be-40da-a2fe-5f3403e5589b": 1798283114,
+    "31577aec-b901-4276-9ac5-c2bbd6b81af3": 1798630514,
     "315c7747-5b1d-4826-ab3c-d515de8f870d": 1794011709,
     "31855c60-6c99-45e6-81b1-283b023df4b1": 1792710308,
     "31930c75-21c4-460c-a8cf-a5f8336774d0": 1798212911,
@@ -3233,6 +3285,7 @@
     "3bb1cef5-cd4d-4c81-afd9-b4770557e5b1": 1791846997,
     "3bb4fff0-d717-4d88-8569-a649bc5534b3": 1793847908,
     "3bc108c2-89c8-4ffa-b7e5-7f1482d1fd91": 1794011709,
+    "3bc85f27-175b-4124-b872-5e256d14fb12": 1798630514,
     "3bc9b0e2-14d8-4e68-b7db-6c97a1ce1f77": 1798283114,
     "3bd68da7-347e-4e5e-b896-f73879fab7ac": 1798216512,
     "3bf3d7c6-3d8d-41c3-98eb-a48df978d6e4": 1791846997,
@@ -3834,6 +3887,7 @@
     "6a77ab97-fc80-4343-a702-94ab9a23dbb4": 1797995113,
     "6aa170bf-e222-48a6-9347-463d48fbd362": 1796254511,
     "6aab9099-e210-40cb-8088-d27b253dd0a7": 1791846997,
+    "6ac2e364-495e-444e-af86-7251d6903028": 1798630514,
     "6ac6ac76-4b36-4c96-a094-9c4b9a9d9bb7": 1797275110,
     "6ad57247-699c-41de-9362-2395f80865d4": 1793750709,
     "6ae6fedd-2bf1-4a8e-8194-1a1583ecc04f": 1798342511,
@@ -3975,6 +4029,7 @@
     "74ebbab0-9a8d-4399-aec0-07e5ad5f7337": 1791846997,
     "74f1bf06-d4c2-4d04-b95d-f96f78f4134a": 1797636912,
     "7509a79d-1085-4918-bdcc-6c82b44b486b": 1791846997,
+    "750e8bc9-7be9-4d74-8242-33786ffcf37e": 1798630514,
     "7510db54-c95e-441b-b7e1-b239a1119742": 1791846997,
     "751bdabd-e853-41ef-9842-6f7d92883fd9": 1794931514,
     "752e7b9a-ef6d-4bb0-883b-ec5cc4e3207c": 1792710308,
@@ -4177,6 +4232,7 @@
     "8363863d-572f-4107-a00f-2d5e63302e35": 1791846997,
     "8367abf1-0004-45dc-9b38-6d41c668730a": 1791846997,
     "837d3ab9-da77-4d10-9ae6-5fa9bc3f5a5d": 1791846997,
+    "837e82aa-937b-4c69-b939-eac8bf2ab8de": 1798630514,
     "8380f6f8-d9af-4411-9bf0-e340bc47df59": 1792449309,
     "8389b458-1a55-45d4-a63d-b9cfecb8824d": 1793748908,
     "838b7d8e-c2bf-4395-b660-6f3484019451": 1792755308,
@@ -4753,6 +4809,7 @@
     "ae7fd66d-2ccb-4c86-894b-f1f097cff21c": 1791846997,
     "ae819759-0f9c-4f3f-880f-a57a3b10b824": 1794674109,
     "ae8f1ba1-981a-4a92-8400-ce447d413343": 1791846997,
+    "aea92f4c-4c69-49be-a96f-50e58ee457c0": 1798630514,
     "aeab764d-5a2a-4abf-8dc2-c9aef5a4ec51": 1794267309,
     "aeaf63c9-1187-4be5-b016-70d423a23974": 1794674109,
     "aebb523a-9619-4c64-9e37-32778713a349": 1795188913,
@@ -5182,6 +5239,7 @@
     "cc8ac2c6-0874-480d-89fe-1ba79e6af0d9": 1791846997,
     "cca92450-5ead-4d71-8d7f-084c27b9d1f9": 1791846997,
     "cca94bc1-ca14-4a30-b4a1-7484452d46f6": 1791846997,
+    "ccbc5d59-f5e1-4be6-865c-dab6312da062": 1798630514,
     "ccd409c8-bde0-4f95-9027-e15f55ea8e47": 1797314712,
     "ccdddf21-e63b-47b2-9b27-10fffabb6a4d": 1797566727,
     "ccee3e39-6a88-4c3c-b913-c7af244fc90c": 1795566911,
@@ -5343,6 +5401,7 @@
     "d7cb67a6-930f-4fc0-a3b7-3f7d47bcdb31": 1791846997,
     "d7d2d9a2-c865-47e5-9029-23b28fb08f05": 1791846997,
     "d7d6d6ac-4612-4182-a3de-e0c1037f87a7": 1791846997,
+    "d7ecef97-ba2c-44a0-a1f5-510f8aebcdf9": 1798630514,
     "d7f013fa-b28d-47cf-9489-7aa4ba9828a1": 1793316908,
     "d7f49d9d-c256-435c-90cc-13a2113ea090": 1795835109,
     "d80df633-aba8-4523-8b32-569f18ec0677": 1795829710,
@@ -5542,6 +5601,7 @@
     "e7350a2d-fa26-4da5-908e-82eb0a7a4b34": 1792622108,
     "e7367bf7-aaea-4883-ab30-ea927d7b66a9": 1792721108,
     "e760204c-700f-47b2-8867-0c37fd5b547a": 1798113913,
+    "e76090c7-3be4-4d0d-99ec-6ce33ae26e5b": 1798630514,
     "e76320a7-376a-4fcb-a89b-c5f1d4aca9a7": 1791932708,
     "e772b664-062b-4315-9007-69460c23019c": 1792766109,
     "e786bf89-ffec-464d-ac76-19e884dfecd8": 1791846997,
@@ -5658,6 +5718,7 @@
     "efa5d293-2ac9-4834-ab66-383fe4779246": 1791846997,
     "efcdcda1-4aa4-492b-a092-21d30c45cee1": 1791846997,
     "efdbf872-56ce-47fe-97fd-06358188e716": 1791846997,
+    "efdea02d-84a8-4ce8-b797-d95402a2a647": 1798630514,
     "efff5c18-233b-49dd-a516-5c36f19636aa": 1791846997,
     "f00e8399-0777-4e56-b2cb-0fd0631a0655": 1791846997,
     "f011fb5a-1c6a-4bd5-b057-c3c730ee16ce": 1794267309,
@@ -5765,7 +5826,9 @@
     "f6d3db40-4cc1-4bf9-b809-a3cc4fa9660b": 1796834112,
     "f6fb04a7-b7e2-4890-8a03-fe80a235e6e5": 1791846997,
     "f7015ad1-d3cf-45a2-ae0f-87c97d1f7db9": 1796686511,
+    "f72b8eb1-f835-4320-8b01-3ef8c671267c": 1798630514,
     "f7300419-4cb7-4b86-bb44-cac2e3d6a836": 1794528308,
+    "f7389db5-8117-42b6-bd4a-c2e7b57c2f85": 1798630514,
     "f7e44164-2a1c-4b05-aaf6-1defe8e6e385": 1797908712,
     "f7f7fa98-cacf-4225-9118-d40ad3288633": 1791846997,
     "f80b2255-62b0-4b59-8fd2-2a301b4e6f92": 1798502713,
@@ -5891,11 +5954,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "fd3619d62d5e7e0ae817735c35b47591949997cb"
+   "sha": "2971e878e8f99708b9c2c34c6c2f88dbabdbea52"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798630218,
+   "last_ok": 1798630514,
    "seeded": true,
    "seen": {
     "http://codal.jobs?gh_jid=5520773008": 1798573825,
