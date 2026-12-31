@@ -1,21 +1,6 @@
 {
  "alerts": [
   {
-   "key": "apple|ai ml resident human centered machine learning",
-   "source": "simplify",
-   "ts": 1797478508
-  },
-  {
-   "key": "apple|aiml resident audio algorithms",
-   "source": "simplify",
-   "ts": 1797478508
-  },
-  {
-   "key": "handshake|software engineer intern",
-   "source": "simplify",
-   "ts": 1797478508
-  },
-  {
    "key": "greenlancer|software engineer intern internship",
    "source": "simplify",
    "ts": 1797503708
@@ -2137,11 +2122,10 @@
   }
  ],
  "last_heartbeat": "2026-12-30",
- "last_run": 1798687816,
+ "last_run": 1798688114,
  "push_count": 38,
  "push_day": "2026-12-30",
  "runs": [
-  1798601416,
   1798601714,
   1798602014,
   1798602314,
@@ -2432,13 +2416,14 @@
   1798686914,
   1798687219,
   1798687509,
-  1798687816
+  1798687816,
+  1798688114
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798675823,
-   "last_ok": 1798687816,
+   "last_ok": 1798688114,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2468,7 +2453,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798687816,
+   "last_ok": 1798688114,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2487,7 +2472,7 @@
    }
   },
   "sas": {
-   "fail_count": 3914,
+   "fail_count": 3915,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798650328,
    "last_ok": 1797523533,
@@ -2514,7 +2499,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798687816,
+   "last_ok": 1798688114,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5946,11 +5931,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "d2363ca241a3198377d19924b1a968b19f2a4ebb"
+   "sha": "4ab9aac2eb8401b6a88e92619c4180d35d39171e"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798687816,
+   "last_ok": 1798688114,
    "seeded": true,
    "seen": {
     "http://codal.jobs?gh_jid=5520773008": 1798573825,
