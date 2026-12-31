@@ -2079,14 +2079,18 @@
    "key": "shamrock trading|analytics engineer intern",
    "source": "simplify",
    "ts": 1798731313
+  },
+  {
+   "key": "empower|data scientist intern",
+   "source": "simplify",
+   "ts": 1798747509
   }
  ],
  "last_heartbeat": "2026-12-31",
- "last_run": 1798747219,
- "push_count": 3,
+ "last_run": 1798747509,
+ "push_count": 4,
  "push_day": "2026-12-31",
  "runs": [
-  1798660819,
   1798661124,
   1798661416,
   1798661713,
@@ -2377,13 +2381,14 @@
   1798746310,
   1798746610,
   1798746909,
-  1798747219
+  1798747219,
+  1798747509
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798741516,
-   "last_ok": 1798747219,
+   "last_ok": 1798747509,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2413,7 +2418,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798747219,
+   "last_ok": 1798747509,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2432,7 +2437,7 @@
    }
   },
   "sas": {
-   "fail_count": 4113,
+   "fail_count": 4114,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798736730,
    "last_ok": 1797523533,
@@ -2459,7 +2464,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798747219,
+   "last_ok": 1798747509,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5765,6 +5770,7 @@
     "f72b8eb1-f835-4320-8b01-3ef8c671267c": 1798630514,
     "f7300419-4cb7-4b86-bb44-cac2e3d6a836": 1794528308,
     "f7389db5-8117-42b6-bd4a-c2e7b57c2f85": 1798630514,
+    "f7487d0b-6f1f-4df8-ae6c-3f999309caae": 1798747509,
     "f79a96ee-19f6-4376-b231-9f5b5115d446": 1798673713,
     "f7e44164-2a1c-4b05-aaf6-1defe8e6e385": 1797908712,
     "f7f7fa98-cacf-4225-9118-d40ad3288633": 1791846997,
@@ -5892,11 +5898,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "6ac9162d0c50ad7690af6ebd6a7f3cbe62df3d18"
+   "sha": "48fa4a76fb94aaca6b43ac521e0c3f104469f842"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798747219,
+   "last_ok": 1798747509,
    "seeded": true,
    "seen": {
     "http://codal.jobs?gh_jid=5520773008": 1798573825,
