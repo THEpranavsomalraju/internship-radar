@@ -2122,13 +2122,10 @@
   }
  ],
  "last_heartbeat": "2026-12-31",
- "last_run": 1798734308,
+ "last_run": 1798734917,
  "push_count": 2,
  "push_day": "2026-12-31",
  "runs": [
-  1798647911,
-  1798648218,
-  1798648512,
   1798648816,
   1798649116,
   1798649415,
@@ -2417,13 +2414,14 @@
   1798733410,
   1798733730,
   1798734014,
-  1798734308
+  1798734308,
+  1798734917
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798719623,
-   "last_ok": 1798734308,
+   "last_ok": 1798734917,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2453,7 +2451,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798734308,
+   "last_ok": 1798734917,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2472,7 +2470,7 @@
    }
   },
   "sas": {
-   "fail_count": 4070,
+   "fail_count": 4071,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798650328,
    "last_ok": 1797523533,
@@ -2499,7 +2497,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798734308,
+   "last_ok": 1798734917,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5932,11 +5930,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "fdcff2a755c8fae7232144bdfa94e1e28aa1c3d5"
+   "sha": "9ee18c920785831f02b3149488bd83ce22f6e1eb"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798734308,
+   "last_ok": 1798734917,
    "seeded": true,
    "seen": {
     "http://codal.jobs?gh_jid=5520773008": 1798573825,
