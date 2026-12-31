@@ -1,61 +1,6 @@
 {
  "alerts": [
   {
-   "key": "anduril|software engineer intern connected warfare",
-   "source": "simplify",
-   "ts": 1797467709
-  },
-  {
-   "key": "figure|middleware intern",
-   "source": "simplify",
-   "ts": 1797467709
-  },
-  {
-   "key": "synopsys|s d design intern computational geometry",
-   "source": "simplify",
-   "ts": 1797467709
-  },
-  {
-   "key": "rli|data scientist intern",
-   "source": "simplify",
-   "ts": 1797467709
-  },
-  {
-   "key": "terrapower|ai developer intern",
-   "source": "simplify",
-   "ts": 1797467709
-  },
-  {
-   "key": "red bull|rbii team analysis intern",
-   "source": "simplify",
-   "ts": 1797467709
-  },
-  {
-   "key": "red bull|data analytics crm intern data analytics crm",
-   "source": "simplify",
-   "ts": 1797467709
-  },
-  {
-   "key": "port authority ny nj|intern data analytics business intelligence",
-   "source": "simplify",
-   "ts": 1797467709
-  },
-  {
-   "key": "port authority ny nj|intern strategic analysis forecasting",
-   "source": "simplify",
-   "ts": 1797467709
-  },
-  {
-   "key": "university of phoenix|data engineer intern",
-   "source": "simplify",
-   "ts": 1797467709
-  },
-  {
-   "key": "wps health solutions|data ai governance analyst intern",
-   "source": "simplify",
-   "ts": 1797467709
-  },
-  {
    "key": "smartsheet|software engineer intern create onboarding learning team",
    "source": "simplify",
    "ts": 1797476713
@@ -2164,15 +2109,53 @@
    "key": "genmab|data engineer and analyst intern databricks",
    "source": "simplify",
    "ts": 1798673713
+  },
+  {
+   "key": "idaho national laboratory|automated spectrum test system development intern aspect",
+   "source": "simplify",
+   "ts": 1798677335
+  },
+  {
+   "key": "the kresge foundation|information technology intern",
+   "source": "simplify",
+   "ts": 1798677335
+  },
+  {
+   "key": "u s venture|data analytics engineer intern",
+   "source": "simplify",
+   "ts": 1798677335
+  },
+  {
+   "key": "idaho national laboratory|gamma neutron imaging intern",
+   "source": "simplify",
+   "ts": 1798677335
+  },
+  {
+   "key": "idaho national laboratory|nric si solutions intern",
+   "source": "simplify",
+   "ts": 1798677335
+  },
+  {
+   "key": "dalio family office|knowledge engineer intern",
+   "source": "simplify",
+   "ts": 1798677335
+  },
+  {
+   "key": "dalio family office|it data intern",
+   "source": "simplify",
+   "ts": 1798677335
+  },
+  {
+   "key": "state of iowa|engineering data analytics intern",
+   "source": "simplify",
+   "ts": 1798677335
   }
  ],
  "last_heartbeat": "2026-12-30",
- "last_run": 1798677016,
- "push_count": 30,
+ "last_run": 1798677335,
+ "push_count": 38,
  "push_day": "2026-12-30",
  "runs": [
-  1798590635,
-  1798590928,
   1798591213,
   1798591517,
   1798591813,
@@ -2462,13 +2445,14 @@
   1798676114,
   1798676430,
   1798676711,
-  1798677016
+  1798677016,
+  1798677335
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798675823,
-   "last_ok": 1798677016,
+   "last_ok": 1798677335,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2498,7 +2482,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798677016,
+   "last_ok": 1798677335,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2517,7 +2501,7 @@
    }
   },
   "sas": {
-   "fail_count": 3877,
+   "fail_count": 3878,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798650328,
    "last_ok": 1797523533,
@@ -2544,7 +2528,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798677016,
+   "last_ok": 1798677335,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -2616,6 +2600,7 @@
     "04c78092-3f94-4e7e-a5f8-754e0bfa3a4b": 1795829710,
     "04e3e709-6116-4827-8ce4-ca1cdfcfa6cf": 1796258110,
     "04eb8758-e0be-4ae4-aca7-40e1626d3e24": 1791846997,
+    "051836d2-5b1b-4a97-82e2-8ff2a87f4f1b": 1798677335,
     "051bec10-3e23-4fb7-85f5-321c7181b84a": 1797388509,
     "0520e2cb-e59c-4d5a-a2a8-9dbd3e17a76a": 1791846997,
     "052aae75-1cb8-41e7-9062-f49eac2a2fd6": 1791846997,
@@ -2651,6 +2636,7 @@
     "07166977-0f43-4e6b-8382-d7e51eab8091": 1797539710,
     "071e1ee1-8695-49cf-91ac-316a4d241cda": 1791846997,
     "071ff8ba-0296-491c-bb56-3965a546e2af": 1796949313,
+    "073316eb-5b2d-4352-8b6b-8b4f1d5d80a5": 1798677335,
     "076ac96c-a10e-4b8c-ac2d-574cc254aa3c": 1797896114,
     "078a0d59-f760-49ed-85e4-bee8ad39b32e": 1795919709,
     "0790a4f5-ca92-4aa6-8eb4-c89aae19c2f3": 1797467709,
@@ -3308,6 +3294,7 @@
     "3d06cf48-d0d6-44ed-8270-845df2518af0": 1796744110,
     "3d203165-dae4-4ac1-a4df-77c86f832af6": 1796987110,
     "3d2205a0-6089-401d-acc1-cb0542916a3d": 1791846997,
+    "3d39c8c4-f8c9-43f2-9ca3-0bad5c92127b": 1798677335,
     "3d456d2f-2661-4823-aeb9-5b07e34b4c3a": 1796691912,
     "3d67817e-0fda-4e2d-a390-58eb5f728d03": 1795507511,
     "3d6c63fd-893e-4c3b-9279-81941eeff582": 1798284912,
@@ -3601,6 +3588,7 @@
     "540fffcc-1cee-4834-9b92-ebc48f062b36": 1793921709,
     "5452222a-dc6f-48d3-86bf-61a66337d95d": 1798502713,
     "54657553-fc79-4a87-bb9f-bbe6838d4a4e": 1796344511,
+    "5483d67b-da88-48d0-86f4-2049ba3e706c": 1798677335,
     "5489b48c-6f03-4de1-a0f8-57d1516bc247": 1794787509,
     "5489cdce-696e-4c2f-b1ae-e937cff71c6c": 1791846997,
     "54a75919-6e10-4a6a-8257-af5ebf85bf60": 1794440108,
@@ -4427,6 +4415,7 @@
     "908892d9-b9e6-4b8c-a336-fc705990330a": 1791846997,
     "90912950-0238-4415-ada4-c22d0cbd6ae8": 1791846997,
     "90978c18-c431-416a-9e39-834cb497bc76": 1792710308,
+    "90b3b5ab-1ebb-4f09-b7ad-27480b7fdd58": 1798677335,
     "90ce8440-7b7f-4a23-9faf-98290634d956": 1794049509,
     "90d4be1a-888d-4b8c-a5e7-f07c01f135bb": 1792105509,
     "90e31c9e-69e7-4ead-868f-63da76ad3016": 1797624637,
@@ -4764,6 +4753,7 @@
     "aa3642c8-56ce-4906-8e86-fd202d36de2e": 1798284912,
     "aa3ae48a-c50e-4ccf-ad24-b0dee7dbdabc": 1791846997,
     "aa464423-74c1-4bd6-b3e6-11da3d3102de": 1791846997,
+    "aa6b07b0-1ce8-479c-be11-5e8b9af7ebbb": 1798677335,
     "aa733ff3-312d-4f91-935f-9b74817edc2b": 1791846997,
     "aa739d1b-e0d2-4ce1-bb8a-be88fe2687f1": 1791846997,
     "aa7eb673-811f-4d32-a109-b840c82a1fab": 1791846997,
@@ -5089,6 +5079,7 @@
     "c0f8a82e-8949-4c3f-aeee-d5a3b3fcccf9": 1798284912,
     "c0f9841a-4867-4a52-8302-9f1d9e05ca08": 1794270909,
     "c101ff9c-9897-4854-bc18-a135671acfc2": 1791846997,
+    "c1415779-2b4d-416f-9c37-976ec0018cb0": 1798677335,
     "c14846a9-b307-4b18-9d34-4bd6cf414db6": 1794355509,
     "c152a68f-5a1f-42d2-a12c-98c5cfa0b76b": 1797626129,
     "c1623229-faaa-4f1d-bdd8-fc0b46bc74a0": 1791846997,
@@ -5517,6 +5508,7 @@
     "e069ea1c-b571-46be-95e2-d1071dbcb2dd": 1793981108,
     "e06c4577-b257-4bee-aa38-cc5006c57d9f": 1795653310,
     "e0945d4c-fd78-4677-981a-b7cf12cea361": 1792452908,
+    "e0af30c0-eea6-4da4-9d47-44e079f479a0": 1798677335,
     "e0cf8e4d-5b4b-471a-b7ae-fb2a0930de16": 1793790315,
     "e0eaa7f8-aae0-4a96-b1f6-10ad994f4751": 1794499509,
     "e0ffdbe5-df33-4606-8aff-34eb378a599e": 1791846997,
@@ -5723,6 +5715,7 @@
     "ef6779b9-6706-4217-8b3a-09ef98f4faf4": 1791846997,
     "ef6b7af1-f54f-482d-9423-b99fbbd1c3c7": 1793316908,
     "ef8bdc0e-a54e-411a-9367-999007481d55": 1794011709,
+    "ef8e18f8-fd89-45e7-85e9-819c8df026ee": 1798677335,
     "ef971fc9-99f7-453f-91a9-664481b3b831": 1793635509,
     "ef97ab8c-1e31-4d9f-b053-fd135f3ba46e": 1798216512,
     "efa5d293-2ac9-4834-ab66-383fe4779246": 1791846997,
@@ -5967,11 +5960,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "aba09df55cfa6ac8cc9ac479a4b42bc4d46ad030"
+   "sha": "51b3e96810785a6ba236b5a1fb60ac89e930634b"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798677016,
+   "last_ok": 1798677335,
    "seeded": true,
    "seen": {
     "http://codal.jobs?gh_jid=5520773008": 1798573825,
