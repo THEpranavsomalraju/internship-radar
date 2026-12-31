@@ -1,51 +1,6 @@
 {
  "alerts": [
   {
-   "key": "resources for the future|research intern building a climate related financial risk dashboard",
-   "source": "simplify",
-   "ts": 1797539710
-  },
-  {
-   "key": "kontoor brands|data science intern demand planning",
-   "source": "simplify",
-   "ts": 1797539710
-  },
-  {
-   "key": "planet labs|radiometry software engineering intern calibration validation",
-   "source": "simplify",
-   "ts": 1797539710
-  },
-  {
-   "key": "velco|gis intern",
-   "source": "simplify",
-   "ts": 1797539710
-  },
-  {
-   "key": "major league baseball|baseball operations intern development analysis",
-   "source": "simplify",
-   "ts": 1797539710
-  },
-  {
-   "key": "centene|data analytics intern specialty pharmacy undergraduate",
-   "source": "simplify",
-   "ts": 1797539710
-  },
-  {
-   "key": "centene|health equity data analyst intern undergraduate",
-   "source": "simplify",
-   "ts": 1797539710
-  },
-  {
-   "key": "intuitive surgical|software engineer intern",
-   "source": "simplify",
-   "ts": 1797539710
-  },
-  {
-   "key": "paccar|software development intern",
-   "source": "simplify",
-   "ts": 1797539710
-  },
-  {
    "key": "whisker|consumer insights intern",
    "source": "simplify",
    "ts": 1797554108
@@ -2087,12 +2042,10 @@
   }
  ],
  "last_heartbeat": "2026-12-31",
- "last_run": 1798749018,
+ "last_run": 1798749319,
  "push_count": 4,
  "push_day": "2026-12-31",
  "runs": [
-  1798662620,
-  1798662913,
   1798663216,
   1798663522,
   1798663815,
@@ -2382,13 +2335,14 @@
   1798748114,
   1798748415,
   1798748719,
-  1798749018
+  1798749018,
+  1798749319
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798741516,
-   "last_ok": 1798749018,
+   "last_ok": 1798749319,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2418,7 +2372,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798749018,
+   "last_ok": 1798749319,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2437,7 +2391,7 @@
    }
   },
   "sas": {
-   "fail_count": 4119,
+   "fail_count": 4120,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798736730,
    "last_ok": 1797523533,
@@ -2464,7 +2418,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798749018,
+   "last_ok": 1798749319,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5898,11 +5852,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "48fa4a76fb94aaca6b43ac521e0c3f104469f842"
+   "sha": "14fd646e063d4fd862db07da363875709ae43b24"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798749018,
+   "last_ok": 1798749319,
    "seeded": true,
    "seen": {
     "http://codal.jobs?gh_jid=5520773008": 1798573825,
