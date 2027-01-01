@@ -1934,14 +1934,18 @@
    "key": "adidas|ai automation engineering intern software engineering",
    "source": "simplify",
    "ts": 1798799709
+  },
+  {
+   "key": "astm international|publishing analyst intern",
+   "source": "simplify",
+   "ts": 1798801508
   }
  ],
  "last_heartbeat": "2026-12-31",
- "last_run": 1798801217,
- "push_count": 1,
+ "last_run": 1798801508,
+ "push_count": 2,
  "push_day": "2027-01-01",
  "runs": [
-  1798714820,
   1798715113,
   1798715414,
   1798715713,
@@ -2231,13 +2235,14 @@
   1798800309,
   1798800613,
   1798800908,
-  1798801217
+  1798801217,
+  1798801508
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798785036,
-   "last_ok": 1798801217,
+   "last_ok": 1798801508,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2267,7 +2272,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798801217,
+   "last_ok": 1798801508,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2286,7 +2291,7 @@
    }
   },
   "sas": {
-   "fail_count": 4295,
+   "fail_count": 4296,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798736730,
    "last_ok": 1797523533,
@@ -2313,7 +2318,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798801217,
+   "last_ok": 1798801508,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -3506,6 +3511,7 @@
     "5e3974fd-50a7-4c68-acb3-5b5dd8ae7d0f": 1791846997,
     "5e40a228-3721-4f88-96d5-3f59b73be6c4": 1791846997,
     "5e4b67d5-87fe-484c-8db3-279875da5bce": 1796124911,
+    "5e9666e2-df32-4457-8fe6-72e426e1720e": 1798801508,
     "5eb5b284-a13e-460f-8868-b285bb6e1821": 1791846997,
     "5eeb71a2-4362-490d-91b2-80bec3bb466d": 1791846997,
     "5f0aa1ea-dfb4-4cfb-8224-5f3d9fd07cf0": 1793113510,
@@ -5748,11 +5754,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "aa95974934547a6e59404f857fff5fccb24fce7b"
+   "sha": "8b485d5fc98e46c7d3c462f4d17d07cf6b7a15e1"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798801217,
+   "last_ok": 1798801508,
    "seeded": true,
    "seen": {
     "http://codal.jobs?gh_jid=5520773008": 1798573825,
