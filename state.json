@@ -1,51 +1,6 @@
 {
  "alerts": [
   {
-   "key": "biogen|real world data analytics intern",
-   "source": "simplify",
-   "ts": 1797624637
-  },
-  {
-   "key": "elevance health|data analytics intern",
-   "source": "simplify",
-   "ts": 1797624637
-  },
-  {
-   "key": "oil dri of america|application delivery intern",
-   "source": "simplify",
-   "ts": 1797624637
-  },
-  {
-   "key": "millerknoll|product data intern",
-   "source": "simplify",
-   "ts": 1797624637
-  },
-  {
-   "key": "millerknoll|ai solutions engineering intern",
-   "source": "simplify",
-   "ts": 1797624637
-  },
-  {
-   "key": "hudson pacific properties|innovation sustainability and social impact intern innovation sustainability and social impact",
-   "source": "simplify",
-   "ts": 1797624637
-  },
-  {
-   "key": "investure|software engineer intern",
-   "source": "simplify",
-   "ts": 1797624637
-  },
-  {
-   "key": "kira learning|ai research engineer intern",
-   "source": "simplify",
-   "ts": 1797624637
-  },
-  {
-   "key": "boston dynamics|software engineer intern multiple teams",
-   "source": "simplify",
-   "ts": 1797624637
-  },
-  {
    "key": "kontoor brands|data analytics intern analytics data governance",
    "source": "simplify",
    "ts": 1797626129
@@ -1882,7 +1837,7 @@
   }
  ],
  "last_heartbeat": "2027-01-01",
- "last_run": 1798834229,
+ "last_run": 1798834511,
  "push_count": 11,
  "push_day": "2027-01-01",
  "runs": [
@@ -2176,13 +2131,14 @@
   1798833310,
   1798833617,
   1798833908,
-  1798834229
+  1798834229,
+  1798834511
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798828516,
-   "last_ok": 1798834229,
+   "last_ok": 1798834511,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2212,7 +2168,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798834229,
+   "last_ok": 1798834511,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2231,7 +2187,7 @@
    }
   },
   "sas": {
-   "fail_count": 4406,
+   "fail_count": 4407,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798823411,
    "last_ok": 1797523533,
@@ -2258,7 +2214,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798834229,
+   "last_ok": 1798834511,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5699,7 +5655,7 @@
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798834229,
+   "last_ok": 1798834511,
    "seeded": true,
    "seen": {
     "http://codal.jobs?gh_jid=5520773008": 1798573825,
