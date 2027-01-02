@@ -1,26 +1,6 @@
 {
  "alerts": [
   {
-   "key": "amazon|junior software development engineer intern jr developer program",
-   "source": "simplify",
-   "ts": 1797638714
-  },
-  {
-   "key": "amazon|junior software development engineer intern",
-   "source": "simplify",
-   "ts": 1797638714
-  },
-  {
-   "key": "amazon|junior software development engineer intern junior developer program",
-   "source": "simplify",
-   "ts": 1797638714
-  },
-  {
-   "key": "burford capital|analyst intern",
-   "source": "simplify",
-   "ts": 1797638714
-  },
-  {
    "key": "rubrik|software engineer intern",
    "source": "simplify",
    "ts": 1797642313
@@ -1777,12 +1757,10 @@
   }
  ],
  "last_heartbeat": "2027-01-01",
- "last_run": 1798848015,
+ "last_run": 1798848324,
  "push_count": 11,
  "push_day": "2027-01-01",
  "runs": [
-  1798761636,
-  1798761909,
   1798762209,
   1798762512,
   1798762811,
@@ -2072,13 +2050,14 @@
   1798847110,
   1798847424,
   1798847708,
-  1798848015
+  1798848015,
+  1798848324
  ],
  "sources": {
   "lenovo": {
    "fail_count": 0,
    "last_full": 1798828516,
-   "last_ok": 1798848015,
+   "last_ok": 1798848324,
    "seeded": true,
    "seen": {
     "81187": 1791846997,
@@ -2108,7 +2087,7 @@
   },
   "netapp": {
    "fail_count": 0,
-   "last_ok": 1798848015,
+   "last_ok": 1798848324,
    "seeded": true,
    "seen": {
     "102167972192": 1792433108,
@@ -2127,7 +2106,7 @@
    }
   },
   "sas": {
-   "fail_count": 4453,
+   "fail_count": 4454,
    "last_error": "fetch failed: <urlopen error [Errno -2] Name or service not known>",
    "last_fail_push": 1798823411,
    "last_ok": 1797523533,
@@ -2154,7 +2133,7 @@
   },
   "simplify": {
    "fail_count": 0,
-   "last_ok": 1798848015,
+   "last_ok": 1798848324,
    "seeded": true,
    "seen": {
     "00026218-6b9b-420f-a490-b3b29742cf17": 1792830909,
@@ -5591,11 +5570,11 @@
     "fff73d24-2557-417b-a791-58567415f245": 1791846997,
     "fffb6316-7e52-49fb-a4d3-871c62db7ace": 1796285112
    },
-   "sha": "780fd78459c14ec87c97dfbd6215c9f1766386c9"
+   "sha": "4144e19ed9536675cedb4ce9bc60b6afc46c0b8e"
   },
   "speedyapply": {
    "fail_count": 0,
-   "last_ok": 1798848015,
+   "last_ok": 1798848324,
    "seeded": true,
    "seen": {
     "http://codal.jobs?gh_jid=5520773008": 1798573825,
